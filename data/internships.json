@@ -1,7 +1,756 @@
 {
- "updated": "2026-11-24T10:59:00+00:00",
- "snapshot": "2026-11-24T10:42:04.378Z",
+ "updated": "2026-12-06T02:17:00+00:00",
+ "snapshot": "2026-12-06T00:19:28.242Z",
  "roles": [
+  {
+   "company": "Preference Model",
+   "title": "Research Fellow, Alignment & Safety",
+   "locations": [
+    "San Francisco"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-05",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "rl",
+    "safety"
+   ],
+   "apply": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application"
+  },
+  {
+   "company": "Baxter International",
+   "title": "Associate Data Scientist Co-op",
+   "locations": [
+    "Skaneateles, NY"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-04",
+   "section": "science",
+   "directions": [
+    "llm",
+    "vision",
+    "science"
+   ],
+   "apply": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Skaneateles-NY/Associate-Software-Engineer-Co-op_JR-207560-1"
+  },
+  {
+   "company": "Keysight Technologies",
+   "title": "Machine Learning Engineer - Internship",
+   "locations": [
+    "Santa Rosa-Bldg 4, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-04",
+   "section": "other",
+   "directions": [],
+   "apply": "https://jobs.keysight.com/jobs/60404"
+  },
+  {
+   "company": "Toyota Research Institute",
+   "title": "Automated Driving Advanced Development Intern, Pre-training and Interpretability",
+   "locations": [
+    "Los Altos, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-04",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics",
+    "driving",
+    "safety"
+   ],
+   "apply": "https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374/apply"
+  },
+  {
+   "company": "Toyota Research Institute",
+   "title": "Robotics Intern, Tactile Sensing",
+   "locations": [
+    "Cambridge, MA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-04",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics"
+   ],
+   "apply": "https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149/apply"
+  },
+  {
+   "company": "Canadacareersfr Analysisgroup",
+   "title": "Stage - Scientifique des données senior (diplôme de doctorat) - Montréal (Date de début 2027)",
+   "locations": [
+    "Montreal, Canada"
+   ],
+   "phd": "required",
+   "posted": "2026-12-03",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://canadacareersfr-analysisgroup.icims.com/jobs/3290/senior-data-science-intern-%28phd%29---montreal-%282027-start-date%29-%7c-stage---scientifique-des-donn%c3%a9es-senior-%28dipl%c3%b4me-de-doctorat%29----montr%c3%a9al--%28date-de-d%c3%a9but-2027%29/job"
+  },
+  {
+   "company": "Datasciencecareers Analysisgroup",
+   "title": "Senior Data Science Intern (PhD) - Boston (2027 Start Date)",
+   "locations": [
+    "Boston, MA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-03",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://datasciencecareers-analysisgroup.icims.com/jobs/3289/senior-data-science-intern-%28phd%29---boston-%282027-start-date%29/job"
+  },
+  {
+   "company": "Datasciencecareers Analysisgroup",
+   "title": "Senior Data Science Intern (PhD) - Montreal (2027 Start Date) | Stage - Scientifique des données senior (diplôme de doctorat) - Montréal (Date de début 2027)",
+   "locations": [
+    "Montreal, Canada"
+   ],
+   "phd": "required",
+   "posted": "2026-12-03",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://datasciencecareers-analysisgroup.icims.com/jobs/3290/senior-data-science-intern-%28phd%29---montreal-%282027-start-date%29-%7c-stage---scientifique-des-donn%c3%a9es-senior-%28dipl%c3%b4me-de-doctorat%29----montr%c3%a9al--%28date-de-d%c3%a9but-2027%29/job"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - Systems Biology | AI for Biology Translation (AIBT)",
+   "locations": [
+    "South San Francisco"
+   ],
+   "phd": "required",
+   "posted": "2026-12-03",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Systems-Biology---AI-for-Biology-Translation--AIBT-_202611-130688"
+  },
+  {
+   "company": "Wayve",
+   "title": "Intern, FORGE",
+   "locations": [
+    "London, UK"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-03",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1/application"
+  },
+  {
+   "company": "AMD",
+   "title": "Intern: Contamination Detection for LLM Evaluation",
+   "locations": [
+    "Helsinki, Finland"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-02",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://careers.amd.com/careers-home/jobs/105441"
+  },
+  {
+   "company": "Calicolabs",
+   "title": "Intern, Machine Learning and Genomics (MS or PhD)",
+   "locations": [
+    "South San Francisco, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-02",
+   "section": "science",
+   "directions": [
+    "science",
+    "safety"
+   ],
+   "apply": "https://www.calicolabs.com/careers/?gh_jid=8967953002"
+  },
+  {
+   "company": "Calicolabs",
+   "title": "Intern, Machine Learning for Medical Imaging and Genetics in Human Cohorts (MS or PhD)",
+   "locations": [
+    "South San Francisco, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-02",
+   "section": "science",
+   "directions": [
+    "vision",
+    "science"
+   ],
+   "apply": "https://www.calicolabs.com/careers/?gh_jid=8967959002"
+  },
+  {
+   "company": "Calicolabs",
+   "title": "Intern, Machine Learning for Molecule Design (MS or PhD)",
+   "locations": [
+    "South San Francisco, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-02",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://www.calicolabs.com/careers/?gh_jid=8967962002"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Research Scientist Intern - 2027",
+   "locations": [
+    "Zurich, Switzerland"
+   ],
+   "phd": "required",
+   "posted": "2026-12-02",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "vision",
+    "rl"
+   ],
+   "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Switzerland-Zurich/Research-Scientist-Intern---2027_JR2030742"
+  },
+  {
+   "company": "Samsung Semiconductor",
+   "title": "Intern, AI Storage Systems Engineering",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-02",
+   "section": "systems",
+   "directions": [],
+   "apply": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003"
+  },
+  {
+   "company": "Snorkel AI",
+   "title": "Research Internship — Frontier Benchmarks & Environments",
+   "locations": [
+    "San Francisco, CA (hybrid)"
+   ],
+   "phd": "required",
+   "posted": "2026-12-02",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://job-boards.greenhouse.io/snorkelai/jobs/6275583004"
+  },
+  {
+   "company": "Snorkel AI",
+   "title": "Research Internship — RL",
+   "locations": [
+    "San Francisco, CA (hybrid)"
+   ],
+   "phd": "required",
+   "posted": "2026-12-02",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "rl"
+   ],
+   "apply": "https://job-boards.greenhouse.io/snorkelai/jobs/6277005004"
+  },
+  {
+   "company": "Sony",
+   "title": "Research Intern on Generative and Protective AI for Content Creation",
+   "locations": [
+    "Remote (California)"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-02",
+   "section": "llm",
+   "directions": [
+    "vision",
+    "speech",
+    "safety"
+   ],
+   "apply": "https://sonyglobal.wd1.myworkdayjobs.com/sonyglobalcareers/job/Remote---California/Research-Intern-on-Generative-and-Protective-AI-for-Content-Creation_JR-119975"
+  },
+  {
+   "company": "Toyota Research Institute",
+   "title": "Seedling Foundry Intern, Human-Scale Mobility",
+   "locations": [
+    "Los Altos, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-02",
+   "section": "robotics",
+   "directions": [
+    "rl",
+    "robotics"
+   ],
+   "apply": "https://jobs.lever.co/tri/ffaf099f-9456-44bb-aa0a-bbacc003e704/apply"
+  },
+  {
+   "company": "Wayve",
+   "title": "Intern, Spatial AI",
+   "locations": [
+    "Vancouver, Canada"
+   ],
+   "phd": "required",
+   "posted": "2026-12-02",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application"
+  },
+  {
+   "company": "GE Aerospace",
+   "title": "GE Aerospace Research - 2027 Internship: Enterprise Optimization",
+   "locations": [
+    "Niskayuna"
+   ],
+   "phd": "required",
+   "posted": "2026-12-01",
+   "section": "other",
+   "directions": [],
+   "apply": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---2027-Internship--Enterprise-Optimization_R5044005-1"
+  },
+  {
+   "company": "IMC",
+   "title": "2027 IMC PhD Fellowship",
+   "locations": [
+    "Amsterdam, Netherlands",
+    "Chicago",
+    "Hong Kong",
+    "London, UK",
+    "New York",
+    "Sydney, Australia"
+   ],
+   "phd": "required",
+   "posted": "2026-12-01",
+   "section": "quant",
+   "directions": [],
+   "apply": "https://job-boards.eu.greenhouse.io/imc/jobs/5036172101"
+  },
+  {
+   "company": "Microsoft",
+   "title": "AI for Science Internship - AI for biomolecular modelling and simulation",
+   "locations": [
+    "Berlin, Germany",
+    "Cambridge, UK"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-01",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557106763"
+  },
+  {
+   "company": "Snorkel AI",
+   "title": "Research Internship — Human AI Systems",
+   "locations": [
+    "San Francisco, CA (hybrid)"
+   ],
+   "phd": "required",
+   "posted": "2026-12-01",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004"
+  },
+  {
+   "company": "Snorkel AI",
+   "title": "Research Internship — Open Benchmarks Red Team",
+   "locations": [
+    "San Francisco, CA (hybrid)"
+   ],
+   "phd": "required",
+   "posted": "2026-12-01",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://job-boards.greenhouse.io/snorkelai/jobs/6275128004"
+  },
+  {
+   "company": "Spotify",
+   "title": "2027 Summer Internship, Research Scientist - PhD, Content Platform (London)",
+   "locations": [
+    "London, UK",
+    "New York, NY",
+    "Stockholm, Sweden"
+   ],
+   "phd": "required",
+   "posted": "2026-12-01",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "vision",
+    "speech"
+   ],
+   "apply": "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f/apply"
+  },
+  {
+   "company": "Texas Instruments",
+   "title": "Machine Learning Research Engineering Intern - Kilby Labs",
+   "locations": [
+    "Dallas, TX"
+   ],
+   "phd": "required",
+   "posted": "2026-12-01",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "rl",
+    "safety"
+   ],
+   "apply": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/25020328"
+  },
+  {
+   "company": "TikTok",
+   "title": "AI Agent Research Engineer Project Intern (TikTok Generalized Arch) - 2027 Start (PhD)",
+   "locations": [
+    "San Jose"
+   ],
+   "phd": "required",
+   "posted": "2026-12-01",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://careers.tiktok.com/position/7712474642816764213/detail"
+  },
+  {
+   "company": "TikTok",
+   "title": "Research Engineer Intern (TikTok Generalized Arch) - 2027 Start (PhD)",
+   "locations": [
+    "San Jose"
+   ],
+   "phd": "required",
+   "posted": "2026-12-01",
+   "section": "systems",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://careers.tiktok.com/position/7704981006856145205/detail"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, PhD, Generative Sensor Simulation",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-01",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8414710"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, PhD, Research, Multimodal LLM",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-01",
+   "section": "robotics",
+   "directions": [
+    "llm",
+    "vision",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8418200"
+  },
+  {
+   "company": "Woven by Toyota",
+   "title": "AI / ML Engineer, Digital Twin Platform (Internship)",
+   "locations": [
+    "Tokyo, Japan"
+   ],
+   "phd": "required",
+   "posted": "2026-12-01",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://jobs.lever.co/woven-by-toyota/e56cc0db-ba40-4899-b618-fc17fb82f4b8/apply"
+  },
+  {
+   "company": "Woven by Toyota",
+   "title": "AI/MLエンジニア・Digital Twin Platform（インターンシップ）",
+   "locations": [
+    "東京都中央区"
+   ],
+   "phd": "required",
+   "posted": "2026-12-01",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://jobs.lever.co/woven-by-toyota/1208064c-b9d2-42c2-bbd4-a3d7ea6e5e59/apply"
+  },
+  {
+   "company": "Zoox",
+   "title": "PhD Data Scientist Intern [Summer 2027]",
+   "locations": [
+    "Foster City, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-01",
+   "section": "robotics",
+   "directions": [
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d/apply"
+  },
+  {
+   "company": "Capital One",
+   "title": "Current PhD - Data Science Internship - Summer 2027",
+   "locations": [
+    "McLean, VA"
+   ],
+   "phd": "required",
+   "posted": "2026-11-30",
+   "section": "data",
+   "directions": [],
+   "apply": "https://capitalone.wd12.myworkdayjobs.com/capital_one/job/McLean-VA/Current-PhD---Data-Science-Internship---Summer-2027_R244287-1"
+  },
+  {
+   "company": "Netflix",
+   "title": "Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027",
+   "locations": [
+    "Los Gatos, CA",
+    "Los Angeles, CA",
+    "New York, NY"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-30",
+   "section": "data",
+   "directions": [
+    "recsys"
+   ],
+   "apply": "https://explore.jobs.netflix.net/careers/job/790319819644"
+  },
+  {
+   "company": "Netflix",
+   "title": "Machine Learning/AI Scientist Intern (PhD), Summer 2027",
+   "locations": [
+    "Los Gatos, CA",
+    "Los Angeles, CA",
+    "New York, NY"
+   ],
+   "phd": "required",
+   "posted": "2026-11-30",
+   "section": "other",
+   "directions": [],
+   "apply": "https://explore.jobs.netflix.net/careers/job/790319819645"
+  },
+  {
+   "company": "Roche",
+   "title": "2027 Summer Intern - Computational Science",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-11-30",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Computational-Science_202611-130266"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Cambridge Research Intern - Distributed AI systems for agentic workflows",
+   "locations": [
+    "Cambridge, UK"
+   ],
+   "phd": "required",
+   "posted": "2026-11-28",
+   "section": "systems",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557106762"
+  },
+  {
+   "company": "TikTok",
+   "title": "Research Engineer Intern (Monetization Technology - Business Integrity) - 2027 Start (PhD)",
+   "locations": [
+    "San Jose"
+   ],
+   "phd": "required",
+   "posted": "2026-11-28",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "safety"
+   ],
+   "apply": "https://careers.tiktok.com/position/7668204394458466565/detail"
+  },
+  {
+   "company": "SambaNova",
+   "title": "AI Performance Engineer Intern",
+   "locations": [
+    "Austin, TX",
+    "San Jose, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-26",
+   "section": "systems",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004"
+  },
+  {
+   "company": "SambaNova",
+   "title": "ML Infrastructure Engineer Intern",
+   "locations": [
+    "Austin, TX",
+    "San Jose, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-26",
+   "section": "systems",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271289004"
+  },
+  {
+   "company": "SambaNova",
+   "title": "Machine Learning Engineer Intern",
+   "locations": [
+    "Austin, TX",
+    "San Jose, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-26",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004"
+  },
+  {
+   "company": "TikTok",
+   "title": "AI Feature/Computing/Storage Engineer Intern (TikTok Recommendation Ecosystem) - 2027 Start (PhD)",
+   "locations": [
+    "Singapore"
+   ],
+   "phd": "required",
+   "posted": "2026-11-26",
+   "section": "data",
+   "directions": [
+    "recsys"
+   ],
+   "apply": "https://careers.tiktok.com/position/7667928179986827573/detail"
+  },
+  {
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern (Data-Global E-Commerce-Search) - 2027 Start (PhD)",
+   "locations": [
+    "Seattle"
+   ],
+   "phd": "required",
+   "posted": "2026-11-26",
+   "section": "data",
+   "directions": [
+    "recsys"
+   ],
+   "apply": "https://careers.tiktok.com/position/7712192759532357893/detail"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, PhD, Driver Understanding and Evaluation, Large Model Evaluation",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-11-26",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8415223"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI Systems Architecture and Efficient LLM Inference",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-11-25",
+   "section": "systems",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557079428"
+  },
+  {
+   "company": "Mistral AI",
+   "title": "AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD)",
+   "locations": [
+    "Paris, France"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-25",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "rl"
+   ],
+   "apply": "https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b/application"
+  },
+  {
+   "company": "Mistral AI",
+   "title": "AI Scientist - Physics Models (Internship, Masters or Phd)",
+   "locations": [
+    "Paris, France"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-25",
+   "section": "science",
+   "directions": [],
+   "apply": "https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2/application"
+  },
+  {
+   "company": "Samsung Semiconductor",
+   "title": "Intern, LLM Inference Acceleration Architecture (MoE & Attention–FFN Disaggregation)",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-25",
+   "section": "systems",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8216717003"
+  },
   {
    "company": "Amazon",
    "title": "Data Scientist I 6M Intern",
@@ -86,6 +835,33 @@
    "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Armenia-Yerevan/Applied-Research-Intern---2027_JR2030233"
   },
   {
+   "company": "Bactobio",
+   "title": "PhD Intern – Bioinformatics Applied AI (Agentic Workflow Development)",
+   "locations": [
+    "London, UK"
+   ],
+   "phd": "required",
+   "posted": "2026-11-22",
+   "section": "science",
+   "directions": [
+    "llm",
+    "science"
+   ],
+   "apply": "https://bactobio.pinpointhq.com/en/postings/444e4805-52c0-41f0-abdd-075b366f2653"
+  },
+  {
+   "company": "D. E. Shaw",
+   "title": "Quantitative Researcher, Ph.D. Intern (New York) – Summer 2027",
+   "locations": [
+    "New York"
+   ],
+   "phd": "required",
+   "posted": "2026-11-22",
+   "section": "quant",
+   "directions": [],
+   "apply": "https://www.deshaw.com/careers/Quantitative-Researcher-Ph-D-Intern-New-York-Summer-2027-5891"
+  },
+  {
    "company": "Elucid",
    "title": "Machine Learning PhD Intern: Spring 2027",
    "locations": [
@@ -114,59 +890,6 @@
    "apply": "https://itri.applytojob.com/apply/80VyuQ2SoM/EOSLDigital-Circuit-Design-Intern-S200S400"
   },
   {
-   "company": "Bactobio",
-   "title": "PhD Intern – Bioinformatics Applied AI (Agentic Workflow Development)",
-   "locations": [
-    "London, UK"
-   ],
-   "phd": "required",
-   "posted": "2026-11-21",
-   "section": "science",
-   "directions": [
-    "llm",
-    "science"
-   ],
-   "apply": "https://bactobio.pinpointhq.com/en/postings/444e4805-52c0-41f0-abdd-075b366f2653"
-  },
-  {
-   "company": "Campus Americas",
-   "title": "AI Research Intern (PhD), 2027 Summer U.S.",
-   "locations": [
-    "San Francisco, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-11-21",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://campus-americas.icims.com/jobs/26269/ai-research-intern-%28phd%29%2c-2027-summer-u.s./job"
-  },
-  {
-   "company": "D. E. Shaw",
-   "title": "Quantitative Researcher, Ph.D. Intern (New York) – Summer 2027",
-   "locations": [
-    "New York"
-   ],
-   "phd": "required",
-   "posted": "2026-11-21",
-   "section": "quant",
-   "directions": [],
-   "apply": "https://www.deshaw.com/careers/Quantitative-Researcher-Ph-D-Intern-New-York-Summer-2027-5891"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - AI System Architecture Modeling and Performance",
-   "locations": [
-    "Hillsboro, OR"
-   ],
-   "phd": "required",
-   "posted": "2026-11-21",
-   "section": "systems",
-   "directions": [],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557077583"
-  },
-  {
    "company": "miHoYo",
    "title": "LLM Evaluation算法实习生-基模",
    "locations": [
@@ -174,7 +897,7 @@
     "北京"
    ],
    "phd": "preferred",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -189,7 +912,7 @@
     "上海, China"
    ],
    "phd": "preferred",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm"
@@ -204,7 +927,7 @@
     "北京"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -222,7 +945,7 @@
     "北京, China"
    ],
    "phd": "preferred",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "systems",
    "directions": [
     "llm"
@@ -236,7 +959,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "data",
    "directions": [
     "recsys"
@@ -250,7 +973,7 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -265,7 +988,7 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -280,7 +1003,7 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -295,7 +1018,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "systems",
    "directions": [
     "llm",
@@ -310,7 +1033,7 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -326,7 +1049,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm"
@@ -340,7 +1063,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -356,7 +1079,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -371,7 +1094,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -388,7 +1111,7 @@
     "Seattle"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -405,7 +1128,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "systems",
    "directions": [
     "llm"
@@ -419,7 +1142,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "data",
    "directions": [],
    "apply": "https://careers.tiktok.com/position/7602395891774802181/detail"
@@ -431,7 +1154,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "data",
    "directions": [],
    "apply": "https://careers.tiktok.com/position/7673226686054107445/detail"
@@ -443,7 +1166,7 @@
     "Seattle"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "data",
    "directions": [],
    "apply": "https://careers.tiktok.com/position/7532660880120400135/detail"
@@ -455,7 +1178,7 @@
     "Seattle"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "data",
    "directions": [],
    "apply": "https://careers.tiktok.com/position/7532254890627696903/detail"
@@ -467,7 +1190,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "vision",
    "directions": [
     "vision"
@@ -481,7 +1204,7 @@
     "Sydney, Australia"
    ],
    "phd": "preferred",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "speech"
@@ -495,7 +1218,7 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -511,7 +1234,7 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm"
@@ -525,7 +1248,7 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -541,7 +1264,7 @@
     "Sydney, Australia"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "other",
    "directions": [],
    "apply": "https://careers.tiktok.com/position/7660367431023102213/detail"
@@ -553,7 +1276,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -569,7 +1292,7 @@
     "Seattle"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -585,7 +1308,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "other",
    "directions": [],
    "apply": "https://careers.tiktok.com/position/7694045969156426037/detail"
@@ -597,7 +1320,7 @@
     "Seattle"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "other",
    "directions": [],
    "apply": "https://careers.tiktok.com/position/7674029136531015941/detail"
@@ -610,7 +1333,7 @@
     "Seattle"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm"
@@ -625,7 +1348,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -642,7 +1365,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "vision",
    "directions": [
     "vision",
@@ -658,7 +1381,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -675,7 +1398,7 @@
     "Seattle"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -691,7 +1414,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -707,7 +1430,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -723,7 +1446,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "data",
    "directions": [
     "recsys"
@@ -737,7 +1460,7 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -753,7 +1476,7 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -769,7 +1492,7 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "other",
    "directions": [],
    "apply": "https://careers.tiktok.com/position/7666294185007925557/detail"
@@ -781,7 +1504,7 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "data",
    "directions": [
     "recsys"
@@ -795,7 +1518,7 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm"
@@ -809,7 +1532,7 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "data",
    "directions": [
     "recsys"
@@ -823,7 +1546,7 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm"
@@ -837,7 +1560,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "data",
    "directions": [
     "recsys"
@@ -851,7 +1574,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "data",
    "directions": [
     "recsys"
@@ -865,7 +1588,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "data",
    "directions": [
     "recsys"
@@ -879,7 +1602,7 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "other",
    "directions": [],
    "apply": "https://careers.tiktok.com/position/7533150108277623048/detail"
@@ -891,7 +1614,7 @@
     "Sydney, Australia"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "other",
    "directions": [],
    "apply": "https://careers.tiktok.com/position/7613562053996005637/detail"
@@ -903,7 +1626,7 @@
     "Seattle"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "vision",
    "directions": [
     "vision",
@@ -918,7 +1641,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -934,7 +1657,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "data",
    "directions": [
     "recsys"
@@ -948,7 +1671,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -963,7 +1686,7 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -978,7 +1701,7 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -993,7 +1716,7 @@
     "San Diego"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "vision",
    "directions": [],
    "apply": "https://careers.tiktok.com/position/7696664743112788277/detail"
@@ -1005,7 +1728,7 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "systems",
    "directions": [
     "llm",
@@ -1021,7 +1744,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "systems",
    "directions": [
     "recsys"
@@ -1035,7 +1758,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -1052,7 +1775,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -1069,7 +1792,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -1084,7 +1807,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "data",
    "directions": [
     "recsys"
@@ -1098,7 +1821,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -1113,7 +1836,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -1130,7 +1853,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -1147,7 +1870,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "data",
    "directions": [
     "recsys"
@@ -1161,7 +1884,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "data",
    "directions": [
     "recsys"
@@ -1175,7 +1898,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "vision",
    "directions": [
     "vision"
@@ -1189,7 +1912,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "vision",
    "directions": [
     "vision"
@@ -1204,7 +1927,7 @@
     "Seattle"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -1219,7 +1942,7 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -1235,7 +1958,7 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -1252,7 +1975,7 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -1267,7 +1990,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -1283,7 +2006,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -1300,7 +2023,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "llm",
    "directions": [
     "llm",
@@ -1316,7 +2039,7 @@
     "Seattle"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "vision",
    "directions": [
     "vision"
@@ -1330,7 +2053,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "vision",
    "directions": [
     "vision"
@@ -1344,7 +2067,7 @@
     "San Jose"
    ],
    "phd": "required",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "section": "systems",
    "directions": [
     "recsys"
@@ -1358,12 +2081,54 @@
     "Seattle, WA"
    ],
    "phd": "required",
-   "posted": "2026-11-20",
+   "posted": "2026-11-21",
    "section": "science",
    "directions": [
     "science"
    ],
    "apply": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052"
+  },
+  {
+   "company": "Biohub",
+   "title": "AI Research Scientist Intern",
+   "locations": [
+    "New York, NY (hybrid)",
+    "Redwood City, CA (hybrid)"
+   ],
+   "phd": "required",
+   "posted": "2026-11-21",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://job-boards.greenhouse.io/biohub/jobs/8400682"
+  },
+  {
+   "company": "Campus Americas",
+   "title": "AI Research Intern (PhD), 2027 Summer U.S.",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-11-21",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://campus-americas.icims.com/jobs/26269/ai-research-intern-%28phd%29%2c-2027-summer-u.s./job"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI System Architecture Modeling and Performance",
+   "locations": [
+    "Hillsboro, OR",
+    "Redmond, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-11-21",
+   "section": "systems",
+   "directions": [],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557077583"
   },
   {
    "company": "Aisi",
@@ -1381,19 +2146,33 @@
    "apply": "https://job-boards.eu.greenhouse.io/aisi/jobs/5043106101"
   },
   {
-   "company": "Biohub",
-   "title": "AI Research Scientist Intern",
+   "company": "Cartesian",
+   "title": "Applied ML/CS PhD Internship (6+ months)",
    "locations": [
-    "New York, NY (hybrid)",
-    "Redwood City, CA (hybrid)"
+    "Cambridge, MA"
    ],
    "phd": "required",
    "posted": "2026-11-20",
-   "section": "science",
+   "section": "vision",
    "directions": [
-    "science"
+    "vision"
    ],
-   "apply": "https://job-boards.greenhouse.io/biohub/jobs/8400682"
+   "apply": "https://job-boards.greenhouse.io/cartesiansystems/jobs/4515322009"
+  },
+  {
+   "company": "Georgian",
+   "title": "Physical AI & Robotics Intern (2027)",
+   "locations": [
+    "Toronto Headquarters, Canada"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-20",
+   "section": "robotics",
+   "directions": [
+    "rl",
+    "robotics"
+   ],
+   "apply": "https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228/application"
   },
   {
    "company": "Microsoft",
@@ -1412,6 +2191,22 @@
   },
   {
    "company": "Microsoft",
+   "title": "Research Intern - AI Safety, Alignment, and Post-Training",
+   "locations": [
+    "Redmond, WA",
+    "Mountain View, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-11-20",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "safety"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557076142"
+  },
+  {
+   "company": "Microsoft",
    "title": "Research Intern - AI Serving Systems and Hardware - Microsoft Research",
    "locations": [
     "Vancouver, Canada"
@@ -1423,6 +2218,32 @@
     "llm"
    ],
    "apply": "https://apply.careers.microsoft.com/careers/job/1970393557076203"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Deep Learning Group",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-11-20",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557076095"
+  },
+  {
+   "company": "Schonfeld",
+   "title": "2027 PhD Quantitative Research Intern",
+   "locations": [
+    "London, UK"
+   ],
+   "phd": "required",
+   "posted": "2026-11-20",
+   "section": "quant",
+   "directions": [],
+   "apply": "https://job-boards.greenhouse.io/schonfeld/jobs/8400915"
   },
   {
    "company": "Thomson Reuters",
@@ -1453,22 +2274,6 @@
    "apply": "https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-Kingdom-London/Research-Intern---KG---Agentic-AI---ML_JREQ205376"
   },
   {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Agentic AI",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-11-20",
-   "section": "robotics",
-   "directions": [
-    "llm",
-    "rl",
-    "robotics"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8401116"
-  },
-  {
    "company": "Amgen",
    "title": "Grad Intern - Global Patient Safety (Summer 2027)",
    "locations": [
@@ -1483,18 +2288,20 @@
    "apply": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/INTERN-Global-Patient-Safety--Summer-2027-_R-260517"
   },
   {
-   "company": "Cartesian",
-   "title": "Applied ML/CS PhD Internship (6+ months)",
+   "company": "Crusoe",
+   "title": "AI Applied Research PhD Intern, Summer 2027",
    "locations": [
-    "Cambridge, MA"
+    "San Francisco",
+    "CA - US"
    ],
    "phd": "required",
    "posted": "2026-11-19",
-   "section": "vision",
+   "section": "llm",
    "directions": [
-    "vision"
+    "llm",
+    "rl"
    ],
-   "apply": "https://job-boards.greenhouse.io/cartesiansystems/jobs/4515322009"
+   "apply": "https://jobs.ashbyhq.com/Crusoe/8d1d162e-7bed-44fb-aff8-6af75b62937b/application"
   },
   {
    "company": "Genentech",
@@ -1511,19 +2318,16 @@
    "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology---Medicine--CBM--Immunology_202611-129665"
   },
   {
-   "company": "Georgian",
-   "title": "Physical AI & Robotics Intern (2027)",
+   "company": "Lightmatter",
+   "title": "Photonics Circuit Simulation Intern – Summer 2027",
    "locations": [
-    "Toronto Headquarters, Canada"
+    "Mountain View, CA"
    ],
-   "phd": "preferred",
+   "phd": "required",
    "posted": "2026-11-19",
-   "section": "robotics",
-   "directions": [
-    "rl",
-    "robotics"
-   ],
-   "apply": "https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228/application"
+   "section": "systems",
+   "directions": [],
+   "apply": "https://boards.greenhouse.io/lightmatter/jobs/5479849008?gh_jid=5479849008"
   },
   {
    "company": "Microsoft",
@@ -1539,10 +2343,49 @@
   },
   {
    "company": "Microsoft",
-   "title": "Research Intern - AI Safety, Alignment, and Post-Training",
+   "title": "Research Intern - AI Software Systems",
    "locations": [
-    "Redmond, WA",
-    "Mountain View, CA"
+    "Redmond, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-11-19",
+   "section": "other",
+   "directions": [],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557075527"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Computer Vision and Deep Learning",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-19",
+   "section": "vision",
+   "directions": [
+    "vision"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557075490"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Model Foundations for Knowledge & Reasoning - Microsoft Research",
+   "locations": [
+    "Vancouver, Canada"
+   ],
+   "phd": "required",
+   "posted": "2026-11-19",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557075474"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Self-Improving & Secure AI Agents - Microsoft Research",
+   "locations": [
+    "Redmond, WA"
    ],
    "phd": "required",
    "posted": "2026-11-19",
@@ -1551,21 +2394,7 @@
     "llm",
     "safety"
    ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557076142"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Deep Learning Group",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "phd": "required",
-   "posted": "2026-11-19",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557076095"
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557075136"
   },
   {
    "company": "Samsung Semiconductor",
@@ -1583,15 +2412,17 @@
   },
   {
    "company": "Samsung Semiconductor",
-   "title": "Intern, Architecture Research Engineer (Resilient Collective Communications)",
+   "title": "Intern, Architecture Research Engineer (MoE Placement for Serving at Scale)",
    "locations": [
     "San Jose, CA"
    ],
    "phd": "preferred",
    "posted": "2026-11-19",
    "section": "systems",
-   "directions": [],
-   "apply": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8207759003"
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208494003"
   },
   {
    "company": "Samsung Semiconductor",
@@ -1618,18 +2449,6 @@
     "llm"
    ],
    "apply": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208641003"
-  },
-  {
-   "company": "Schonfeld",
-   "title": "2027 PhD Quantitative Research Intern",
-   "locations": [
-    "London, UK"
-   ],
-   "phd": "required",
-   "posted": "2026-11-19",
-   "section": "quant",
-   "directions": [],
-   "apply": "https://job-boards.greenhouse.io/schonfeld/jobs/8400915"
   },
   {
    "company": "Texas Instruments",
@@ -1689,46 +2508,19 @@
    "apply": "https://amat.wd1.myworkdayjobs.com/external/job/GloucesterMA/XMLNAME-2027-Spring-System-Data-Scientist--Analyst-Co-op--MS-or-Phd---Gloucester--MA_R2632175"
   },
   {
-   "company": "Crusoe",
-   "title": "AI Applied Research PhD Intern, Summer 2027",
+   "company": "Careers Peraton",
+   "title": "Summer 2027 Cyber Research Intern",
    "locations": [
-    "San Francisco",
-    "CA - US"
-   ],
-   "phd": "required",
-   "posted": "2026-11-18",
-   "section": "llm",
-   "directions": [
-    "llm",
-    "rl"
-   ],
-   "apply": "https://jobs.ashbyhq.com/Crusoe/8d1d162e-7bed-44fb-aff8-6af75b62937b/application"
-  },
-  {
-   "company": "Lightmatter",
-   "title": "Photonics Circuit Simulation Intern – Summer 2027",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-11-18",
-   "section": "systems",
-   "directions": [],
-   "apply": "https://boards.greenhouse.io/lightmatter/jobs/5479849008?gh_jid=5479849008"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Computer Vision and Deep Learning",
-   "locations": [
-    "Redmond, WA"
+    "Silver Spring, MD",
+    "Basking Ridge, NJ",
+    "Bedford, NH",
+    "West Lafayette, IN"
    ],
    "phd": "preferred",
    "posted": "2026-11-18",
-   "section": "vision",
-   "directions": [
-    "vision"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557075490"
+   "section": "other",
+   "directions": [],
+   "apply": "https://careers-peraton.icims.com/jobs/170120/summer-2027-cyber-research-intern/job"
   },
   {
    "company": "Microsoft",
@@ -1746,46 +2538,50 @@
   },
   {
    "company": "Microsoft",
-   "title": "Research Intern - Model Foundations for Knowledge & Reasoning - Microsoft Research",
+   "title": "Research Intern - Frontier Tuning",
    "locations": [
-    "Vancouver, Canada"
-   ],
-   "phd": "required",
-   "posted": "2026-11-18",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557075474"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Self-Improving & Secure AI Agents - Microsoft Research",
-   "locations": [
-    "Redmond, WA"
+    "Redmond, WA",
+    "Mountain View, CA",
+    "San Francisco, CA",
+    "Sunnyvale, CA",
+    "Baltimore, MD",
+    "New York, NY",
+    "Boston, MA"
    ],
    "phd": "required",
    "posted": "2026-11-18",
    "section": "llm",
    "directions": [
     "llm",
-    "safety"
+    "rl"
    ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557075136"
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557075074"
   },
   {
-   "company": "Samsung Semiconductor",
-   "title": "Intern, Architecture Research Engineer (MoE Placement for Serving at Scale)",
+   "company": "Socket",
+   "title": "Research Intern",
    "locations": [
-    "San Jose, CA"
+    "United States"
    ],
-   "phd": "preferred",
+   "phd": "required",
    "posted": "2026-11-18",
-   "section": "systems",
-   "directions": [
-    "llm"
+   "section": "other",
+   "directions": [],
+   "apply": "https://jobs.ashbyhq.com/socket/7b97ecb2-2fc6-4895-b8d9-7ce4174322e2/application"
+  },
+  {
+   "company": "Toyota Research Institute",
+   "title": "Future Product Innovation Research Intern, Computational Cognitive Science",
+   "locations": [
+    "Los Altos, CA"
    ],
-   "apply": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208494003"
+   "phd": "required",
+   "posted": "2026-11-18",
+   "section": "other",
+   "directions": [
+    "rl"
+   ],
+   "apply": "https://jobs.lever.co/tri/0d74ff26-05cc-4616-bda0-97d821c9452b/apply"
   },
   {
    "company": "Analog Devices",
@@ -1802,19 +2598,34 @@
    "apply": "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Boston/Healthcare-Algorithms-Research-Intern_R268370"
   },
   {
-   "company": "Careers Peraton",
-   "title": "Summer 2027 Cyber Research Intern",
+   "company": "Careershub Shure",
+   "title": "Applied Research Science Intern",
    "locations": [
-    "Silver Spring, MD",
-    "Basking Ridge, NJ",
-    "Bedford, NH",
-    "West Lafayette, IN"
+    "Niles, IL"
    ],
-   "phd": "preferred",
+   "phd": "required",
    "posted": "2026-11-17",
-   "section": "other",
-   "directions": [],
-   "apply": "https://careers-peraton.icims.com/jobs/170120/summer-2027-cyber-research-intern/job"
+   "section": "llm",
+   "directions": [
+    "vision",
+    "speech"
+   ],
+   "apply": "https://careershub-shure.icims.com/jobs/4967/applied-research-science-intern/job"
+  },
+  {
+   "company": "Careersus Shure",
+   "title": "Applied Research Science Intern",
+   "locations": [
+    "Niles, IL"
+   ],
+   "phd": "required",
+   "posted": "2026-11-17",
+   "section": "llm",
+   "directions": [
+    "vision",
+    "speech"
+   ],
+   "apply": "https://careersus-shure.icims.com/jobs/4967/applied-research-science-intern/job"
   },
   {
    "company": "Genentech",
@@ -1873,104 +2684,13 @@
    "apply": "https://careers.google.com/jobs/results/134577198026629830-business-data-scientist-intern/"
   },
   {
-   "company": "Microsoft",
-   "title": "Research Intern - Frontier Tuning",
-   "locations": [
-    "Redmond, WA",
-    "Mountain View, CA",
-    "San Francisco, CA",
-    "Sunnyvale, CA",
-    "Baltimore, MD",
-    "New York, NY",
-    "Boston, MA"
-   ],
-   "phd": "required",
-   "posted": "2026-11-17",
-   "section": "llm",
-   "directions": [
-    "llm",
-    "rl"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557075074"
-  },
-  {
-   "company": "Socket",
-   "title": "Research Intern",
-   "locations": [
-    "United States"
-   ],
-   "phd": "required",
-   "posted": "2026-11-17",
-   "section": "other",
-   "directions": [],
-   "apply": "https://jobs.ashbyhq.com/socket/7b97ecb2-2fc6-4895-b8d9-7ce4174322e2/application"
-  },
-  {
-   "company": "Toyota Research Institute",
-   "title": "Future Product Innovation Research Intern, Computational Cognitive Science",
-   "locations": [
-    "Los Altos, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-11-17",
-   "section": "other",
-   "directions": [
-    "rl"
-   ],
-   "apply": "https://jobs.lever.co/tri/0d74ff26-05cc-4616-bda0-97d821c9452b/apply"
-  },
-  {
-   "company": "Careershub Shure",
-   "title": "Applied Research Science Intern",
-   "locations": [
-    "Niles, IL"
-   ],
-   "phd": "required",
-   "posted": "2026-11-16",
-   "section": "llm",
-   "directions": [
-    "vision",
-    "speech"
-   ],
-   "apply": "https://careershub-shure.icims.com/jobs/4967/applied-research-science-intern/job"
-  },
-  {
-   "company": "Careersus Shure",
-   "title": "Applied Research Science Intern",
-   "locations": [
-    "Niles, IL"
-   ],
-   "phd": "required",
-   "posted": "2026-11-16",
-   "section": "llm",
-   "directions": [
-    "vision",
-    "speech"
-   ],
-   "apply": "https://careersus-shure.icims.com/jobs/4967/applied-research-science-intern/job"
-  },
-  {
-   "company": "GlobalFoundries",
-   "title": "AI-Enabled Computational Materials & Device Engineering PhD Intern, (Summer 2027)",
-   "locations": [
-    "Malta, NY"
-   ],
-   "phd": "required",
-   "posted": "2026-11-16",
-   "section": "science",
-   "directions": [
-    "science"
-   ],
-   "apply": "https://globalfoundries.wd1.myworkdayjobs.com/external/job/USA---New-York---Malta/AI-Enabled-Computational-Materials---Device-Engineering-PhD-Intern---Summer-2027-_JR-2604435"
-  },
-  {
    "company": "Toyota Research Institute",
    "title": "Automated Driving Advanced Development Intern, Machine Learning Research (Cambridge)",
    "locations": [
     "Cambridge, MA"
    ],
    "phd": "preferred",
-   "posted": "2026-11-16",
+   "posted": "2026-11-17",
    "section": "robotics",
    "directions": [
     "vision",
@@ -1986,13 +2706,27 @@
     "Cambridge, MA"
    ],
    "phd": "required",
-   "posted": "2026-11-16",
+   "posted": "2026-11-17",
    "section": "robotics",
    "directions": [
     "vision",
     "robotics"
    ],
    "apply": "https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e/apply"
+  },
+  {
+   "company": "GlobalFoundries",
+   "title": "AI-Enabled Computational Materials & Device Engineering PhD Intern, (Summer 2027)",
+   "locations": [
+    "Malta, NY"
+   ],
+   "phd": "required",
+   "posted": "2026-11-16",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://globalfoundries.wd1.myworkdayjobs.com/external/job/USA---New-York---Malta/AI-Enabled-Computational-Materials---Device-Engineering-PhD-Intern---Summer-2027-_JR-2604435"
   },
   {
    "company": "NetEase",
@@ -2024,6 +2758,105 @@
    "apply": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8293636"
   },
   {
+   "company": "Horizon3",
+   "title": "Research Intern, Adversarial Intelligence",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-14",
+   "section": "other",
+   "directions": [],
+   "apply": "https://jobs.ashbyhq.com/horizon3ai/818f854b-f212-4817-8227-3b9e654d39a2/application"
+  },
+  {
+   "company": "Kineticsystems",
+   "title": "Clinical AI Research Fellowship",
+   "locations": [
+    "Remote"
+   ],
+   "phd": "required",
+   "posted": "2026-11-14",
+   "section": "science",
+   "directions": [
+    "llm",
+    "science",
+    "safety"
+   ],
+   "apply": "https://jobs.ashbyhq.com/kineticsystems/c05daaa9-531d-4b28-99cb-54af82db65c2/application"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI Coding Agents",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-11-14",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557073416"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - MSR Software-Hardware Co-design",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-11-14",
+   "section": "systems",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557073455"
+  },
+  {
+   "company": "Samsung Semiconductor",
+   "title": "Intern, AI Systems Performance Engineer",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-11-14",
+   "section": "systems",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202927003"
+  },
+  {
+   "company": "Samsung Semiconductor",
+   "title": "Intern, ML Compiler (Kernel Auto-Tuning)",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-14",
+   "section": "systems",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203052003"
+  },
+  {
+   "company": "Toyota Research Institute",
+   "title": "Research Intern, Continual Adaptation for Robotics",
+   "locations": [
+    "Cambridge, MA"
+   ],
+   "phd": "required",
+   "posted": "2026-11-14",
+   "section": "robotics",
+   "directions": [
+    "rl",
+    "robotics"
+   ],
+   "apply": "https://jobs.lever.co/tri/6c9002a1-6ed1-42b7-829c-5ba6661446ac/apply"
+  },
+  {
    "company": "Adobe",
    "title": "2027 Intern - Research Scientist",
    "locations": [
@@ -2052,103 +2885,21 @@
    "apply": "https://hubcareers-docusign.icims.com/jobs/30563/applied-science-intern/job"
   },
   {
-   "company": "Horizon3",
-   "title": "Research Intern, Adversarial Intelligence",
+   "company": "Stack AV",
+   "title": "Research Intern (PhD), Autonomy",
    "locations": [
-    "Chicago, IL"
-   ],
-   "phd": "preferred",
-   "posted": "2026-11-13",
-   "section": "other",
-   "directions": [],
-   "apply": "https://jobs.ashbyhq.com/horizon3ai/818f854b-f212-4817-8227-3b9e654d39a2/application"
-  },
-  {
-   "company": "Kineticsystems",
-   "title": "Clinical AI Research Fellowship",
-   "locations": [
-    "Remote"
-   ],
-   "phd": "required",
-   "posted": "2026-11-13",
-   "section": "science",
-   "directions": [
-    "llm",
-    "science",
-    "safety"
-   ],
-   "apply": "https://jobs.ashbyhq.com/kineticsystems/c05daaa9-531d-4b28-99cb-54af82db65c2/application"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - AI Coding Agents",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "phd": "required",
-   "posted": "2026-11-13",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557073416"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - MSR Software-Hardware Co-design",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "phd": "required",
-   "posted": "2026-11-13",
-   "section": "systems",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557073455"
-  },
-  {
-   "company": "Samsung Semiconductor",
-   "title": "Intern, AI Systems Performance Engineer",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-11-13",
-   "section": "systems",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202927003"
-  },
-  {
-   "company": "Samsung Semiconductor",
-   "title": "Intern, ML Compiler (Kernel Auto-Tuning)",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-11-13",
-   "section": "systems",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203052003"
-  },
-  {
-   "company": "Toyota Research Institute",
-   "title": "Research Intern, Continual Adaptation for Robotics",
-   "locations": [
-    "Cambridge, MA"
+    "Pittsburgh, PA",
+    "Remote (US)"
    ],
    "phd": "required",
    "posted": "2026-11-13",
    "section": "robotics",
    "directions": [
-    "rl",
-    "robotics"
+    "vision",
+    "robotics",
+    "driving"
    ],
-   "apply": "https://jobs.lever.co/tri/6c9002a1-6ed1-42b7-829c-5ba6661446ac/apply"
+   "apply": "https://job-boards.greenhouse.io/stackav/jobs/5287594007"
   },
   {
    "company": "Arm",
@@ -2161,6 +2912,34 @@
    "section": "other",
    "directions": [],
    "apply": "https://careers.arm.com/job/seattle/intern-research-scientist-ai/33099/103208989872"
+  },
+  {
+   "company": "Lightmatter",
+   "title": "Chip Architecture Intern – Summer 2027",
+   "locations": [
+    "Boston, MA",
+    "Mountain View, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-11-12",
+   "section": "systems",
+   "directions": [],
+   "apply": "https://boards.greenhouse.io/lightmatter/jobs/5468924008?gh_jid=5468924008"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Cambridge Internship Program: MSRC AI Security Research",
+   "locations": [
+    "Cambridge, UK"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-12",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "safety"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557070382"
   },
   {
    "company": "Rhoda AI",
@@ -2178,21 +2957,18 @@
    "apply": "https://jobs.ashbyhq.com/rhoda-ai/20056166-79de-420b-8569-d0b15ee83599/application"
   },
   {
-   "company": "Stack AV",
-   "title": "Research Intern (PhD), Autonomy",
+   "company": "Samsung Semiconductor",
+   "title": "Intern, AI System Architecture Research Scientist",
    "locations": [
-    "Pittsburgh, PA",
-    "Remote (US)"
+    "San Jose, CA"
    ],
    "phd": "required",
    "posted": "2026-11-12",
-   "section": "robotics",
+   "section": "systems",
    "directions": [
-    "vision",
-    "robotics",
-    "driving"
+    "llm"
    ],
-   "apply": "https://job-boards.greenhouse.io/stackav/jobs/5287594007"
+   "apply": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197305003"
   },
   {
    "company": "Toyota Research Institute",
@@ -2219,6 +2995,20 @@
    "apply": "https://jobs.lever.co/tri/ad346610-e4a6-4cd2-a357-11d731b136a2/apply"
   },
   {
+   "company": "Genesis Molecular AI",
+   "title": "Computational Chemistry Intern - 2027",
+   "locations": [
+    "San Mateo, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-11",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://jobs.ashbyhq.com/genesis-molecular-ai/3de36849-b8da-4da9-bd22-d706343db9e1/application"
+  },
+  {
    "company": "Hewlett Packard Enterprise",
    "title": "Large-Scale Integrated Photonics Lab Research Associate Intern",
    "locations": [
@@ -2231,75 +3021,48 @@
    "apply": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/Large-Scale-Integrated-Photonics-Lab-Research-Associate-Intern_1218729"
   },
   {
-   "company": "Lightmatter",
-   "title": "Chip Architecture Intern – Summer 2027",
-   "locations": [
-    "Boston, MA",
-    "Mountain View, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-11-11",
-   "section": "systems",
-   "directions": [],
-   "apply": "https://boards.greenhouse.io/lightmatter/jobs/5468924008?gh_jid=5468924008"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Cambridge Internship Program: MSRC AI Security Research",
-   "locations": [
-    "Cambridge, UK"
-   ],
-   "phd": "preferred",
-   "posted": "2026-11-11",
-   "section": "llm",
-   "directions": [
-    "llm",
-    "safety"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557070382"
-  },
-  {
-   "company": "Samsung Semiconductor",
-   "title": "Intern, AI System Architecture Research Scientist",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-11-11",
-   "section": "systems",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197305003"
-  },
-  {
-   "company": "Genesis Molecular AI",
-   "title": "Computational Chemistry Intern - 2027",
-   "locations": [
-    "San Mateo, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-11-10",
-   "section": "science",
-   "directions": [
-    "science"
-   ],
-   "apply": "https://jobs.ashbyhq.com/genesis-molecular-ai/3de36849-b8da-4da9-bd22-d706343db9e1/application"
-  },
-  {
    "company": "Toyota Research Institute",
    "title": "Human-Centered AI Research Intern, Causal Reasoning Models (Summer 2027)",
    "locations": [
     "Los Altos, CA"
    ],
    "phd": "required",
-   "posted": "2026-11-10",
+   "posted": "2026-11-11",
    "section": "llm",
    "directions": [
     "llm",
     "safety"
    ],
    "apply": "https://jobs.lever.co/tri/be41a03c-460e-4ff7-b817-f012aa1c4b37/apply"
+  },
+  {
+   "company": "Careers Cotiviti",
+   "title": "Intern - Generative AI/Agentic AI/Research",
+   "locations": [
+    "Remote (US)"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-10",
+   "section": "science",
+   "directions": [
+    "llm",
+    "science"
+   ],
+   "apply": "https://careers-cotiviti.icims.com/jobs/18929/intern---generative-ai-agentic-ai-research/job"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Next-Generation AI Agents",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-11-10",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557070079"
   },
   {
    "company": "Analog Devices",
@@ -2326,21 +3089,6 @@
     "science"
    ],
    "apply": "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Boston/Machine-Learning-for-Computational-Sensing-Research-Intern_R268371"
-  },
-  {
-   "company": "Careers Cotiviti",
-   "title": "Intern - Generative AI/Agentic AI/Research",
-   "locations": [
-    "Remote (US)"
-   ],
-   "phd": "preferred",
-   "posted": "2026-11-09",
-   "section": "science",
-   "directions": [
-    "llm",
-    "science"
-   ],
-   "apply": "https://careers-cotiviti.icims.com/jobs/18929/intern---generative-ai-agentic-ai-research/job"
   },
   {
    "company": "General Motors",
@@ -2383,27 +3131,13 @@
    "apply": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Advanced-Algorithm-Intern_2641569-1"
   },
   {
-   "company": "Microsoft",
-   "title": "Research Intern - Next-Generation AI Agents",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "phd": "required",
-   "posted": "2026-11-09",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557070079"
-  },
-  {
    "company": "NetEase",
    "title": "游戏技术美术AITA(Agent研发向日常实习生)",
    "locations": [
     "杭州市, China"
    ],
    "phd": "preferred",
-   "posted": "2026-11-08",
+   "posted": "2026-11-09",
    "section": "llm",
    "directions": [
     "llm",
@@ -2419,7 +3153,7 @@
     "Pittsburgh, PA"
    ],
    "phd": "required",
-   "posted": "2026-11-06",
+   "posted": "2026-11-07",
    "section": "llm",
    "directions": [
     "llm"
@@ -2433,7 +3167,7 @@
     "Calabasas, CA"
    ],
    "phd": "required",
-   "posted": "2026-11-06",
+   "posted": "2026-11-07",
    "section": "llm",
    "directions": [
     "llm"
@@ -2447,7 +3181,7 @@
     "Calabasas, CA"
    ],
    "phd": "required",
-   "posted": "2026-11-06",
+   "posted": "2026-11-07",
    "section": "llm",
    "directions": [
     "llm",
@@ -2462,7 +3196,7 @@
     "Calabasas, CA"
    ],
    "phd": "required",
-   "posted": "2026-11-06",
+   "posted": "2026-11-07",
    "section": "other",
    "directions": [],
    "apply": "https://jobs.keysight.com/jobs/54742"
@@ -2474,12 +3208,97 @@
     "San Francisco, CA"
    ],
    "phd": "required",
-   "posted": "2026-11-06",
+   "posted": "2026-11-07",
    "section": "science",
    "directions": [
     "science"
    ],
    "apply": "https://job-boards.greenhouse.io/lilasciences/jobs/4480337009"
+  },
+  {
+   "company": "Rivian",
+   "title": "UIUC Research Park Intern - ML AI Motor Controls Algorithm",
+   "locations": [
+    "Champaign, IL"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-07",
+   "section": "robotics",
+   "directions": [],
+   "apply": "https://careers.rivian.com/careers-home/jobs/35896"
+  },
+  {
+   "company": "Toyota Research Institute",
+   "title": "Robotics Intern, World Action Models for Robot Policy",
+   "locations": [
+    "Cambridge, MA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-07",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics"
+   ],
+   "apply": "https://jobs.lever.co/tri/e1ed2b1f-d345-4e7c-b963-76195369538d/apply"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model)",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-07",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8358262"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, PhD, Machine Learning - Generative World Models & Controllable Simulation",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-11-07",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8351210"
+  },
+  {
+   "company": "Betterhelpcom",
+   "title": "Data Science Extern",
+   "locations": [
+    "Remote (US)"
+   ],
+   "phd": "required",
+   "posted": "2026-11-06",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://job-boards.greenhouse.io/betterhelpcom/jobs/5439919008"
+  },
+  {
+   "company": "Keysight Technologies",
+   "title": "Machine Learning — PhD Intern (Benchmarking for Inverse Design and Optimization)",
+   "locations": [
+    "Spain-Barcelona WTC-Keysight, Spain"
+   ],
+   "phd": "required",
+   "posted": "2026-11-06",
+   "section": "other",
+   "directions": [],
+   "apply": "https://jobs.keysight.com/jobs/55049"
   },
   {
    "company": "NVIDIA",
@@ -2510,89 +3329,31 @@
    "apply": "https://careers.qualcomm.com/careers/job/446722003217"
   },
   {
-   "company": "Rivian",
-   "title": "UIUC Research Park Intern - ML AI Motor Controls Algorithm",
+   "company": "Trajectory",
+   "title": "Member of Technical Staff - Research Intern",
    "locations": [
-    "Champaign, IL"
+    "San Francisco"
    ],
    "phd": "preferred",
    "posted": "2026-11-06",
-   "section": "robotics",
-   "directions": [],
-   "apply": "https://careers.rivian.com/careers-home/jobs/35896"
-  },
-  {
-   "company": "Toyota Research Institute",
-   "title": "Robotics Intern, World Action Models for Robot Policy",
-   "locations": [
-    "Cambridge, MA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-11-06",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "robotics"
-   ],
-   "apply": "https://jobs.lever.co/tri/e1ed2b1f-d345-4e7c-b963-76195369538d/apply"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model)",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-11-06",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8358262"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Machine Learning - Generative World Models & Controllable Simulation",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-11-06",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8351210"
-  },
-  {
-   "company": "Betterhelpcom",
-   "title": "Data Science Extern",
-   "locations": [
-    "Remote (US)"
-   ],
-   "phd": "required",
-   "posted": "2026-11-05",
    "section": "llm",
    "directions": [
-    "llm"
+    "llm",
+    "rl"
    ],
-   "apply": "https://job-boards.greenhouse.io/betterhelpcom/jobs/5439919008"
+   "apply": "https://jobs.ashbyhq.com/trajectory/a3fd075c-2480-4567-9bec-e587f2208ac8/application"
   },
   {
-   "company": "Keysight Technologies",
-   "title": "Machine Learning — PhD Intern (Benchmarking for Inverse Design and Optimization)",
+   "company": "Microsoft",
+   "title": "Data Science: PhD Internship Opportunities - Redmond",
    "locations": [
-    "Spain-Barcelona WTC-Keysight, Spain"
+    "Redmond, WA"
    ],
    "phd": "required",
    "posted": "2026-11-05",
-   "section": "other",
+   "section": "data",
    "directions": [],
-   "apply": "https://jobs.keysight.com/jobs/55049"
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393556982928"
   },
   {
    "company": "PayPal",
@@ -2607,19 +3368,34 @@
    "apply": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-PhD-Intern---Summer-2027_R0138579"
   },
   {
-   "company": "Trajectory",
-   "title": "Member of Technical Staff - Research Intern",
+   "company": "Toyota Research Institute",
+   "title": "Automated Driving Advanced Development Intern, Machine Learning Research",
    "locations": [
-    "San Francisco"
+    "Los Altos, CA"
    ],
-   "phd": "preferred",
+   "phd": "required",
+   "posted": "2026-11-05",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://jobs.lever.co/tri/e7cc38d2-2b08-4349-b322-4d56cac9fb1b/apply"
+  },
+  {
+   "company": "Toyota Research Institute",
+   "title": "Human-Centered AI Research Intern, Human Language Models",
+   "locations": [
+    "Los Altos, CA"
+   ],
+   "phd": "required",
    "posted": "2026-11-05",
    "section": "llm",
    "directions": [
-    "llm",
-    "rl"
+    "llm"
    ],
-   "apply": "https://jobs.ashbyhq.com/trajectory/a3fd075c-2480-4567-9bec-e587f2208ac8/application"
+   "apply": "https://jobs.lever.co/tri/d4184c04-b963-489a-9a0b-91bc57d6267e/apply"
   },
   {
    "company": "Intel",
@@ -2636,30 +3412,48 @@
    "apply": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Robotics-PhD-Intern_JR0288833"
   },
   {
-   "company": "Microsoft",
-   "title": "Data Science: PhD Internship Opportunities - Redmond",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "phd": "required",
-   "posted": "2026-11-04",
-   "section": "data",
-   "directions": [],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393556982928"
-  },
-  {
    "company": "Toyota Research Institute",
-   "title": "Human-Centered AI Research Intern, Human Language Models",
+   "title": "Bridging Atomistic Modeling to Real Electrochemical Systems Modeling Intern",
    "locations": [
     "Los Altos, CA"
    ],
    "phd": "required",
    "posted": "2026-11-04",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://jobs.lever.co/tri/44812007-50a8-49e6-87ed-3fac9fa6b418/apply"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Coding Agents & Post-Training Optimization",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-11-03",
    "section": "llm",
    "directions": [
-    "llm"
+    "llm",
+    "rl"
    ],
-   "apply": "https://jobs.lever.co/tri/d4184c04-b963-489a-9a0b-91bc57d6267e/apply"
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557053024"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Speech Processing",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-11-03",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "speech"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557053016"
   },
   {
    "company": "Qualcomm",
@@ -2676,6 +3470,20 @@
    "apply": "https://careers.qualcomm.com/careers/job/446721932621"
   },
   {
+   "company": "Samsung Semiconductor",
+   "title": "Intern, AI Application Engineer",
+   "locations": [
+    "Folsom, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-03",
+   "section": "systems",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8163994003"
+  },
+  {
    "company": "Sanofi",
    "title": "2027 Summer Intern EGDS Morristown NJ",
    "locations": [
@@ -2690,86 +3498,34 @@
    "apply": "https://sanofi.wd3.myworkdayjobs.com/sanoficareers/job/Morristown-NJ/XMLNAME-2027-Summer-Intern-EGDS-Morristown-NJ_R2870002"
   },
   {
-   "company": "Toyota Research Institute",
-   "title": "Bridging Atomistic Modeling to Real Electrochemical Systems Modeling Intern",
+   "company": "Lila Sciences",
+   "title": "Co-Op, AI-Driven Equation Discovery",
    "locations": [
-    "Los Altos, CA"
+    "Cambridge, MA",
+    "San Francisco, CA"
    ],
-   "phd": "required",
-   "posted": "2026-11-03",
+   "phd": "preferred",
+   "posted": "2026-10-31",
    "section": "science",
    "directions": [
     "science"
    ],
-   "apply": "https://jobs.lever.co/tri/44812007-50a8-49e6-87ed-3fac9fa6b418/apply"
-  },
-  {
-   "company": "Careers Kinaxis",
-   "title": "Intern AI&ML Researcher",
-   "locations": [
-    "Remote (Canada)"
-   ],
-   "phd": "preferred",
-   "posted": "2026-11-02",
-   "section": "other",
-   "directions": [],
-   "apply": "https://careers-kinaxis.icims.com/jobs/35465/intern-ai%26ml-researcher/job"
+   "apply": "https://job-boards.greenhouse.io/lilasciences/jobs/4469152009"
   },
   {
    "company": "Microsoft",
-   "title": "Research Intern - Coding Agents & Post-Training Optimization",
+   "title": "Research Intern - Office of Applied Research",
    "locations": [
-    "Redmond, WA"
+    "Redmond, WA",
+    "New York, NY"
    ],
    "phd": "required",
-   "posted": "2026-11-02",
+   "posted": "2026-10-31",
    "section": "llm",
-   "directions": [
-    "llm",
-    "rl"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557053024"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Speech Processing",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "phd": "required",
-   "posted": "2026-11-02",
-   "section": "llm",
-   "directions": [
-    "llm",
-    "speech"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557053016"
-  },
-  {
-   "company": "Samsung Semiconductor",
-   "title": "Intern, AI Application Engineer",
-   "locations": [
-    "Folsom, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-11-02",
-   "section": "systems",
    "directions": [
     "llm"
    ],
-   "apply": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8163994003"
-  },
-  {
-   "company": "A16z",
-   "title": "Research Intern, Frontier",
-   "locations": [
-    "New York, NY"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-31",
-   "section": "other",
-   "directions": [],
-   "apply": "https://a16z.com/about/jobs/?gh_jid=8046730003"
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557051409"
   },
   {
    "company": "Sierra",
@@ -2786,6 +3542,69 @@
    "apply": "https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081/application"
   },
   {
+   "company": "Stripe",
+   "title": "PhD Machine Learning Engineer, Intern",
+   "locations": [
+    "San Francisco",
+    "New York City",
+    "Seattle",
+    "Toronto, Canada"
+   ],
+   "phd": "required",
+   "posted": "2026-10-31",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://stripe.com/jobs/search?gh_jid=8328662"
+  },
+  {
+   "company": "Toyota Research Institute",
+   "title": "Accelerated Science Intern, Representation Learning for Molecules and Materials",
+   "locations": [
+    "Los Altos, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-31",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://jobs.lever.co/tri/9c851b9d-169d-4bb3-b164-828098e077e7/apply"
+  },
+  {
+   "company": "Toyota Research Institute",
+   "title": "Machine Learning/Agentic AI Intern",
+   "locations": [
+    "Cambridge, MA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-31",
+   "section": "robotics",
+   "directions": [
+    "rl",
+    "robotics"
+   ],
+   "apply": "https://jobs.lever.co/tri/f8c9ed26-4574-4ad2-954b-b7f5ec365495/apply"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, PhD, Research Scientist Intern",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-31",
+   "section": "robotics",
+   "directions": [
+    "llm",
+    "vision",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8337719"
+  },
+  {
    "company": "Hewlett Packard Enterprise",
    "title": "Research/PhD",
    "locations": [
@@ -2798,19 +3617,18 @@
    "apply": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bengaluru-Karntaka-India/Research-PhD_1191423"
   },
   {
-   "company": "Lila Sciences",
-   "title": "Co-Op, AI-Driven Equation Discovery",
+   "company": "Microsoft",
+   "title": "Applied Science: PhD Internship Opportunities, Turing",
    "locations": [
-    "Cambridge, MA",
-    "San Francisco, CA"
+    "Redmond, WA"
    ],
-   "phd": "preferred",
+   "phd": "required",
    "posted": "2026-10-30",
-   "section": "science",
+   "section": "llm",
    "directions": [
-    "science"
+    "llm"
    ],
-   "apply": "https://job-boards.greenhouse.io/lilasciences/jobs/4469152009"
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557050154"
   },
   {
    "company": "Microsoft",
@@ -2827,82 +3645,83 @@
    "apply": "https://apply.careers.microsoft.com/careers/job/1970393557050102"
   },
   {
-   "company": "Microsoft",
-   "title": "Research Intern - Office of Applied Research",
-   "locations": [
-    "Redmond, WA",
-    "New York, NY"
-   ],
-   "phd": "required",
-   "posted": "2026-10-30",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557051409"
-  },
-  {
-   "company": "Stripe",
-   "title": "PhD Machine Learning Engineer, Intern",
-   "locations": [
-    "San Francisco",
-    "New York City",
-    "Seattle",
-    "Toronto, Canada"
-   ],
-   "phd": "required",
-   "posted": "2026-10-30",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://stripe.com/jobs/search?gh_jid=8328662"
-  },
-  {
    "company": "Toyota Research Institute",
-   "title": "Accelerated Science Intern, Representation Learning for Molecules and Materials",
+   "title": "Human Interactive Driving Research Intern, Decision-Making for Driving at the Limits",
    "locations": [
     "Los Altos, CA"
    ],
    "phd": "required",
    "posted": "2026-10-30",
-   "section": "science",
+   "section": "robotics",
    "directions": [
-    "science"
+    "robotics",
+    "driving"
    ],
-   "apply": "https://jobs.lever.co/tri/9c851b9d-169d-4bb3-b164-828098e077e7/apply"
+   "apply": "https://jobs.lever.co/tri/3e69a8d4-6286-4d00-8677-7597e98fdb56/apply"
   },
   {
    "company": "Toyota Research Institute",
-   "title": "Machine Learning/Agentic AI Intern",
+   "title": "Human Interactive Driving Research Intern, Learning-Based Control for Safe Autonomous Driving",
    "locations": [
-    "Cambridge, MA"
+    "Los Altos, CA"
    ],
-   "phd": "required",
+   "phd": "preferred",
    "posted": "2026-10-30",
    "section": "robotics",
    "directions": [
-    "rl",
-    "robotics"
+    "robotics",
+    "driving",
+    "safety"
    ],
-   "apply": "https://jobs.lever.co/tri/f8c9ed26-4574-4ad2-954b-b7f5ec365495/apply"
+   "apply": "https://jobs.lever.co/tri/e67d9f3e-f731-4f66-ab87-bdc45fe45d88/apply"
   },
   {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Research Scientist Intern",
+   "company": "Toyota Research Institute",
+   "title": "Human Interactive Driving Research Intern, Perception for Driving at the Limits",
    "locations": [
-    "Mountain View, CA"
+    "Los Altos, CA"
    ],
    "phd": "required",
    "posted": "2026-10-30",
    "section": "robotics",
    "directions": [
-    "llm",
     "vision",
     "robotics",
     "driving"
    ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8337719"
+   "apply": "https://jobs.lever.co/tri/33c33641-756d-4cd1-8238-0100af2224b8/apply"
+  },
+  {
+   "company": "Toyota Research Institute",
+   "title": "Human Interactive Driving Research Intern, World Models",
+   "locations": [
+    "Los Altos, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-30",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "rl",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://jobs.lever.co/tri/828d98d0-f914-404f-b537-5d05236128bb/apply"
+  },
+  {
+   "company": "Toyota Research Institute",
+   "title": "Robotics Intern, Human-Machine Interaction Research",
+   "locations": [
+    "Los Altos, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-30",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics"
+   ],
+   "apply": "https://jobs.lever.co/tri/16336213-1880-482f-87d0-b15fa4141047/apply"
   },
   {
    "company": "Deutsche Bank",
@@ -2930,20 +3749,6 @@
   },
   {
    "company": "Microsoft",
-   "title": "Applied Science: PhD Internship Opportunities, Turing",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-29",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557050154"
-  },
-  {
-   "company": "Microsoft",
    "title": "Microsoft Research Cambridge Internship Program - Machine Intelligence",
    "locations": [
     "Cambridge, UK"
@@ -2953,6 +3758,20 @@
    "section": "other",
    "directions": [],
    "apply": "https://apply.careers.microsoft.com/careers/job/1970393557050083"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Machine Learning and Optimization - Redmond",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-29",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557049981"
   },
   {
    "company": "NVIDIA",
@@ -2968,85 +3787,6 @@
     "robotics"
    ],
    "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Korea-Seoul/PhD-Researcher-Intern--World-Foundation-Models_JR2028487"
-  },
-  {
-   "company": "Toyota Research Institute",
-   "title": "Human Interactive Driving Research Intern, Decision-Making for Driving at the Limits",
-   "locations": [
-    "Los Altos, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-29",
-   "section": "robotics",
-   "directions": [
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://jobs.lever.co/tri/3e69a8d4-6286-4d00-8677-7597e98fdb56/apply"
-  },
-  {
-   "company": "Toyota Research Institute",
-   "title": "Human Interactive Driving Research Intern, Learning-Based Control for Safe Autonomous Driving",
-   "locations": [
-    "Los Altos, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-29",
-   "section": "robotics",
-   "directions": [
-    "robotics",
-    "driving",
-    "safety"
-   ],
-   "apply": "https://jobs.lever.co/tri/e67d9f3e-f731-4f66-ab87-bdc45fe45d88/apply"
-  },
-  {
-   "company": "Toyota Research Institute",
-   "title": "Human Interactive Driving Research Intern, Perception for Driving at the Limits",
-   "locations": [
-    "Los Altos, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-29",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://jobs.lever.co/tri/33c33641-756d-4cd1-8238-0100af2224b8/apply"
-  },
-  {
-   "company": "Toyota Research Institute",
-   "title": "Human Interactive Driving Research Intern, World Models",
-   "locations": [
-    "Los Altos, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-29",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "rl",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://jobs.lever.co/tri/828d98d0-f914-404f-b537-5d05236128bb/apply"
-  },
-  {
-   "company": "Toyota Research Institute",
-   "title": "Robotics Intern, Human-Machine Interaction Research",
-   "locations": [
-    "Los Altos, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-29",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "robotics"
-   ],
-   "apply": "https://jobs.lever.co/tri/16336213-1880-482f-87d0-b15fa4141047/apply"
   },
   {
    "company": "Boston Dynamics",
@@ -3078,18 +3818,19 @@
    "apply": "https://job-boards.greenhouse.io/hackerrank/jobs/8281055"
   },
   {
-   "company": "Microsoft",
-   "title": "Research Intern - Machine Learning and Optimization - Redmond",
+   "company": "Ai2",
+   "title": "Research Internship, Open Ecosystem",
    "locations": [
-    "Redmond, WA"
+    "Seattle, WA"
    ],
-   "phd": "required",
-   "posted": "2026-10-28",
+   "phd": "preferred",
+   "posted": "2026-10-27",
    "section": "llm",
    "directions": [
-    "llm"
+    "llm",
+    "vision"
    ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557049981"
+   "apply": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8319350"
   },
   {
    "company": "Intel",
@@ -3106,6 +3847,36 @@
    "apply": "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/AI-Software-Engineering-PhD-Intern_JR0286730"
   },
   {
+   "company": "Lila Sciences",
+   "title": "Co-Op, Agentic Simulations for Materials Science",
+   "locations": [
+    "Cambridge, MA",
+    "San Francisco, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-10-27",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://job-boards.greenhouse.io/lilasciences/jobs/4465059009"
+  },
+  {
+   "company": "Lila Sciences",
+   "title": "Co-Op, Reaction Prediction & Benchmarking",
+   "locations": [
+    "Cambridge, MA",
+    "San Francisco, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-10-27",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://job-boards.greenhouse.io/lilasciences/jobs/4465064009"
+  },
+  {
    "company": "Saviynt",
    "title": "Research Scientist Intern - PhD",
    "locations": [
@@ -3118,6 +3889,21 @@
     "safety"
    ],
    "apply": "https://jobs.lever.co/saviynt/183188c3-c043-4f91-b3f0-30ec4961f4c7/apply"
+  },
+  {
+   "company": "Skydio",
+   "title": "Autonomy Engineer Intern, Reinforcement Learning, 2027 (Zurich)",
+   "locations": [
+    "Zurich, Switzerland"
+   ],
+   "phd": "required",
+   "posted": "2026-10-27",
+   "section": "robotics",
+   "directions": [
+    "rl",
+    "robotics"
+   ],
+   "apply": "https://jobs.ashbyhq.com/skydio/bdf927bf-8ec0-4bf4-9145-8211db836b6a/application"
   },
   {
    "company": "Sony",
@@ -3137,64 +3923,51 @@
    "apply": "https://sonyglobal.wd1.myworkdayjobs.com/sonyglobalcareers/job/Remote---New-York/Engineering-Intern--AI-Ethics-_JR-119784"
   },
   {
-   "company": "Ai2",
-   "title": "Research Internship, Open Ecosystem",
+   "company": "Toyota Research Institute",
+   "title": "Robotics Intern - Trustworthy Learning under Uncertainty",
    "locations": [
-    "Seattle, WA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-26",
-   "section": "llm",
-   "directions": [
-    "llm",
-    "vision"
-   ],
-   "apply": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8319350"
-  },
-  {
-   "company": "Lila Sciences",
-   "title": "Co-Op, Agentic Simulations for Materials Science",
-   "locations": [
-    "Cambridge, MA",
-    "San Francisco, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-26",
-   "section": "science",
-   "directions": [
-    "science"
-   ],
-   "apply": "https://job-boards.greenhouse.io/lilasciences/jobs/4465059009"
-  },
-  {
-   "company": "Lila Sciences",
-   "title": "Co-Op, Reaction Prediction & Benchmarking",
-   "locations": [
-    "Cambridge, MA",
-    "San Francisco, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-26",
-   "section": "science",
-   "directions": [
-    "science"
-   ],
-   "apply": "https://job-boards.greenhouse.io/lilasciences/jobs/4465064009"
-  },
-  {
-   "company": "Skydio",
-   "title": "Autonomy Engineer Intern, Reinforcement Learning, 2027 (Zurich)",
-   "locations": [
-    "Zurich, Switzerland"
+    "Los Altos, CA"
    ],
    "phd": "required",
-   "posted": "2026-10-26",
+   "posted": "2026-10-27",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "rl",
+    "robotics",
+    "safety"
+   ],
+   "apply": "https://jobs.lever.co/tri/6f60ff79-c902-466a-912c-7ab849ce6424/apply"
+  },
+  {
+   "company": "Toyota Research Institute",
+   "title": "Robotics Intern, Post-Training and Continual Learning",
+   "locations": [
+    "Los Altos, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-27",
    "section": "robotics",
    "directions": [
     "rl",
     "robotics"
    ],
-   "apply": "https://jobs.ashbyhq.com/skydio/bdf927bf-8ec0-4bf4-9145-8211db836b6a/application"
+   "apply": "https://jobs.lever.co/tri/f6541d1f-b72f-456f-829f-bf118ac10c43/apply"
+  },
+  {
+   "company": "Toyota Research Institute",
+   "title": "Robotics Intern, World Foundation Models",
+   "locations": [
+    "Los Altos, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-27",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics"
+   ],
+   "apply": "https://jobs.lever.co/tri/016bbb58-857a-4367-b1aa-0cdc9f818478/apply"
   },
   {
    "company": "Skydio",
@@ -3212,67 +3985,6 @@
    "apply": "https://jobs.ashbyhq.com/skydio/f1a72f5b-6157-47c1-8de9-379a32c7419f/application"
   },
   {
-   "company": "Toyota Research Institute",
-   "title": "Robotics Intern - Trustworthy Learning under Uncertainty",
-   "locations": [
-    "Los Altos, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-26",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "rl",
-    "robotics",
-    "safety"
-   ],
-   "apply": "https://jobs.lever.co/tri/6f60ff79-c902-466a-912c-7ab849ce6424/apply"
-  },
-  {
-   "company": "Toyota Research Institute",
-   "title": "Robotics Intern, Post-Training and Continual Learning",
-   "locations": [
-    "Los Altos, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-26",
-   "section": "robotics",
-   "directions": [
-    "rl",
-    "robotics"
-   ],
-   "apply": "https://jobs.lever.co/tri/f6541d1f-b72f-456f-829f-bf118ac10c43/apply"
-  },
-  {
-   "company": "Toyota Research Institute",
-   "title": "Robotics Intern, World Foundation Models",
-   "locations": [
-    "Los Altos, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-26",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "robotics"
-   ],
-   "apply": "https://jobs.lever.co/tri/016bbb58-857a-4367-b1aa-0cdc9f818478/apply"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Research Intern, Robotics - 2027",
-   "locations": [
-    "Pasir Panjang, Singapore"
-   ],
-   "phd": "required",
-   "posted": "2026-10-24",
-   "section": "robotics",
-   "directions": [
-    "robotics"
-   ],
-   "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Singapore-Pasir-Panjang/Research-Intern--Robotics---2027_JR2028499"
-  },
-  {
    "company": "NVIDIA",
    "title": "Research Intern, Robotics — NVIDIA Research",
    "locations": [
@@ -3285,6 +3997,68 @@
     "robotics"
    ],
    "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Singapore-Pasir-Panjang/Research-Intern--Robotics---NVIDIA-Research_JR2028498"
+  },
+  {
+   "company": "Tracelabs",
+   "title": "Research Intern",
+   "locations": [
+    "New York City"
+   ],
+   "phd": "preferred",
+   "posted": "2026-10-24",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics"
+   ],
+   "apply": "https://jobs.ashbyhq.com/tracelabs/68034b74-c6d1-4f10-afb4-b3912efe7e96/application"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-10-24",
+   "section": "systems",
+   "directions": [
+    "rl",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8287385"
+  },
+  {
+   "company": "Careers Cotiviti",
+   "title": "Intern AI Engineer, Early-Career – LLM Context & Data Layer (Healthcare)",
+   "locations": [
+    "Remote (US)"
+   ],
+   "phd": "preferred",
+   "posted": "2026-10-23",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://careers-cotiviti.icims.com/jobs/19531/intern-ai-engineer%2c-early-career-%e2%80%93-llm-context-%26-data-layer-%28healthcare%29/job"
+  },
+  {
+   "company": "Cssmerge",
+   "title": "AI Research Intern (PhD)",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-23",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "rl",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://job-boards.greenhouse.io/cssmerge/jobs/8909115002"
   },
   {
    "company": "Intel",
@@ -3318,10 +4092,10 @@
    "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/China-Shanghai/Reinforcement-Learning-and-World-Model-for-Autonomous-Simulation-Intern---2027_JR2028022"
   },
   {
-   "company": "Tracelabs",
-   "title": "Research Intern",
+   "company": "Toyota Research Institute",
+   "title": "Human Aware Interactions and Learning Intern",
    "locations": [
-    "New York City"
+    "Cambridge, MA"
    ],
    "phd": "preferred",
    "posted": "2026-10-23",
@@ -3330,46 +4104,48 @@
     "vision",
     "robotics"
    ],
-   "apply": "https://jobs.ashbyhq.com/tracelabs/68034b74-c6d1-4f10-afb4-b3912efe7e96/application"
+   "apply": "https://jobs.lever.co/tri/71e99c38-aa29-4414-956d-cc526644b9b7/apply"
   },
   {
    "company": "Waymo",
-   "title": "2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency",
+   "title": "2027 Summer Intern, PhD, AI Foundations - Recipes",
    "locations": [
     "Mountain View, CA"
    ],
-   "phd": "preferred",
+   "phd": "required",
    "posted": "2026-10-23",
-   "section": "systems",
+   "section": "robotics",
    "directions": [
-    "rl",
+    "vision",
     "robotics",
     "driving"
    ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8287385"
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8306841"
   },
   {
-   "company": "Careers Cotiviti",
-   "title": "Intern AI Engineer, Early-Career – LLM Context & Data Layer (Healthcare)",
+   "company": "Waymo",
+   "title": "2027 Summer Intern, PhD, Research, Multimodal Foundation Models",
    "locations": [
-    "Remote (US)"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-22",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://careers-cotiviti.icims.com/jobs/19531/intern-ai-engineer%2c-early-career-%e2%80%93-llm-context-%26-data-layer-%28healthcare%29/job"
-  },
-  {
-   "company": "Cssmerge",
-   "title": "AI Research Intern (PhD)",
-   "locations": [
-    "San Francisco, CA"
+    "Mountain View, CA"
    ],
    "phd": "required",
-   "posted": "2026-10-22",
+   "posted": "2026-10-23",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8306867"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, PhD, Research, RSI for Autonomous Driving",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-23",
    "section": "robotics",
    "directions": [
     "vision",
@@ -3377,7 +4153,7 @@
     "robotics",
     "driving"
    ],
-   "apply": "https://job-boards.greenhouse.io/cssmerge/jobs/8909115002"
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8306779"
   },
   {
    "company": "Genentech",
@@ -3394,70 +4170,6 @@
     "safety"
    ],
    "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Spring-Intern---Data-Science---Machine-Learning_202609-124657"
-  },
-  {
-   "company": "Toyota Research Institute",
-   "title": "Human Aware Interactions and Learning Intern",
-   "locations": [
-    "Cambridge, MA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-22",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "robotics"
-   ],
-   "apply": "https://jobs.lever.co/tri/71e99c38-aa29-4414-956d-cc526644b9b7/apply"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, AI Foundations - Recipes",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-22",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8306841"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Research, Multimodal Foundation Models",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-22",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8306867"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Research, RSI for Autonomous Driving",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-22",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "rl",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8306779"
   },
   {
    "company": "Amazon",
@@ -3482,7 +4194,8 @@
    "company": "Expedia Group",
    "title": "Applied Science Intern - PhD - 2027 - London",
    "locations": [
-    "London, UK"
+    "London, UK",
+    "Austin Domain 11 - HomeAway"
    ],
    "phd": "required",
    "posted": "2026-10-21",
@@ -3491,6 +4204,20 @@
     "recsys"
    ],
    "apply": "https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Applied-Science-Intern---PhD---2027---London_R-110737"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern: Audio and Speech Processing",
+   "locations": [
+    "Munich, Germany"
+   ],
+   "phd": "required",
+   "posted": "2026-10-21",
+   "section": "llm",
+   "directions": [
+    "speech"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557043468"
   },
   {
    "company": "NVIDIA",
@@ -3553,6 +4280,50 @@
    "apply": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Applied-and-Research-Scientist-Engineer_R172064"
   },
   {
+   "company": "Ai2",
+   "title": "Research Internship, AI for Science",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-20",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8293615"
+  },
+  {
+   "company": "Ai2",
+   "title": "Research Internship, Robotics",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-20",
+   "section": "robotics",
+   "directions": [
+    "rl",
+    "robotics"
+   ],
+   "apply": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8293641"
+  },
+  {
+   "company": "Google",
+   "title": "Part-Time Research Scientist PhD Intern, 2027",
+   "locations": [
+    "Tel Aviv, Israel",
+    "Haifa, Israel"
+   ],
+   "phd": "required",
+   "posted": "2026-10-20",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://careers.google.com/jobs/results/88486192428786374-parttime-research-scientist-phd-intern/"
+  },
+  {
    "company": "Graphcore",
    "title": "AI Technology PhD Research Internship",
    "locations": [
@@ -3599,6 +4370,21 @@
   },
   {
    "company": "Microsoft",
+   "title": "Applied Science PhD Internship",
+   "locations": [
+    "Reading, UK"
+   ],
+   "phd": "required",
+   "posted": "2026-10-20",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "vision"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557042487"
+  },
+  {
+   "company": "Microsoft",
    "title": "Data Science - Forward Deployed Engineer: PhD Internship Opportunities",
    "locations": [
     "Redmond, WA"
@@ -3611,29 +4397,18 @@
   },
   {
    "company": "Microsoft",
-   "title": "Research Intern: Audio and Speech Processing",
+   "title": "Research Intern - Extended Perception Interaction Cognition (EPIC)",
    "locations": [
-    "Munich, Germany"
+    "Redmond, WA"
    ],
    "phd": "required",
    "posted": "2026-10-20",
    "section": "llm",
    "directions": [
-    "speech"
+    "llm",
+    "vision"
    ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557043468"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "AI Compiler Formal Verification Intern",
-   "locations": [
-    "Zurich, Switzerland"
-   ],
-   "phd": "required",
-   "posted": "2026-10-20",
-   "section": "systems",
-   "directions": [],
-   "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Switzerland-Zurich/AI-Compiler-Formal-Verification-Intern_JR2027025"
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557043754"
   },
   {
    "company": "Optiver",
@@ -3663,18 +4438,72 @@
    "apply": "https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1"
   },
   {
-   "company": "SpAItial",
-   "title": "PhD Research Intern, 3D World Models",
+   "company": "Waymo",
+   "title": "2027 Summer Intern, PhD, Machine Learning - Simulation & Closed-Loop Training",
    "locations": [
-    "Munich, Germany"
+    "Mountain View, CA"
    ],
    "phd": "required",
    "posted": "2026-10-20",
-   "section": "vision",
+   "section": "robotics",
    "directions": [
-    "vision"
+    "rl",
+    "robotics",
+    "driving",
+    "safety"
    ],
-   "apply": "https://jobs.ashbyhq.com/spaitial/39ab566f-8626-4633-a0ab-504e082032d6/application"
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8283558"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, PhD, Research Scientist, Visual Reasoning",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-20",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "rl",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8292367"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, PhD, Research, Behavior Post-training",
+   "locations": [
+    "Mountain View, CA",
+    "San Francisco, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-20",
+   "section": "robotics",
+   "directions": [
+    "rl",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8289816"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, PhD, Research, VLM Harnesses for AV Planning",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-20",
+   "section": "robotics",
+   "directions": [
+    "llm",
+    "vision",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8301854"
   },
   {
    "company": "Zillow",
@@ -3704,35 +4533,6 @@
    "apply": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/XMLNAME-2027-Intern---Research-PhD-Intern_R173016"
   },
   {
-   "company": "Ai2",
-   "title": "Research Internship, AI for Science",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-19",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8293615"
-  },
-  {
-   "company": "Ai2",
-   "title": "Research Internship, Robotics",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-19",
-   "section": "robotics",
-   "directions": [
-    "rl",
-    "robotics"
-   ],
-   "apply": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8293641"
-  },
-  {
    "company": "General Motors",
    "title": "2027 Summer Intern, SEAM, Embodied AI (PhD)",
    "locations": [
@@ -3746,21 +4546,6 @@
     "driving"
    ],
    "apply": "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI_JR-202622143"
-  },
-  {
-   "company": "Google",
-   "title": "Part-Time Research Scientist PhD Intern, 2027",
-   "locations": [
-    "Tel Aviv, Israel",
-    "Haifa, Israel"
-   ],
-   "phd": "required",
-   "posted": "2026-10-19",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://careers.google.com/jobs/results/88486192428786374-parttime-research-scientist-phd-intern/"
   },
   {
    "company": "Google",
@@ -3794,101 +4579,77 @@
   },
   {
    "company": "Microsoft",
-   "title": "Applied Science PhD Internship",
-   "locations": [
-    "Reading, UK"
-   ],
-   "phd": "required",
-   "posted": "2026-10-19",
-   "section": "llm",
-   "directions": [
-    "llm",
-    "vision"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557042487"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Extended Perception Interaction Cognition (EPIC)",
+   "title": "Research Intern - Agentic Data Memory",
    "locations": [
     "Redmond, WA"
    ],
    "phd": "required",
-   "posted": "2026-10-19",
+   "posted": "2026-10-17",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557040344"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - MSR AI Interaction and Learning",
+   "locations": [
+    "Redmond, WA",
+    "New York, NY"
+   ],
+   "phd": "required",
+   "posted": "2026-10-17",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557042156"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Machine Learning at MSR NYC",
+   "locations": [
+    "New York, NY",
+    "Cambridge, MA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-17",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557042145"
+  },
+  {
+   "company": "Scale AI",
+   "title": "Safety Research Scholar - Human Frontier Labs",
+   "locations": [
+    "Canada",
+    "UK",
+    "United States"
+   ],
+   "phd": "preferred",
+   "posted": "2026-10-17",
    "section": "llm",
    "directions": [
     "llm",
-    "vision"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557043754"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Machine Learning - Simulation & Closed-Loop Training",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-19",
-   "section": "robotics",
-   "directions": [
-    "rl",
-    "robotics",
-    "driving",
     "safety"
    ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8283558"
+   "apply": "https://job-boards.greenhouse.io/scaleai/jobs/4744402005"
   },
   {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Research Scientist, Visual Reasoning",
+   "company": "Duolingo",
+   "title": "Data Scientist, Intern (PhD)",
    "locations": [
-    "Mountain View, CA"
+    "New York, NY",
+    "Pittsburgh, PA"
    ],
    "phd": "required",
-   "posted": "2026-10-19",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "rl",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8292367"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Research, Behavior Post-training",
-   "locations": [
-    "Mountain View, CA",
-    "San Francisco, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-19",
-   "section": "robotics",
-   "directions": [
-    "rl",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8289816"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Research, VLM Harnesses for AV Planning",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-19",
-   "section": "robotics",
-   "directions": [
-    "llm",
-    "vision",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8301854"
+   "posted": "2026-10-16",
+   "section": "data",
+   "directions": [],
+   "apply": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002"
   },
   {
    "company": "Huawei Finland R&D",
@@ -3905,20 +4666,6 @@
   },
   {
    "company": "Microsoft",
-   "title": "Research Intern - Agentic Data Memory",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-16",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557040344"
-  },
-  {
-   "company": "Microsoft",
    "title": "Research Intern - Efficient AI Software Systems",
    "locations": [
     "Redmond, WA"
@@ -3930,64 +4677,20 @@
    "apply": "https://apply.careers.microsoft.com/careers/job/1970393557041731"
   },
   {
-   "company": "Microsoft",
-   "title": "Research Intern - MSR AI Interaction and Learning",
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Machine Learning Research, Perception (Spring 2027 Co-Op)",
    "locations": [
-    "Redmond, WA",
-    "New York, NY"
+    "Palo Alto, CA"
    ],
    "phd": "required",
    "posted": "2026-10-16",
-   "section": "llm",
+   "section": "robotics",
    "directions": [
-    "llm"
+    "vision",
+    "robotics",
+    "driving"
    ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557042156"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Machine Learning at MSR NYC",
-   "locations": [
-    "New York, NY",
-    "Cambridge, MA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-16",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557042145"
-  },
-  {
-   "company": "Scale AI",
-   "title": "Safety Research Scholar - Human Frontier Labs",
-   "locations": [
-    "Canada",
-    "UK",
-    "United States"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-16",
-   "section": "llm",
-   "directions": [
-    "llm",
-    "safety"
-   ],
-   "apply": "https://job-boards.greenhouse.io/scaleai/jobs/4744402005"
-  },
-  {
-   "company": "Duolingo",
-   "title": "Data Scientist, Intern (PhD)",
-   "locations": [
-    "New York, NY",
-    "Pittsburgh, PA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-15",
-   "section": "data",
-   "directions": [],
-   "apply": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002"
+   "apply": "https://careers.rivian.com/careers-home/jobs/33801"
   },
   {
    "company": "General Motors",
@@ -4007,6 +4710,22 @@
   },
   {
    "company": "Microsoft",
+   "title": "Research Intern - Interactive Multimodal Futures Group (Situated, Social & Ubiquitous Computing)",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-15",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "vision",
+    "speech"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557041012"
+  },
+  {
+   "company": "Microsoft",
    "title": "Researcher Intern, CoreAI",
    "locations": [
     "Redmond, WA",
@@ -4019,6 +4738,20 @@
     "llm"
    ],
    "apply": "https://apply.careers.microsoft.com/careers/job/1970393557027387"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Stagiaire en recherche - apprentissage automatique / Research Intern - Machine Learning",
+   "locations": [
+    "Montreal, Canada"
+   ],
+   "phd": "required",
+   "posted": "2026-10-15",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557040927"
   },
   {
    "company": "NetEase",
@@ -4035,22 +4768,6 @@
     "safety"
    ],
    "apply": "https://hr.163.com/position/detail?id=79229"
-  },
-  {
-   "company": "Rivian",
-   "title": "Software Engineering Intern - Machine Learning Research, Perception (Spring 2027 Co-Op)",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-15",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://careers.rivian.com/careers-home/jobs/33801"
   },
   {
    "company": "Field AI",
@@ -4083,22 +4800,6 @@
   },
   {
    "company": "Microsoft",
-   "title": "Research Intern - Interactive Multimodal Futures Group (Situated, Social & Ubiquitous Computing)",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-14",
-   "section": "llm",
-   "directions": [
-    "llm",
-    "vision",
-    "speech"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557041012"
-  },
-  {
-   "company": "Microsoft",
    "title": "Research Intern - Machine Learning and Statistics",
    "locations": [
     "Cambridge, MA",
@@ -4114,31 +4815,35 @@
   },
   {
    "company": "Microsoft",
-   "title": "Stagiaire en recherche - apprentissage automatique / Research Intern - Machine Learning",
+   "title": "Research Intern - Machine Learning for Biology and Healthcare",
    "locations": [
-    "Montreal, Canada"
+    "Cambridge, MA",
+    "Cambridge, UK",
+    "Redmond, WA"
    ],
    "phd": "required",
    "posted": "2026-10-14",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557040927"
-  },
-  {
-   "company": "Genentech",
-   "title": "2027 Spring Intern - Prescient Frontier Research",
-   "locations": [
-    "South San Francisco"
-   ],
-   "phd": "required",
-   "posted": "2026-10-13",
    "section": "science",
    "directions": [
     "science"
    ],
-   "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Spring-Intern---Prescient-Frontier-Research_202610-124986"
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557040333"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-10-14",
+   "section": "robotics",
+   "directions": [
+    "rl",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8279620"
   },
   {
    "company": "KLA",
@@ -4156,40 +4861,50 @@
   },
   {
    "company": "Microsoft",
-   "title": "Research Intern - Machine Learning for Biology and Healthcare",
+   "title": "Research Intern - Agentic Graph Learning",
    "locations": [
-    "Cambridge, MA",
-    "Cambridge, UK"
+    "Redmond, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-13",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557039243"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "PhD Research Intern, Architecture – 2027",
+   "locations": [
+    "Multiple locations"
+   ],
+   "phd": "required",
+   "posted": "2026-10-13",
+   "section": "systems",
+   "directions": [],
+   "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Architecture---2027_JR2025395"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "PhD Research Intern, Cross-Disciplinary Vision Science - Summer 2027",
+   "locations": [
+    "Multiple locations"
    ],
    "phd": "required",
    "posted": "2026-10-13",
    "section": "science",
    "directions": [
+    "vision",
     "science"
    ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557040333"
+   "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Cross-Disciplinary-Vision-Science---Summer-2027_JR2026499"
   },
   {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction",
+   "company": "NVIDIA",
+   "title": "PhD Research Intern, Generalist Embodied Agents Research - 2027",
    "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-13",
-   "section": "robotics",
-   "directions": [
-    "rl",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8279620"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Machine Learning, Simulation Realism",
-   "locations": [
-    "London, UK"
+    "Multiple locations"
    ],
    "phd": "required",
    "posted": "2026-10-13",
@@ -4197,10 +4912,51 @@
    "directions": [
     "vision",
     "rl",
-    "robotics",
-    "driving"
+    "robotics"
    ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8265868"
+   "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generalist-Embodied-Agents-Research---2027_JR2025103"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "PhD Research Intern, Hardware and Systems Architecture - 2027",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-13",
+   "section": "systems",
+   "directions": [],
+   "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Hardware-and-Systems-Architecture---2027_JR2025893"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "PhD Research Intern, Learning Embodied Skills from Human Data - 2027",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-13",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "rl",
+    "robotics"
+   ],
+   "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Learning-Embodied-Skills-from-Human-Data---2027_JR2025405"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "PhD Research Intern, Robotics - Summer 2027",
+   "locations": [
+    "Multiple locations"
+   ],
+   "phd": "required",
+   "posted": "2026-10-13",
+   "section": "robotics",
+   "directions": [
+    "robotics"
+   ],
+   "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Intern--Robotics---Summer-2027_JR2025647"
   },
   {
    "company": "General Motors",
@@ -4229,20 +4985,6 @@
    "apply": "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Warren-Michigan-United-States-of-America/Summer-2027-Intern---Research-and-Development---Smart-Manufacturing-Systems_JR-202621657"
   },
   {
-   "company": "Microsoft",
-   "title": "Research Intern - Agentic Graph Learning",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-12",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557039243"
-  },
-  {
    "company": "NVIDIA",
    "title": "PhD Research Intern, AI Accelerator Design and VLSI - 2027",
    "locations": [
@@ -4268,18 +5010,6 @@
   },
   {
    "company": "NVIDIA",
-   "title": "PhD Research Intern, Architecture – 2027",
-   "locations": [
-    "Multiple locations"
-   ],
-   "phd": "required",
-   "posted": "2026-10-12",
-   "section": "systems",
-   "directions": [],
-   "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Architecture---2027_JR2025395"
-  },
-  {
-   "company": "NVIDIA",
    "title": "PhD Research Intern, Autonomous Systems and Physical AI Research - 2027",
    "locations": [
     "Santa Clara, CA"
@@ -4294,21 +5024,6 @@
     "safety"
    ],
    "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Autonomous-Systems-and-Physical-AI-Research---2027_JR2024171"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "PhD Research Intern, Cross-Disciplinary Vision Science - Summer 2027",
-   "locations": [
-    "Multiple locations"
-   ],
-   "phd": "required",
-   "posted": "2026-10-12",
-   "section": "science",
-   "directions": [
-    "vision",
-    "science"
-   ],
-   "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Cross-Disciplinary-Vision-Science---Summer-2027_JR2026499"
   },
   {
    "company": "NVIDIA",
@@ -4356,22 +5071,6 @@
   },
   {
    "company": "NVIDIA",
-   "title": "PhD Research Intern, Generalist Embodied Agents Research - 2027",
-   "locations": [
-    "Multiple locations"
-   ],
-   "phd": "required",
-   "posted": "2026-10-12",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "rl",
-    "robotics"
-   ],
-   "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generalist-Embodied-Agents-Research---2027_JR2025103"
-  },
-  {
-   "company": "NVIDIA",
    "title": "PhD Research Intern, Generative AI - 2026",
    "locations": [
     "Santa Clara, CA"
@@ -4384,34 +5083,6 @@
     "robotics"
    ],
    "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generative-AI---2026_JR2016035"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "PhD Research Intern, Hardware and Systems Architecture - 2027",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-12",
-   "section": "systems",
-   "directions": [],
-   "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Hardware-and-Systems-Architecture---2027_JR2025893"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "PhD Research Intern, Learning Embodied Skills from Human Data - 2027",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-12",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "rl",
-    "robotics"
-   ],
-   "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Learning-Embodied-Skills-from-Human-Data---2027_JR2025405"
   },
   {
    "company": "NVIDIA",
@@ -4443,19 +5114,33 @@
    "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Canada-Toronto/PhD-Research-Intern--Quantum-and-AI-for-Chemistry---2027_JR2024997"
   },
   {
-   "company": "NVIDIA",
-   "title": "PhD Research Intern, Robotics - Summer 2027",
+   "company": "Careers Cotiviti",
+   "title": "Intern - Gen AI Research Engineer (Hiring Now!)",
    "locations": [
-    "Multiple locations",
-    "Zurich, Switzerland"
+    "Remote (US)"
+   ],
+   "phd": "preferred",
+   "posted": "2026-10-10",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://careers-cotiviti.icims.com/jobs/20183/intern---gen-ai-research-engineer-%28hiring-now%21%29/job"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Document Intelligence and Content Understanding",
+   "locations": [
+    "Redmond, WA"
    ],
    "phd": "required",
-   "posted": "2026-10-12",
-   "section": "robotics",
+   "posted": "2026-10-10",
+   "section": "llm",
    "directions": [
-    "robotics"
+    "llm",
+    "vision"
    ],
-   "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Intern--Robotics---Summer-2027_JR2025647"
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557037649"
   },
   {
    "company": "Waymo",
@@ -4491,18 +5176,18 @@
    "apply": "https://careers.withwaymo.com/jobs?gh_jid=8257006"
   },
   {
-   "company": "Careers Cotiviti",
-   "title": "Intern - Gen AI Research Engineer (Hiring Now!)",
+   "company": "Genbio",
+   "title": "Research Scientist Intern, AI Molecular Design (Winter/Spring)",
    "locations": [
-    "Remote (US)"
+    "Palo Alto, CA"
    ],
    "phd": "preferred",
    "posted": "2026-10-09",
-   "section": "llm",
+   "section": "science",
    "directions": [
-    "llm"
+    "science"
    ],
-   "apply": "https://careers-cotiviti.icims.com/jobs/20183/intern---gen-ai-research-engineer-%28hiring-now%21%29/job"
+   "apply": "https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604/apply"
   },
   {
    "company": "Intel",
@@ -4517,56 +5202,13 @@
    "apply": "https://intel.wd1.myworkdayjobs.com/external/job/US-California-Santa-Clara/AI-Driven-Physical-Design-Engineering--PhD-Intern-_JR0287661"
   },
   {
-   "company": "Microsoft",
-   "title": "Research Intern - Document Intelligence and Content Understanding",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-09",
-   "section": "llm",
-   "directions": [
-    "llm",
-    "vision"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557037649"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Robotics Simulation and Evaluation PhD Intern - Summer 2027",
-   "locations": [
-    "Zurich, Switzerland"
-   ],
-   "phd": "required",
-   "posted": "2026-10-09",
-   "section": "robotics",
-   "directions": [
-    "robotics"
-   ],
-   "apply": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Switzerland-Zurich/Robotics-Simulation-and-Evaluation-PhD-Intern---Summer-2027_JR2027531"
-  },
-  {
-   "company": "Genbio",
-   "title": "Research Scientist Intern, AI Molecular Design (Winter/Spring)",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-08",
-   "section": "science",
-   "directions": [
-    "science"
-   ],
-   "apply": "https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604/apply"
-  },
-  {
    "company": "Roblox",
    "title": "[2027] Applied Scientist - PhD Intern",
    "locations": [
     "San Mateo, CA"
    ],
    "phd": "required",
-   "posted": "2026-10-08",
+   "posted": "2026-10-09",
    "section": "vision",
    "directions": [
     "vision"
@@ -4580,7 +5222,7 @@
     "San Mateo, CA"
    ],
    "phd": "required",
-   "posted": "2026-10-08",
+   "posted": "2026-10-09",
    "section": "data",
    "directions": [],
    "apply": "https://careers.roblox.com/jobs/8242619?gh_jid=8242619"
@@ -4592,7 +5234,7 @@
     "Mountain View, CA"
    ],
    "phd": "required",
-   "posted": "2026-10-08",
+   "posted": "2026-10-09",
    "section": "robotics",
    "directions": [
     "rl",
@@ -4608,7 +5250,7 @@
     "Mountain View, CA"
    ],
    "phd": "required",
-   "posted": "2026-10-08",
+   "posted": "2026-10-09",
    "section": "robotics",
    "directions": [
     "vision",
@@ -4616,6 +5258,21 @@
     "driving"
    ],
    "apply": "https://careers.withwaymo.com/jobs?gh_jid=8265173"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Applied Science: PhD Internship Opportunities - Multiple Locations",
+   "locations": [
+    "Redmond, WA",
+    "Mountain View, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-08",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393556986140"
   },
   {
    "company": "Autodesk",
@@ -4642,19 +5299,18 @@
    "apply": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Data-Science-and-Analytics---PhD-Intern_JR0287859"
   },
   {
-   "company": "Microsoft",
-   "title": "Applied Science: PhD Internship Opportunities - Multiple Locations",
+   "company": "Lyft",
+   "title": "PhD Machine Learning Software Engineer Intern (Summer 2027)",
    "locations": [
-    "Redmond, WA",
-    "Mountain View, CA"
+    "San Francisco, CA"
    ],
    "phd": "required",
    "posted": "2026-10-07",
-   "section": "llm",
+   "section": "other",
    "directions": [
-    "llm"
+    "rl"
    ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393556986140"
+   "apply": "https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002"
   },
   {
    "company": "Salesforce",
@@ -4685,19 +5341,18 @@
    "apply": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003"
   },
   {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, MS/PhD, Perception, Robotics",
+   "company": "Snorkel AI",
+   "title": "Research Fellow",
    "locations": [
-    "Mountain View, CA"
+    "New York City, NY (hybrid)",
+    "San Francisco, CA (hybrid)",
+    "Remote (US)"
    ],
-   "phd": "preferred",
+   "phd": "required",
    "posted": "2026-10-07",
-   "section": "robotics",
-   "directions": [
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8227633"
+   "section": "other",
+   "directions": [],
+   "apply": "https://job-boards.greenhouse.io/snorkelai/jobs/6175199004"
   },
   {
    "company": "Waymo",
@@ -4716,55 +5371,13 @@
    "apply": "https://careers.withwaymo.com/jobs?gh_jid=8257801"
   },
   {
-   "company": "Lyft",
-   "title": "PhD Machine Learning Software Engineer Intern (Summer 2027)",
-   "locations": [
-    "San Francisco, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-06",
-   "section": "other",
-   "directions": [
-    "rl"
-   ],
-   "apply": "https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002"
-  },
-  {
-   "company": "Snorkel AI",
-   "title": "Research Fellow",
-   "locations": [
-    "New York City, NY (hybrid)",
-    "San Francisco, CA (hybrid)",
-    "Remote (US)"
-   ],
-   "phd": "required",
-   "posted": "2026-10-06",
-   "section": "other",
-   "directions": [],
-   "apply": "https://job-boards.greenhouse.io/snorkelai/jobs/6175199004"
-  },
-  {
-   "company": "AMD",
-   "title": "2027 PhD AI Training Systems and Performance Engineer Intern/Co-Op",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-05",
-   "section": "systems",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://careers.amd.com/careers-home/jobs/93332"
-  },
-  {
    "company": "AMD",
    "title": "Spring/Summer 2027 PhD AI Agentic/ML System Co-op",
    "locations": [
     "San Jose, CA"
    ],
    "phd": "preferred",
-   "posted": "2026-10-05",
+   "posted": "2026-10-06",
    "section": "systems",
    "directions": [
     "llm"
@@ -4778,7 +5391,7 @@
     "San Jose, CA"
    ],
    "phd": "required",
-   "posted": "2026-10-05",
+   "posted": "2026-10-06",
    "section": "systems",
    "directions": [
     "llm"
@@ -4793,7 +5406,7 @@
     "New York, NY"
    ],
    "phd": "required",
-   "posted": "2026-10-05",
+   "posted": "2026-10-06",
    "section": "llm",
    "directions": [
     "llm"
@@ -4816,19 +5429,19 @@
    "apply": "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--PhD-_JR-202621649"
   },
   {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, MS/PhD, ML Systems & Behavior Discovery",
+   "company": "Pangram Labs",
+   "title": "AI Research Intern",
    "locations": [
-    "Mountain View, CA"
+    "Brooklyn"
    ],
    "phd": "preferred",
    "posted": "2026-10-05",
-   "section": "robotics",
+   "section": "llm",
    "directions": [
-    "robotics",
-    "driving"
+    "llm",
+    "safety"
    ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8257159"
+   "apply": "https://jobs.ashbyhq.com/pangramlabs/2d00752c-b3f2-40e1-9c50-60147c858d0b/application"
   },
   {
    "company": "Marvell",
@@ -4843,28 +5456,13 @@
    "apply": "https://marvell.wd1.myworkdayjobs.com/marvellcareers/job/Hyderabad/Research-Intern--PhD---AI-Scale-Protocols---Simulation_2604255"
   },
   {
-   "company": "Pangram Labs",
-   "title": "AI Research Intern",
-   "locations": [
-    "Brooklyn"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-04",
-   "section": "llm",
-   "directions": [
-    "llm",
-    "safety"
-   ],
-   "apply": "https://jobs.ashbyhq.com/pangramlabs/2d00752c-b3f2-40e1-9c50-60147c858d0b/application"
-  },
-  {
    "company": "Lam Research",
    "title": "2027 Engineering Intern - AI/ML & Tool Innovation (SABRE Electroplating) - Masters/PhD (6 months)",
    "locations": [
     "Tualatin, OR"
    ],
    "phd": "preferred",
-   "posted": "2026-10-02",
+   "posted": "2026-10-03",
    "section": "other",
    "directions": [],
    "apply": "https://careers.lamresearch.com/careers/job/1099556323254"
@@ -4876,7 +5474,7 @@
     "SIG"
    ],
    "phd": "required",
-   "posted": "2026-10-02",
+   "posted": "2026-10-03",
    "section": "quant",
    "directions": [],
    "apply": "https://careers.sig.com/jobs/11587"
@@ -4888,7 +5486,7 @@
     "Mountain View, CA"
    ],
    "phd": "required",
-   "posted": "2026-10-02",
+   "posted": "2026-10-03",
    "section": "robotics",
    "directions": [
     "vision",
@@ -4904,12 +5502,92 @@
     "Remote (US)"
    ],
    "phd": "preferred",
-   "posted": "2026-10-01",
+   "posted": "2026-10-02",
    "section": "llm",
    "directions": [
     "llm"
    ],
    "apply": "https://job-boards.greenhouse.io/datacor/jobs/5242412007"
+  },
+  {
+   "company": "Pinterest",
+   "title": "Machine Learning Intern 2027 (Toronto)",
+   "locations": [
+    "Toronto, Canada"
+   ],
+   "phd": "preferred",
+   "posted": "2026-10-02",
+   "section": "data",
+   "directions": [
+    "recsys"
+   ],
+   "apply": "https://www.pinterestcareers.com/jobs/?gh_jid=8138080"
+  },
+  {
+   "company": "Pinterest",
+   "title": "PhD Data Science Internship 2027 (USA)",
+   "locations": [
+    "San Francisco, CA",
+    "Palo Alto, CA",
+    "Seattle, WA",
+    "New York, NY"
+   ],
+   "phd": "required",
+   "posted": "2026-10-02",
+   "section": "data",
+   "directions": [],
+   "apply": "https://www.pinterestcareers.com/jobs/?gh_jid=8140169"
+  },
+  {
+   "company": "Pinterest",
+   "title": "PhD Machine Learning Internship 2027 (USA)",
+   "locations": [
+    "San Francisco, CA",
+    "Palo Alto, CA",
+    "Seattle, WA",
+    "New York, NY"
+   ],
+   "phd": "required",
+   "posted": "2026-10-02",
+   "section": "data",
+   "directions": [
+    "recsys"
+   ],
+   "apply": "https://www.pinterestcareers.com/jobs/?gh_jid=8140140"
+  },
+  {
+   "company": "Stripe",
+   "title": "PhD Data Scientist, Intern",
+   "locations": [
+    "New York",
+    "Seattle",
+    "South San Francisco HQ",
+    "Toronto, Canada"
+   ],
+   "phd": "required",
+   "posted": "2026-10-02",
+   "section": "data",
+   "directions": [],
+   "apply": "https://stripe.com/jobs/search?gh_jid=8194283"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
+   "locations": [
+    "Mountain View, CA",
+    "San Francisco, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-10-02",
+   "section": "robotics",
+   "directions": [
+    "llm",
+    "vision",
+    "rl",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8243556"
   },
   {
    "company": "General Motors",
@@ -4940,86 +5618,6 @@
     "robotics"
    ],
    "apply": "https://marvell.wd1.myworkdayjobs.com/marvellcareers/job/Hyderabad/Research-Intern--Physical-AI-and-GPU--PhD-_2604253"
-  },
-  {
-   "company": "Pinterest",
-   "title": "Machine Learning Intern 2027 (Toronto)",
-   "locations": [
-    "Toronto, Canada"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-01",
-   "section": "data",
-   "directions": [
-    "recsys"
-   ],
-   "apply": "https://www.pinterestcareers.com/jobs/?gh_jid=8138080"
-  },
-  {
-   "company": "Pinterest",
-   "title": "PhD Data Science Internship 2027 (USA)",
-   "locations": [
-    "San Francisco, CA",
-    "Palo Alto, CA",
-    "Seattle, WA",
-    "New York, NY"
-   ],
-   "phd": "required",
-   "posted": "2026-10-01",
-   "section": "data",
-   "directions": [],
-   "apply": "https://www.pinterestcareers.com/jobs/?gh_jid=8140169"
-  },
-  {
-   "company": "Pinterest",
-   "title": "PhD Machine Learning Internship 2027 (USA)",
-   "locations": [
-    "San Francisco, CA",
-    "Palo Alto, CA",
-    "Seattle, WA",
-    "New York, NY"
-   ],
-   "phd": "required",
-   "posted": "2026-10-01",
-   "section": "data",
-   "directions": [
-    "recsys"
-   ],
-   "apply": "https://www.pinterestcareers.com/jobs/?gh_jid=8140140"
-  },
-  {
-   "company": "Stripe",
-   "title": "PhD Data Scientist, Intern",
-   "locations": [
-    "New York",
-    "Seattle",
-    "South San Francisco HQ",
-    "Toronto, Canada"
-   ],
-   "phd": "required",
-   "posted": "2026-10-01",
-   "section": "data",
-   "directions": [],
-   "apply": "https://stripe.com/jobs/search?gh_jid=8194283"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
-   "locations": [
-    "Mountain View, CA",
-    "San Francisco, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-01",
-   "section": "robotics",
-   "directions": [
-    "llm",
-    "vision",
-    "rl",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8243556"
   },
   {
    "company": "Abbott",
@@ -5155,6 +5753,21 @@
    "apply": "https://www.amazon.jobs/en/jobs/10564585/2027-summer-applied-science-internship-information-knowledge-management-machine-learning-united-states-phd-student-science-recruiting"
   },
   {
+   "company": "Field AI",
+   "title": "Robotics Research, Humanoid Whole Body Learning Intern (Summer 2027) PhD",
+   "locations": [
+    "Boston, MA"
+   ],
+   "phd": "required",
+   "posted": "2026-09-30",
+   "section": "robotics",
+   "directions": [
+    "rl",
+    "robotics"
+   ],
+   "apply": "https://jobs.lever.co/field-ai/4d6e794b-1fcb-472f-babb-9b482eb02edf/apply"
+  },
+  {
    "company": "Intel",
    "title": "AI SOC Power Delivery Pathfinding PhD Intern",
    "locations": [
@@ -5179,28 +5792,13 @@
    "apply": "https://intel.wd1.myworkdayjobs.com/external/job/Virtual-US/Research-Scientist-Intern---Graphics--ML_JR0287525"
   },
   {
-   "company": "Field AI",
-   "title": "Robotics Research, Humanoid Whole Body Learning Intern (Summer 2027) PhD",
-   "locations": [
-    "Boston, MA"
-   ],
-   "phd": "required",
-   "posted": "2026-09-29",
-   "section": "robotics",
-   "directions": [
-    "rl",
-    "robotics"
-   ],
-   "apply": "https://jobs.lever.co/field-ai/4d6e794b-1fcb-472f-babb-9b482eb02edf/apply"
-  },
-  {
    "company": "Waymo",
    "title": "2027 Summer Intern, PhD, Planner Machine Learning",
    "locations": [
     "San Francisco, CA"
    ],
    "phd": "required",
-   "posted": "2026-09-29",
+   "posted": "2026-09-30",
    "section": "robotics",
    "directions": [
     "robotics",
@@ -5215,7 +5813,7 @@
     "San Francisco, CA"
    ],
    "phd": "required",
-   "posted": "2026-09-28",
+   "posted": "2026-09-29",
    "section": "llm",
    "directions": [
     "llm"
@@ -5229,7 +5827,7 @@
     "Mountain View, CA"
    ],
    "phd": "required",
-   "posted": "2026-09-28",
+   "posted": "2026-09-29",
    "section": "robotics",
    "directions": [
     "robotics",
@@ -5244,7 +5842,7 @@
     "Boston, MA"
    ],
    "phd": "required",
-   "posted": "2026-09-27",
+   "posted": "2026-09-28",
    "section": "robotics",
    "directions": [
     "robotics"
@@ -5258,12 +5856,29 @@
     "Boston, MA"
    ],
    "phd": "required",
-   "posted": "2026-09-27",
+   "posted": "2026-09-28",
    "section": "robotics",
    "directions": [
     "robotics"
    ],
    "apply": "https://jobs.lever.co/field-ai/ada8184d-153b-4172-8f55-2b0ae74c6820/apply"
+  },
+  {
+   "company": "DoorDash",
+   "title": "Machine Learning Intern (PhD) - Summer 2027",
+   "locations": [
+    "San Francisco, CA",
+    "Sunnyvale, CA",
+    "New York City, NY",
+    "Seattle, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-09-26",
+   "section": "data",
+   "directions": [
+    "recsys"
+   ],
+   "apply": "https://job-boards.greenhouse.io/doordashusa/jobs/8233953"
   },
   {
    "company": "Waymo",
@@ -5282,30 +5897,13 @@
    "apply": "https://careers.withwaymo.com/jobs?gh_jid=8227411"
   },
   {
-   "company": "DoorDash",
-   "title": "Machine Learning Intern (PhD) - Summer 2027",
-   "locations": [
-    "San Francisco, CA",
-    "Sunnyvale, CA",
-    "New York City, NY",
-    "Seattle, WA"
-   ],
-   "phd": "required",
-   "posted": "2026-09-25",
-   "section": "data",
-   "directions": [
-    "recsys"
-   ],
-   "apply": "https://job-boards.greenhouse.io/doordashusa/jobs/8233953"
-  },
-  {
    "company": "Waymo",
    "title": "2027 Summer Intern, MS/PhD, Software Engineer, Sys Intel & Machine Learning",
    "locations": [
     "Mountain View, CA"
    ],
    "phd": "preferred",
-   "posted": "2026-09-25",
+   "posted": "2026-09-26",
    "section": "systems",
    "directions": [
     "vision",
@@ -5321,7 +5919,7 @@
     "Miami"
    ],
    "phd": "preferred",
-   "posted": "2026-09-24",
+   "posted": "2026-09-25",
    "section": "llm",
    "directions": [
     "llm"
@@ -5352,10 +5950,54 @@
     "New York"
    ],
    "phd": "required",
-   "posted": "2026-09-23",
+   "posted": "2026-09-24",
    "section": "quant",
    "directions": [],
    "apply": "https://job-boards.eu.greenhouse.io/imc/jobs/4975945101"
+  },
+  {
+   "company": "AQR Capital Management",
+   "title": "2027 PhD Summer Associate, Machine Learning Research",
+   "locations": [
+    "Greenwich, CT"
+   ],
+   "phd": "required",
+   "posted": "2026-09-23",
+   "section": "other",
+   "directions": [],
+   "apply": "https://careers.aqr.com/jobs?gh_jid=8224708&gh_jid=8224708"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-09-23",
+   "section": "robotics",
+   "directions": [
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8223735"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, PhD, Data Science",
+   "locations": [
+    "Mountain View, CA",
+    "San Francisco, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-09-23",
+   "section": "robotics",
+   "directions": [
+    "robotics",
+    "driving",
+    "safety"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8221956"
   },
   {
    "company": "Amazon",
@@ -5370,16 +6012,60 @@
    "apply": "https://www.amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student"
   },
   {
-   "company": "AQR Capital Management",
-   "title": "2027 PhD Summer Associate, Machine Learning Research",
+   "company": "AMD",
+   "title": "Summer 2027 PhD AI Research Infrastructure, RL Post-Training Intern",
    "locations": [
-    "Greenwich, CT"
+    "Santa Clara, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-09-22",
+   "section": "systems",
+   "directions": [
+    "llm",
+    "rl"
+   ],
+   "apply": "https://careers.amd.com/careers-home/jobs/90950"
+  },
+  {
+   "company": "AMD",
+   "title": "Summer 2027 PhD Gen AI and Reinforcement Learning Research Intern",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-09-22",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "rl",
+    "safety"
+   ],
+   "apply": "https://careers.amd.com/careers-home/jobs/90910"
+  },
+  {
+   "company": "AMD",
+   "title": "Summer 2027 PhD Technical Program Manager, AI Research Intern",
+   "locations": [
+    "Santa Clara, CA"
    ],
    "phd": "required",
    "posted": "2026-09-22",
    "section": "other",
    "directions": [],
-   "apply": "https://careers.aqr.com/jobs?gh_jid=8224708&gh_jid=8224708"
+   "apply": "https://careers.amd.com/careers-home/jobs/91019"
+  },
+  {
+   "company": "Figma",
+   "title": "PhD Intern, Data Science (2027)",
+   "locations": [
+    "San Francisco, CA",
+    "New York, NY"
+   ],
+   "phd": "required",
+   "posted": "2026-09-22",
+   "section": "data",
+   "directions": [],
+   "apply": "https://boards.greenhouse.io/figma/jobs/6200626004?gh_jid=6200626004"
   },
   {
    "company": "KLA",
@@ -5397,112 +6083,12 @@
   },
   {
    "company": "Waymo",
-   "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
-   "locations": [
-    "San Francisco, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-09-22",
-   "section": "robotics",
-   "directions": [
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8223735"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Data Science",
-   "locations": [
-    "Mountain View, CA",
-    "San Francisco, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-09-22",
-   "section": "robotics",
-   "directions": [
-    "robotics",
-    "driving",
-    "safety"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8221956"
-  },
-  {
-   "company": "AMD",
-   "title": "2027 PhD HPC & Sovereign AI Center of Excellence Intern/Co-op",
-   "locations": [
-    "Austin, TX"
-   ],
-   "phd": "required",
-   "posted": "2026-09-21",
-   "section": "systems",
-   "directions": [],
-   "apply": "https://careers.amd.com/careers-home/jobs/92691"
-  },
-  {
-   "company": "AMD",
-   "title": "Summer 2027 PhD AI Research Infrastructure, RL Post-Training Intern",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-09-21",
-   "section": "systems",
-   "directions": [
-    "llm",
-    "rl"
-   ],
-   "apply": "https://careers.amd.com/careers-home/jobs/90950"
-  },
-  {
-   "company": "AMD",
-   "title": "Summer 2027 PhD Gen AI and Reinforcement Learning Research Intern",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-09-21",
-   "section": "llm",
-   "directions": [
-    "llm",
-    "rl",
-    "safety"
-   ],
-   "apply": "https://careers.amd.com/careers-home/jobs/90910"
-  },
-  {
-   "company": "AMD",
-   "title": "Summer 2027 PhD Technical Program Manager, AI Research Intern",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-09-21",
-   "section": "other",
-   "directions": [],
-   "apply": "https://careers.amd.com/careers-home/jobs/91019"
-  },
-  {
-   "company": "Figma",
-   "title": "PhD Intern, Data Science (2027)",
-   "locations": [
-    "San Francisco, CA",
-    "New York, NY"
-   ],
-   "phd": "required",
-   "posted": "2026-09-21",
-   "section": "data",
-   "directions": [],
-   "apply": "https://boards.greenhouse.io/figma/jobs/6200626004?gh_jid=6200626004"
-  },
-  {
-   "company": "Waymo",
    "title": "2027 Summer Intern, MS/PhD, Software Engineer, Simulation Evaluation ML Model",
    "locations": [
     "Mountain View, CA"
    ],
    "phd": "preferred",
-   "posted": "2026-09-21",
+   "posted": "2026-09-22",
    "section": "robotics",
    "directions": [
     "robotics",
@@ -5517,7 +6103,7 @@
     "Mountain View, CA"
    ],
    "phd": "preferred",
-   "posted": "2026-09-21",
+   "posted": "2026-09-22",
    "section": "robotics",
    "directions": [
     "vision",
@@ -5550,7 +6136,7 @@
     "Remote"
    ],
    "phd": "preferred",
-   "posted": "2026-09-18",
+   "posted": "2026-09-19",
    "section": "other",
    "directions": [],
    "apply": "https://careers.upstart.com/jobs?gh_jid=8213476"
@@ -5562,7 +6148,7 @@
     "Mountain View, CA"
    ],
    "phd": "required",
-   "posted": "2026-09-18",
+   "posted": "2026-09-19",
    "section": "robotics",
    "directions": [
     "vision",
@@ -5571,6 +6157,22 @@
     "driving"
    ],
    "apply": "https://careers.withwaymo.com/jobs?gh_jid=8203191"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, MS/PhD, Conflict Behavior",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-09-18",
+   "section": "robotics",
+   "directions": [
+    "robotics",
+    "driving",
+    "safety"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8210138"
   },
   {
    "company": "XPeng",
@@ -5615,6 +6217,48 @@
    "apply": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/PhD-Research-Intern_1213426"
   },
   {
+   "company": "Kitware",
+   "title": "AI Research Internship",
+   "locations": [
+    "Clifton Park, NY"
+   ],
+   "phd": "required",
+   "posted": "2026-09-17",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "vision"
+   ],
+   "apply": "https://jobs.lever.co/kitware/ff25a349-a362-45d2-b1e4-2487c1df4f75/apply"
+  },
+  {
+   "company": "The Voleon Group",
+   "title": "Research Intern (London)",
+   "locations": [
+    "London, UK"
+   ],
+   "phd": "required",
+   "posted": "2026-09-17",
+   "section": "quant",
+   "directions": [],
+   "apply": "https://jobs.ashbyhq.com/voleon/ef2b0892-1772-4240-a535-4043d66d848e/application"
+  },
+  {
+   "company": "Toyota Research Institute",
+   "title": "Human-Centered AI Research Intern, Causal Reasoning Models",
+   "locations": [
+    "Los Altos, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-09-17",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "safety"
+   ],
+   "apply": "https://jobs.lever.co/tri/6433edb6-76be-409f-9a73-9b9d9c207f9f/apply"
+  },
+  {
    "company": "Visa",
    "title": "Staff Research Scientist, Intern - PhD Agentic AI",
    "locations": [
@@ -5644,84 +6288,13 @@
    "apply": "https://visa.wd5.myworkdayjobs.com/visa/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Foundational-AI_REF088579W-1"
   },
   {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, MS/PhD, Conflict Behavior",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-09-17",
-   "section": "robotics",
-   "directions": [
-    "robotics",
-    "driving",
-    "safety"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8210138"
-  },
-  {
-   "company": "AMD",
-   "title": "2027 PhD AI Model Optimization & Software Engineer Intern/Co-op",
-   "locations": [
-    "Austin, TX",
-    "San Jose, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-09-16",
-   "section": "systems",
-   "directions": [],
-   "apply": "https://careers.amd.com/careers-home/jobs/92526"
-  },
-  {
-   "company": "Kitware",
-   "title": "AI Research Internship",
-   "locations": [
-    "Clifton Park, NY"
-   ],
-   "phd": "required",
-   "posted": "2026-09-16",
-   "section": "llm",
-   "directions": [
-    "llm",
-    "vision"
-   ],
-   "apply": "https://jobs.lever.co/kitware/ff25a349-a362-45d2-b1e4-2487c1df4f75/apply"
-  },
-  {
-   "company": "The Voleon Group",
-   "title": "Research Intern (London)",
-   "locations": [
-    "London, UK"
-   ],
-   "phd": "required",
-   "posted": "2026-09-16",
-   "section": "quant",
-   "directions": [],
-   "apply": "https://jobs.ashbyhq.com/voleon/ef2b0892-1772-4240-a535-4043d66d848e/application"
-  },
-  {
-   "company": "Toyota Research Institute",
-   "title": "Human-Centered AI Research Intern, Causal Reasoning Models",
-   "locations": [
-    "Los Altos, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-09-16",
-   "section": "llm",
-   "directions": [
-    "llm",
-    "safety"
-   ],
-   "apply": "https://jobs.lever.co/tri/6433edb6-76be-409f-9a73-9b9d9c207f9f/apply"
-  },
-  {
    "company": "AfterQuery",
    "title": "Research Fellow",
    "locations": [
     "San Francisco"
    ],
    "phd": "preferred",
-   "posted": "2026-09-15",
+   "posted": "2026-09-16",
    "section": "llm",
    "directions": [
     "llm"
@@ -5735,7 +6308,7 @@
     "San Francisco"
    ],
    "phd": "preferred",
-   "posted": "2026-09-15",
+   "posted": "2026-09-16",
    "section": "llm",
    "directions": [
     "llm"
@@ -5750,7 +6323,7 @@
     "Pittsburgh, PA"
    ],
    "phd": "required",
-   "posted": "2026-09-15",
+   "posted": "2026-09-16",
    "section": "other",
    "directions": [],
    "apply": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
@@ -5792,7 +6365,7 @@
     "Washington D.C, DC"
    ],
    "phd": "required",
-   "posted": "2026-09-14",
+   "posted": "2026-09-15",
    "section": "data",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/89965613241246406-data-scientist/"
@@ -5830,7 +6403,7 @@
     "Toronto, Canada"
    ],
    "phd": "preferred",
-   "posted": "2026-09-14",
+   "posted": "2026-09-15",
    "section": "other",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/131518356678156998-student-researcher/"
@@ -5866,7 +6439,7 @@
     "Washington D.C, DC"
    ],
    "phd": "required",
-   "posted": "2026-09-14",
+   "posted": "2026-09-15",
    "section": "other",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/134313315235963590-student-researcher/"
@@ -5878,7 +6451,7 @@
     "Mountain View, CA"
    ],
    "phd": "required",
-   "posted": "2026-09-14",
+   "posted": "2026-09-15",
    "section": "robotics",
    "directions": [
     "robotics",
@@ -5901,6 +6474,20 @@
     "driving"
    ],
    "apply": "https://job-boards.greenhouse.io/didi/jobs/8198303"
+  },
+  {
+   "company": "Veeam Software",
+   "title": "AI/ML Intern Summer 2027",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-09-12",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971207101"
   },
   {
    "company": "Intuit",
@@ -5934,20 +6521,6 @@
    "apply": "https://jobs.intuit.com/job/mountain-view/summer-2027-phd-ai-research-intern/27595/100620927776"
   },
   {
-   "company": "Veeam Software",
-   "title": "AI/ML Intern Summer 2027",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-09-11",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971207101"
-  },
-  {
    "company": "Marvell",
    "title": "Ph.D. Intern - AI/ML & Design Automation",
    "locations": [
@@ -5968,7 +6541,7 @@
     "Niles, IL"
    ],
    "phd": "required",
-   "posted": "2026-09-08",
+   "posted": "2026-09-09",
    "section": "llm",
    "directions": [
     "speech"
@@ -5982,7 +6555,7 @@
     "Niles, IL"
    ],
    "phd": "required",
-   "posted": "2026-09-08",
+   "posted": "2026-09-09",
    "section": "llm",
    "directions": [
     "speech"
@@ -5996,7 +6569,7 @@
     "San Francisco, CA"
    ],
    "phd": "required",
-   "posted": "2026-09-08",
+   "posted": "2026-09-09",
    "section": "other",
    "directions": [],
    "apply": "https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441"
@@ -6014,40 +6587,6 @@
     "vision"
    ],
    "apply": "https://jobs.ashbyhq.com/cantina/4af0a727-71de-4553-aaca-d86bca524c58/application"
-  },
-  {
-   "company": "Skydio",
-   "title": "PhD Autonomy Engineer Intern - Computer Vision / Deep Learning Summer 2027",
-   "locations": [
-    "Zurich, Switzerland"
-   ],
-   "phd": "required",
-   "posted": "2026-09-04",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "robotics"
-   ],
-   "apply": "https://jobs.ashbyhq.com/skydio/611a7f87-bc4c-468f-976f-ecd33b731fa3/application"
-  },
-  {
-   "company": "GE HealthCare",
-   "title": "Research Intern - AI",
-   "locations": [
-    "Bengaluru, India",
-    "Karnātaka",
-    "India",
-    "560066"
-   ],
-   "phd": "required",
-   "posted": "2026-08-31",
-   "section": "science",
-   "directions": [
-    "llm",
-    "vision",
-    "science"
-   ],
-   "apply": "https://gehc.wd5.myworkdayjobs.com/gehc_externalsite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Research-Intern---AI_R4043882-1"
   },
   {
    "company": "Google",
@@ -6086,7 +6625,7 @@
     "Montreal, Canada"
    ],
    "phd": "required",
-   "posted": "2026-08-31",
+   "posted": "2026-09-01",
    "section": "other",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/86701057991680710-research-intern/"
@@ -6098,7 +6637,7 @@
     "Austin, TX"
    ],
    "phd": "required",
-   "posted": "2026-08-31",
+   "posted": "2026-09-01",
    "section": "data",
    "directions": [],
    "apply": "https://job-boards.greenhouse.io/integra/jobs/5406092008"
@@ -6110,7 +6649,7 @@
     "Austin, TX"
    ],
    "phd": "required",
-   "posted": "2026-08-31",
+   "posted": "2026-09-01",
    "section": "data",
    "directions": [],
    "apply": "https://job-boards.greenhouse.io/integra/jobs/5406094008"
@@ -6122,7 +6661,7 @@
     "Austin, TX"
    ],
    "phd": "required",
-   "posted": "2026-08-31",
+   "posted": "2026-09-01",
    "section": "data",
    "directions": [],
    "apply": "https://job-boards.greenhouse.io/integrainterns/jobs/5406093008"
@@ -6134,7 +6673,7 @@
     "Austin, TX"
    ],
    "phd": "required",
-   "posted": "2026-08-31",
+   "posted": "2026-09-01",
    "section": "data",
    "directions": [],
    "apply": "https://job-boards.greenhouse.io/integrainterns/jobs/5406095008"
@@ -6146,7 +6685,7 @@
     "San Francisco"
    ],
    "phd": "required",
-   "posted": "2026-08-31",
+   "posted": "2026-09-01",
    "section": "llm",
    "directions": [
     "llm"
@@ -6160,13 +6699,47 @@
     "San Francisco"
    ],
    "phd": "preferred",
-   "posted": "2026-08-30",
+   "posted": "2026-08-31",
    "section": "robotics",
    "directions": [
     "vision",
     "robotics"
    ],
    "apply": "https://jobs.ashbyhq.com/build-ai/14e404c4-e189-4e49-9ef7-238da9655caf/application"
+  },
+  {
+   "company": "GE HealthCare",
+   "title": "Research Intern - AI",
+   "locations": [
+    "Bengaluru, India",
+    "Karnātaka",
+    "India",
+    "560066"
+   ],
+   "phd": "required",
+   "posted": "2026-08-31",
+   "section": "science",
+   "directions": [
+    "llm",
+    "vision",
+    "science"
+   ],
+   "apply": "https://gehc.wd5.myworkdayjobs.com/gehc_externalsite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Research-Intern---AI_R4043882-1"
+  },
+  {
+   "company": "Xaira Therapeutics",
+   "title": "AI Scientist Intern, Computational Protein Design",
+   "locations": [
+    "Seattle, WA",
+    "South San Francisco, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-08-29",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://job-boards.greenhouse.io/xairatherapeutics/jobs/5225658007"
   },
   {
    "company": "Elire",
@@ -6180,21 +6753,6 @@
    "section": "systems",
    "directions": [],
    "apply": "https://jobs.jobvite.com/elire/job/osLIAfwf/apply"
-  },
-  {
-   "company": "Xaira Therapeutics",
-   "title": "AI Scientist Intern, Computational Protein Design",
-   "locations": [
-    "Seattle, WA",
-    "South San Francisco, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-08-28",
-   "section": "science",
-   "directions": [
-    "science"
-   ],
-   "apply": "https://job-boards.greenhouse.io/xairatherapeutics/jobs/5225658007"
   },
   {
    "company": "Graymatter Robotics",
@@ -6219,7 +6777,7 @@
     "Sydney, Australia"
    ],
    "phd": "required",
-   "posted": "2026-08-24",
+   "posted": "2026-08-25",
    "section": "quant",
    "directions": [],
    "apply": "https://job-boards.eu.greenhouse.io/imc/jobs/4956547101"
@@ -6231,7 +6789,7 @@
     "Palo Alto"
    ],
    "phd": "required",
-   "posted": "2026-08-20",
+   "posted": "2026-08-21",
    "section": "vision",
    "directions": [
     "vision"
@@ -6301,7 +6859,7 @@
     "London, UK"
    ],
    "phd": "required",
-   "posted": "2026-08-12",
+   "posted": "2026-08-13",
    "section": "quant",
    "directions": [],
    "apply": "https://www.tower-research.com/open-positions/?gh_jid=8113986"
@@ -6313,7 +6871,7 @@
     "Multiple Locations Available"
    ],
    "phd": "required",
-   "posted": "2026-08-10",
+   "posted": "2026-08-11",
    "section": "robotics",
    "directions": [
     "llm",
@@ -6360,7 +6918,7 @@
     "Multiple locations"
    ],
    "phd": "required",
-   "posted": "2026-08-07",
+   "posted": "2026-08-08",
    "section": "llm",
    "directions": [
     "llm",
@@ -6376,7 +6934,7 @@
     "Berkeley, CA"
    ],
    "phd": "required",
-   "posted": "2026-08-07",
+   "posted": "2026-08-08",
    "section": "quant",
    "directions": [],
    "apply": "https://jobs.ashbyhq.com/voleon/e182a100-56cb-4949-9f33-3c26786b41d9/application"
@@ -6396,20 +6954,6 @@
    "apply": "https://dolby.eightfold.ai/careers/job/43666134"
   },
   {
-   "company": "Stepstone",
-   "title": "2027 AI Initiatives PhD Internship",
-   "locations": [
-    "La Jolla"
-   ],
-   "phd": "required",
-   "posted": "2026-08-03",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://www.stepstonegroup.com/current-opportunities/?gh_jid=8096268"
-  },
-  {
    "company": "Helsing",
    "title": "AI Research Intern (PhD) – 3D Computer Vision",
    "locations": [
@@ -6420,7 +6964,7 @@
     "Paris, Spain"
    ],
    "phd": "required",
-   "posted": "2026-07-30",
+   "posted": "2026-07-31",
    "section": "vision",
    "directions": [
     "vision"
@@ -6434,7 +6978,7 @@
     "New York"
    ],
    "phd": "required",
-   "posted": "2026-07-28",
+   "posted": "2026-07-29",
    "section": "llm",
    "directions": [
     "llm",
@@ -6451,7 +6995,7 @@
     "Argentina"
    ],
    "phd": "preferred",
-   "posted": "2026-07-27",
+   "posted": "2026-07-28",
    "section": "llm",
    "directions": [
     "llm"
@@ -6507,6 +7051,20 @@
    "apply": "https://careers.qualcomm.com/careers/job/446719804308"
   },
   {
+   "company": "Georgian",
+   "title": "AI/ML Engineer Intern (2027)",
+   "locations": [
+    "Toronto Headquarters, Canada"
+   ],
+   "phd": "preferred",
+   "posted": "2026-07-15",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://jobs.ashbyhq.com/georgian/2ae71a4b-dd9d-4068-8ef2-81351ee74cab/application"
+  },
+  {
    "company": "Qualcomm",
    "title": "Intern - Generative AI model personalization and efficient fine-tuning",
    "locations": [
@@ -6546,20 +7104,6 @@
    "apply": "https://careers.sig.com/jobs/11006"
   },
   {
-   "company": "Georgian",
-   "title": "AI/ML Engineer Intern (2027)",
-   "locations": [
-    "Toronto Headquarters, Canada"
-   ],
-   "phd": "preferred",
-   "posted": "2026-07-14",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://jobs.ashbyhq.com/georgian/2ae71a4b-dd9d-4068-8ef2-81351ee74cab/application"
-  },
-  {
    "company": "Hudson River Trading",
    "title": "Algorithm Development (Quant Research & Trading) PhD Internship – Summer 2027",
    "locations": [
@@ -6568,22 +7112,10 @@
     "Singapore"
    ],
    "phd": "required",
-   "posted": "2026-07-13",
+   "posted": "2026-07-14",
    "section": "quant",
    "directions": [],
    "apply": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059837"
-  },
-  {
-   "company": "Jump Trading",
-   "title": "Campus AI Researcher, PhD/Postdoc (Intern)",
-   "locations": [
-    "London, UK"
-   ],
-   "phd": "required",
-   "posted": "2026-07-13",
-   "section": "quant",
-   "directions": [],
-   "apply": "https://www.jumptrading.com/hr/job?gh_jid=7976964"
   },
   {
    "company": "Jump Trading",
@@ -6593,7 +7125,7 @@
     "New York"
    ],
    "phd": "required",
-   "posted": "2026-07-08",
+   "posted": "2026-07-09",
    "section": "quant",
    "directions": [],
    "apply": "https://www.jumptrading.com/hr/job?gh_jid=8049938"
@@ -6605,7 +7137,7 @@
     "San Francisco"
    ],
    "phd": "preferred",
-   "posted": "2026-07-06",
+   "posted": "2026-07-07",
    "section": "llm",
    "directions": [
     "llm"
@@ -6620,7 +7152,7 @@
     "New York"
    ],
    "phd": "preferred",
-   "posted": "2026-07-06",
+   "posted": "2026-07-07",
    "section": "quant",
    "directions": [],
    "apply": "https://job-boards.eu.greenhouse.io/imc/jobs/4912874101"
@@ -6633,7 +7165,7 @@
     "London, UK"
    ],
    "phd": "preferred",
-   "posted": "2026-07-06",
+   "posted": "2026-07-07",
    "section": "quant",
    "directions": [],
    "apply": "https://www.janestreet.com/join-jane-street/apply/8611307002?gh_jid=8611307002"
@@ -6645,13 +7177,31 @@
     "Paris, France"
    ],
    "phd": "preferred",
-   "posted": "2026-07-03",
+   "posted": "2026-07-04",
    "section": "llm",
    "directions": [
     "llm",
     "vision"
    ],
    "apply": "https://jobs.ashbyhq.com/mistral.ai/de46ba8b-00cb-4618-83df-66e15a78434e/application"
+  },
+  {
+   "company": "Meituan",
+   "title": "【LongCat实习】具身智能前沿技术研究",
+   "locations": [
+    "北京市",
+    "上海市"
+   ],
+   "phd": "preferred",
+   "posted": "2026-07-01",
+   "section": "robotics",
+   "directions": [
+    "llm",
+    "vision",
+    "rl",
+    "robotics"
+   ],
+   "apply": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4599991761"
   },
   {
    "company": "Meituan",
@@ -6669,31 +7219,13 @@
   },
   {
    "company": "Meituan",
-   "title": "【LongCat实习】具身智能前沿技术研究",
-   "locations": [
-    "北京市",
-    "上海市"
-   ],
-   "phd": "preferred",
-   "posted": "2026-06-30",
-   "section": "robotics",
-   "directions": [
-    "llm",
-    "vision",
-    "rl",
-    "robotics"
-   ],
-   "apply": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4599991761"
-  },
-  {
-   "company": "Meituan",
    "title": "【LongCat实习】大模型预训练数据科学与模型潜力前沿研究",
    "locations": [
     "北京市",
     "上海市"
    ],
    "phd": "preferred",
-   "posted": "2026-06-30",
+   "posted": "2026-07-01",
    "section": "llm",
    "directions": [
     "llm"
@@ -6799,7 +7331,7 @@
     "Bay Area, CA"
    ],
    "phd": "preferred",
-   "posted": "2026-06-09",
+   "posted": "2026-06-10",
    "section": "other",
    "directions": [
     "rl"
@@ -6813,7 +7345,7 @@
     "San Francisco"
    ],
    "phd": "required",
-   "posted": "2026-05-20",
+   "posted": "2026-05-21",
    "section": "llm",
    "directions": [
     "llm",
@@ -6829,7 +7361,7 @@
     "Canada"
    ],
    "phd": "required",
-   "posted": "2026-05-01",
+   "posted": "2026-05-02",
    "section": "llm",
    "directions": [
     "llm"
@@ -6858,7 +7390,7 @@
     "SIG"
    ],
    "phd": "required",
-   "posted": "2026-04-21",
+   "posted": "2026-04-22",
    "section": "quant",
    "directions": [],
    "apply": "https://careers.sig.com/jobs/10817"
@@ -6870,7 +7402,7 @@
     "SIG"
    ],
    "phd": "required",
-   "posted": "2026-04-21",
+   "posted": "2026-04-22",
    "section": "quant",
    "directions": [],
    "apply": "https://careers.sig.com/jobs/10821"
@@ -6882,7 +7414,7 @@
     "SIG"
    ],
    "phd": "required",
-   "posted": "2026-04-09",
+   "posted": "2026-04-10",
    "section": "quant",
    "directions": [],
    "apply": "https://careers.sig.com/jobs/10785"
@@ -6911,7 +7443,7 @@
     "上海市"
    ],
    "phd": "preferred",
-   "posted": "2026-04-03",
+   "posted": "2026-04-04",
    "section": "llm",
    "directions": [
     "llm",
@@ -6927,7 +7459,7 @@
     "上海市"
    ],
    "phd": "preferred",
-   "posted": "2026-04-03",
+   "posted": "2026-04-04",
    "section": "robotics",
    "directions": [
     "llm",
@@ -6945,7 +7477,7 @@
     "上海市"
    ],
    "phd": "preferred",
-   "posted": "2026-04-03",
+   "posted": "2026-04-04",
    "section": "robotics",
    "directions": [
     "llm",
@@ -6964,7 +7496,7 @@
     "深圳市"
    ],
    "phd": "preferred",
-   "posted": "2026-04-03",
+   "posted": "2026-04-04",
    "section": "llm",
    "directions": [
     "llm",
@@ -6980,7 +7512,7 @@
     "上海市"
    ],
    "phd": "preferred",
-   "posted": "2026-04-03",
+   "posted": "2026-04-04",
    "section": "llm",
    "directions": [
     "llm",
@@ -6996,7 +7528,7 @@
     "上海市"
    ],
    "phd": "preferred",
-   "posted": "2026-04-03",
+   "posted": "2026-04-04",
    "section": "llm",
    "directions": [
     "llm"
@@ -7011,7 +7543,7 @@
     "上海市"
    ],
    "phd": "preferred",
-   "posted": "2026-04-03",
+   "posted": "2026-04-04",
    "section": "llm",
    "directions": [
     "llm",
@@ -7028,7 +7560,7 @@
     "上海市"
    ],
    "phd": "preferred",
-   "posted": "2026-04-03",
+   "posted": "2026-04-04",
    "section": "llm",
    "directions": [
     "llm"
@@ -7043,7 +7575,7 @@
     "上海市"
    ],
    "phd": "preferred",
-   "posted": "2026-04-03",
+   "posted": "2026-04-04",
    "section": "llm",
    "directions": [
     "llm",
@@ -7060,7 +7592,7 @@
     "上海市"
    ],
    "phd": "preferred",
-   "posted": "2026-04-03",
+   "posted": "2026-04-04",
    "section": "llm",
    "directions": [
     "llm",
@@ -7091,7 +7623,7 @@
     "Remote"
    ],
    "phd": "required",
-   "posted": "2026-03-04",
+   "posted": "2026-03-05",
    "section": "vision",
    "directions": [
     "vision"
@@ -7201,7 +7733,7 @@
     "Palo Alto"
    ],
    "phd": "preferred",
-   "posted": "2026-02-10",
+   "posted": "2026-02-11",
    "section": "llm",
    "directions": [
     "llm",
@@ -7262,7 +7794,7 @@
     "London, UK"
    ],
    "phd": "required",
-   "posted": "2026-02-03",
+   "posted": "2026-02-04",
    "section": "llm",
    "directions": [
     "llm",
@@ -7289,7 +7821,7 @@
     "Toronto, Canada"
    ],
    "phd": "required",
-   "posted": "2025-12-18",
+   "posted": "2025-12-19",
    "section": "robotics",
    "directions": [
     "vision",
@@ -7336,7 +7868,7 @@
     "Los Altos, CA"
    ],
    "phd": "required",
-   "posted": "2025-11-14",
+   "posted": "2025-11-15",
    "section": "robotics",
    "directions": [
     "vision",
@@ -7353,29 +7885,13 @@
     "San Francisco"
    ],
    "phd": "required",
-   "posted": "2025-11-05",
+   "posted": "2025-11-06",
    "section": "llm",
    "directions": [
     "llm",
     "rl"
    ],
    "apply": "https://jobs.ashbyhq.com/vmax/c4e1e51b-65c5-41f0-9bed-c90bc452859b/application"
-  },
-  {
-   "company": "Toyota Research Institute",
-   "title": "Automated Driving Advanced Development Intern, Machine Learning Research",
-   "locations": [
-    "Los Altos, CA"
-   ],
-   "phd": "required",
-   "posted": "2025-11-04",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://jobs.lever.co/tri/62b161d6-21e0-4d10-9997-ff7ae91a2ff4/apply"
   },
   {
    "company": "Qualcomm",
@@ -7414,7 +7930,7 @@
     "San Francisco"
    ],
    "phd": "preferred",
-   "posted": "2025-08-22",
+   "posted": "2025-08-23",
    "section": "llm",
    "directions": [
     "llm"
@@ -7444,7 +7960,7 @@
     "Remote"
    ],
    "phd": "required",
-   "posted": "2025-03-13",
+   "posted": "2025-03-14",
    "section": "llm",
    "directions": [
     "llm"
@@ -7458,7 +7974,7 @@
     "Fremont"
    ],
    "phd": "required",
-   "posted": "2025-03-02",
+   "posted": "2025-03-03",
    "section": "robotics",
    "directions": [
     "vision",
@@ -7474,7 +7990,7 @@
     "Mountain View, CA"
    ],
    "phd": "preferred",
-   "posted": "2025-02-20",
+   "posted": "2025-02-21",
    "section": "llm",
    "directions": [
     "llm",
@@ -7505,7 +8021,7 @@
     "New York"
    ],
    "phd": "preferred",
-   "posted": "2024-08-15",
+   "posted": "2024-08-16",
    "section": "quant",
    "directions": [],
    "apply": "https://boards.greenhouse.io/point72/jobs/7302611002?gh_jid=7302611002"
@@ -7518,7 +8034,7 @@
     "Seattle"
    ],
    "phd": "preferred",
-   "posted": "2024-08-15",
+   "posted": "2024-08-16",
    "section": "quant",
    "directions": [],
    "apply": "https://boards.greenhouse.io/point72/jobs/7297667002?gh_jid=7297667002"
@@ -7533,7 +8049,7 @@
     "Tokyo"
    ],
    "phd": "preferred",
-   "posted": "2024-08-15",
+   "posted": "2024-08-16",
    "section": "quant",
    "directions": [],
    "apply": "https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002"
@@ -7545,7 +8061,7 @@
     "New York"
    ],
    "phd": "preferred",
-   "posted": "2024-08-15",
+   "posted": "2024-08-16",
    "section": "quant",
    "directions": [],
    "apply": "https://boards.greenhouse.io/point72/jobs/7586061002?gh_jid=7586061002"
@@ -7557,12 +8073,24 @@
     "San Francisco, CA"
    ],
    "phd": "required",
-   "posted": "2023-11-07",
+   "posted": "2023-11-08",
    "section": "llm",
    "directions": [
     "llm"
    ],
    "apply": "https://databricks.com/company/careers/open-positions/job?gh_jid=7011263002"
+  },
+  {
+   "company": "Huawei R&D UK",
+   "title": "Systems Infrastructure Research Internship",
+   "locations": [
+    "Edinburgh, UK"
+   ],
+   "phd": "preferred",
+   "posted": "2023-03-10",
+   "section": "systems",
+   "directions": [],
+   "apply": "https://huaweiuk.teamtailor.com/jobs/2543822-systems-infrastructure-research-internship"
   }
  ]
 }
