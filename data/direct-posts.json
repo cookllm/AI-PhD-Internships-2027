@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-06T02:17:00+00:00",
- "snapshot": "2026-12-06T00:19:28.242Z",
+ "updated": "2026-12-07T02:17:00+00:00",
+ "snapshot": "2026-12-07T00:18:17.563Z",
  "days": 30,
- "count": 124,
- "companies": 36,
+ "count": 122,
+ "companies": 35,
  "latest": [
+  {
+   "company": "Meta",
+   "title": "PhD intern",
+   "locations": [],
+   "posted": "2026-12-07",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
   {
    "company": "Microsoft",
    "title": "PhD research intern / Applied Scientist",
@@ -97,19 +107,6 @@
    "company": "Adobe",
    "title": "Research Intern",
    "locations": [],
-   "posted": "2026-12-04",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 3
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern",
-   "locations": [
-    "Cambridge, UK",
-    "Redmond"
-   ],
    "posted": "2026-12-04",
    "platforms": [
     "LinkedIn"

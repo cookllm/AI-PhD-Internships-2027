@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T02:17:00+00:00",
- "snapshot": "2026-12-06T00:19:28.242Z",
+ "updated": "2026-12-07T02:17:00+00:00",
+ "snapshot": "2026-12-07T00:18:17.563Z",
  "roles": [
   {
    "company": "Preference Model",
@@ -45,6 +45,20 @@
    "section": "other",
    "directions": [],
    "apply": "https://jobs.keysight.com/jobs/60404"
+  },
+  {
+   "company": "Snap",
+   "title": "Research Intern - UMAP 2027",
+   "locations": [
+    "Bellevue, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-04",
+   "section": "data",
+   "directions": [
+    "recsys"
+   ],
+   "apply": "https://snapchat.wd1.myworkdayjobs.com/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689"
   },
   {
    "company": "Toyota Research Institute",
@@ -4156,22 +4170,6 @@
    "apply": "https://careers.withwaymo.com/jobs?gh_jid=8306779"
   },
   {
-   "company": "Genentech",
-   "title": "2027 Spring Intern - Data Science & Machine Learning",
-   "locations": [
-    "South San Francisco"
-   ],
-   "phd": "required",
-   "posted": "2026-10-22",
-   "section": "science",
-   "directions": [
-    "llm",
-    "science",
-    "safety"
-   ],
-   "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Spring-Intern---Data-Science---Machine-Learning_202609-124657"
-  },
-  {
    "company": "Amazon",
    "title": "2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition",
    "locations": [
@@ -4353,20 +4351,6 @@
     "vision"
    ],
    "apply": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288139"
-  },
-  {
-   "company": "Johnson & Johnson",
-   "title": "Summer intern, Digital Signal/ Imaging AI",
-   "locations": [
-    "Cambridge, MA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-20",
-   "section": "science",
-   "directions": [
-    "science"
-   ],
-   "apply": "https://jj.wd5.myworkdayjobs.com/jj/job/Cambridge-Massachusetts-United-States-of-America/Summer-intern--Digital-Signal--Imaging-AI_R-105510"
   },
   {
    "company": "Microsoft",
