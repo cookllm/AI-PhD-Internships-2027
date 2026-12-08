@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-07T02:17:00+00:00",
- "snapshot": "2026-12-07T00:18:17.563Z",
+ "updated": "2026-12-08T02:17:00+00:00",
+ "snapshot": "2026-12-08T00:20:06.446Z",
  "roles": [
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-08",
+   "section": "robotics",
+   "directions": [
+    "rl",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8458009"
+  },
   {
    "company": "Preference Model",
    "title": "Research Fellow, Alignment & Safety",
@@ -5928,18 +5944,6 @@
    "apply": "https://dolby.eightfold.ai/careers/job/44500814"
   },
   {
-   "company": "IMC",
-   "title": "Hardware Machine Learning PhD Research Internship",
-   "locations": [
-    "New York"
-   ],
-   "phd": "required",
-   "posted": "2026-09-24",
-   "section": "quant",
-   "directions": [],
-   "apply": "https://job-boards.eu.greenhouse.io/imc/jobs/4975945101"
-  },
-  {
    "company": "AQR Capital Management",
    "title": "2027 PhD Summer Associate, Machine Learning Research",
    "locations": [
@@ -6111,6 +6115,21 @@
     "rl"
    ],
    "apply": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4748418063"
+  },
+  {
+   "company": "Together AI",
+   "title": "Research Intern, Frontier Agents (Summer 2027)",
+   "locations": [
+    "San Francisco"
+   ],
+   "phd": "required",
+   "posted": "2026-09-19",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "safety"
+   ],
+   "apply": "https://job-boards.greenhouse.io/togetherai/jobs/5238468007"
   },
   {
    "company": "Upstart",
@@ -7646,71 +7665,6 @@
    "apply": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4195532486"
   },
   {
-   "company": "Applied Intuition",
-   "title": "Research Intern - 3D Vision and Generation, Self-Driving",
-   "locations": [
-    "Sunnyvale"
-   ],
-   "phd": "preferred",
-   "posted": "2026-02-13",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://jobs.ashbyhq.com/applied/91e0686e-272a-4780-b33d-d7860b94a7b4/application"
-  },
-  {
-   "company": "Applied Intuition",
-   "title": "Research Intern - Reinforcement Learning, Robotics",
-   "locations": [
-    "Sunnyvale"
-   ],
-   "phd": "preferred",
-   "posted": "2026-02-13",
-   "section": "robotics",
-   "directions": [
-    "rl",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://jobs.ashbyhq.com/applied/bb953f29-0059-4a40-aa9e-3a8c88733902/application"
-  },
-  {
-   "company": "Applied Intuition",
-   "title": "Research Intern - Robotic Hardware, Simulation and Data",
-   "locations": [
-    "Sunnyvale"
-   ],
-   "phd": "preferred",
-   "posted": "2026-02-13",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "rl",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://jobs.ashbyhq.com/applied/5bb0567a-8d07-4cc4-be7c-c06b31361883/application"
-  },
-  {
-   "company": "Applied Intuition",
-   "title": "Research Intern - World-Action Foundation Model, Robotics",
-   "locations": [
-    "Sunnyvale"
-   ],
-   "phd": "preferred",
-   "posted": "2026-02-13",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://jobs.ashbyhq.com/applied/edc2528d-6e6c-4a67-b871-bfe7d9c890b4/application"
-  },
-  {
    "company": "Architect Labs",
    "title": "Member of Technical Staff - Research Intern",
    "locations": [
@@ -7981,22 +7935,6 @@
     "rl"
    ],
    "apply": "https://job-boards.greenhouse.io/samayaai/jobs/4652765007"
-  },
-  {
-   "company": "Applied Intuition",
-   "title": "Research Intern - Reinforcement Learning, Self-Driving",
-   "locations": [
-    "Sunnyvale"
-   ],
-   "phd": "preferred",
-   "posted": "2024-09-21",
-   "section": "robotics",
-   "directions": [
-    "rl",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://jobs.ashbyhq.com/applied/ce58d9fd-f22b-4336-80b5-ba1e8d764526/application"
   },
   {
    "company": "Point72",

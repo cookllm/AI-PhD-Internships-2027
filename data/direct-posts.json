@@ -1,10 +1,55 @@
 {
- "updated": "2026-12-07T02:17:00+00:00",
- "snapshot": "2026-12-07T00:18:17.563Z",
+ "updated": "2026-12-08T02:17:00+00:00",
+ "snapshot": "2026-12-08T00:20:06.446Z",
  "days": 30,
- "count": 122,
- "companies": 35,
+ "count": 120,
+ "companies": 32,
  "latest": [
+  {
+   "company": "Apple",
+   "title": "Machine Learning and Artificial Intelligence PhD Internships",
+   "locations": [],
+   "posted": "2026-12-08",
+   "platforms": [
+    "LinkedIn",
+    "X"
+   ],
+   "posts": 2
+  },
+  {
+   "company": "AMD",
+   "title": "Intern, AI Engineer (Life Sciences) / Research Engineer",
+   "locations": [
+    "Helsinki, Finland"
+   ],
+   "posted": "2026-12-08",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
+  {
+   "company": "Siemens",
+   "title": "PhD research intern",
+   "locations": [],
+   "posted": "2026-12-08",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
+  {
+   "company": "Google",
+   "title": "Research Intern, PhD / Student Researcher, PhD / Student Researcher - BS/MS",
+   "locations": [
+    "North America"
+   ],
+   "posted": "2026-12-08",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
   {
    "company": "Meta",
    "title": "PhD intern",
@@ -26,16 +71,6 @@
    "posted": "2026-12-06",
    "platforms": [
     "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Apple",
-   "title": "Machine Learning and Artificial Intelligence PhD Internships",
-   "locations": [],
-   "posted": "2026-12-05",
-   "platforms": [
-    "X"
    ],
    "posts": 1
   },
@@ -82,36 +117,6 @@
     "X"
    ],
    "posts": 1
-  },
-  {
-   "company": "Amazon",
-   "title": "PhD research internship",
-   "locations": [],
-   "posted": "2026-12-04",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Google",
-   "title": "Student Researcher",
-   "locations": [],
-   "posted": "2026-12-04",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Adobe",
-   "title": "Research Intern",
-   "locations": [],
-   "posted": "2026-12-04",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 3
   }
  ]
 }
