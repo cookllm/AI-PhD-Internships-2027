@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-08T02:17:00+00:00",
- "snapshot": "2026-12-08T00:20:06.446Z",
+ "updated": "2026-12-09T02:17:00+00:00",
+ "snapshot": "2026-12-09T00:21:32.635Z",
  "roles": [
+  {
+   "company": "American Express",
+   "title": "Data Science Intern",
+   "locations": [
+    "Singapore"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-08",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/26017298"
+  },
+  {
+   "company": "Ericsson",
+   "title": "Digital Representation Research Intern",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-08",
+   "section": "other",
+   "directions": [],
+   "apply": "https://ericsson.eightfold.ai/careers/job/563121777643549"
+  },
   {
    "company": "Waymo",
    "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
@@ -2628,36 +2654,6 @@
    "apply": "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Boston/Healthcare-Algorithms-Research-Intern_R268370"
   },
   {
-   "company": "Careershub Shure",
-   "title": "Applied Research Science Intern",
-   "locations": [
-    "Niles, IL"
-   ],
-   "phd": "required",
-   "posted": "2026-11-17",
-   "section": "llm",
-   "directions": [
-    "vision",
-    "speech"
-   ],
-   "apply": "https://careershub-shure.icims.com/jobs/4967/applied-research-science-intern/job"
-  },
-  {
-   "company": "Careersus Shure",
-   "title": "Applied Research Science Intern",
-   "locations": [
-    "Niles, IL"
-   ],
-   "phd": "required",
-   "posted": "2026-11-17",
-   "section": "llm",
-   "directions": [
-    "vision",
-    "speech"
-   ],
-   "apply": "https://careersus-shure.icims.com/jobs/4967/applied-research-science-intern/job"
-  },
-  {
    "company": "Genentech",
    "title": "2027 Summer Intern – Translational Safety (Bioinformatics)",
    "locations": [
@@ -2842,20 +2838,6 @@
     "llm"
    ],
    "apply": "https://apply.careers.microsoft.com/careers/job/1970393557073455"
-  },
-  {
-   "company": "Samsung Semiconductor",
-   "title": "Intern, AI Systems Performance Engineer",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-11-14",
-   "section": "systems",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202927003"
   },
   {
    "company": "Samsung Semiconductor",
@@ -3064,6 +3046,22 @@
     "safety"
    ],
    "apply": "https://jobs.lever.co/tri/be41a03c-460e-4ff7-b817-f012aa1c4b37/apply"
+  },
+  {
+   "company": "Wayve",
+   "title": "Research Scientist Intern - GAIA World Models",
+   "locations": [
+    "London, UK"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-11",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://jobs.ashbyhq.com/wayve/a3a5deb2-b7d1-42d4-a5d6-adb3907cfe2a/application"
   },
   {
    "company": "Careers Cotiviti",
@@ -4770,6 +4768,24 @@
    "apply": "https://hr.163.com/position/detail?id=79229"
   },
   {
+   "company": "Wayve",
+   "title": "Research Scientist Intern - Reward Models & Reinforcement Learning",
+   "locations": [
+    "London, UK"
+   ],
+   "phd": "preferred",
+   "posted": "2026-10-15",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "rl",
+    "robotics",
+    "driving",
+    "safety"
+   ],
+   "apply": "https://jobs.ashbyhq.com/wayve/05c6e89d-7e3f-4674-a0ba-ba3e151441fc/application"
+  },
+  {
    "company": "Field AI",
    "title": "Robotics Research, Embodied AI Intern (Spring & Summer 2027)",
    "locations": [
@@ -5508,20 +5524,6 @@
     "llm"
    ],
    "apply": "https://job-boards.greenhouse.io/datacor/jobs/5242412007"
-  },
-  {
-   "company": "Pinterest",
-   "title": "Machine Learning Intern 2027 (Toronto)",
-   "locations": [
-    "Toronto, Canada"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-02",
-   "section": "data",
-   "directions": [
-    "recsys"
-   ],
-   "apply": "https://www.pinterestcareers.com/jobs/?gh_jid=8138080"
   },
   {
    "company": "Pinterest",
@@ -7121,19 +7123,6 @@
    "apply": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059837"
   },
   {
-   "company": "Jump Trading",
-   "title": "Campus Quantitative Researcher, PhD (Intern)",
-   "locations": [
-    "Chicago",
-    "New York"
-   ],
-   "phd": "required",
-   "posted": "2026-07-09",
-   "section": "quant",
-   "directions": [],
-   "apply": "https://www.jumptrading.com/hr/job?gh_jid=8049938"
-  },
-  {
    "company": "Baseten",
    "title": "Base Labs Fellowship",
    "locations": [
@@ -7356,20 +7345,6 @@
     "safety"
    ],
    "apply": "https://jobs.ashbyhq.com/vmax/7344d5fd-6fa3-4bce-b7bd-e73aa4dd568b/application"
-  },
-  {
-   "company": "Cohere",
-   "title": "Research Internship (Winter 2027)",
-   "locations": [
-    "Canada"
-   ],
-   "phd": "required",
-   "posted": "2026-05-02",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785/application"
   },
   {
    "company": "Huawei R&D UK",
