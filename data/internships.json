@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-09T02:17:00+00:00",
- "snapshot": "2026-12-09T00:21:32.635Z",
+ "updated": "2026-12-10T02:17:00+00:00",
+ "snapshot": "2026-12-10T00:21:58.536Z",
  "roles": [
+  {
+   "company": "Bayesianhealth",
+   "title": "Data Science Intern",
+   "locations": [
+    "Remote"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-10",
+   "section": "science",
+   "directions": [
+    "llm",
+    "science"
+   ],
+   "apply": "https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application"
+  },
+  {
+   "company": "Cerebras",
+   "title": "SI/PI Intern",
+   "locations": [
+    "Sunnyvale, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-10",
+   "section": "systems",
+   "directions": [],
+   "apply": "https://jobs.ashbyhq.com/cerebras/fa3909e6-fae5-4c10-a7c1-2d0a02f7db75/application"
+  },
+  {
+   "company": "Goaly",
+   "title": "AI Research Scientist Intern - Summer 2027 (PHD/MS)",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-10",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "rl"
+   ],
+   "apply": "https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363/application"
+  },
+  {
+   "company": "Lightmatter",
+   "title": "Laser Development Intern – Summer 2027",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-10",
+   "section": "systems",
+   "directions": [],
+   "apply": "https://boards.greenhouse.io/lightmatter/jobs/5506048008?gh_jid=5506048008"
+  },
   {
    "company": "American Express",
    "title": "Data Science Intern",
@@ -439,24 +493,6 @@
     "llm"
    ],
    "apply": "https://job-boards.greenhouse.io/snorkelai/jobs/6275128004"
-  },
-  {
-   "company": "Spotify",
-   "title": "2027 Summer Internship, Research Scientist - PhD, Content Platform (London)",
-   "locations": [
-    "London, UK",
-    "New York, NY",
-    "Stockholm, Sweden"
-   ],
-   "phd": "required",
-   "posted": "2026-12-01",
-   "section": "llm",
-   "directions": [
-    "llm",
-    "vision",
-    "speech"
-   ],
-   "apply": "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f/apply"
   },
   {
    "company": "Texas Instruments",
@@ -2493,20 +2529,6 @@
    "apply": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8206036003"
   },
   {
-   "company": "Samsung Semiconductor",
-   "title": "Intern, LLM Inference Acceleration Architecture (Distributed Memory-Centric Accelerators)",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-11-19",
-   "section": "systems",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208641003"
-  },
-  {
    "company": "Texas Instruments",
    "title": "Synthetic Data for Edge AI System Engineer Intern",
    "locations": [
@@ -2708,22 +2730,6 @@
    "section": "data",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/134577198026629830-business-data-scientist-intern/"
-  },
-  {
-   "company": "Toyota Research Institute",
-   "title": "Automated Driving Advanced Development Intern, Machine Learning Research (Cambridge)",
-   "locations": [
-    "Cambridge, MA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-11-17",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://jobs.lever.co/tri/3a7510ff-7cef-4d6e-8c32-0b6e6b8a2476/apply"
   },
   {
    "company": "Toyota Research Institute",
@@ -5387,34 +5393,6 @@
    "apply": "https://careers.withwaymo.com/jobs?gh_jid=8257801"
   },
   {
-   "company": "AMD",
-   "title": "Spring/Summer 2027 PhD AI Agentic/ML System Co-op",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-06",
-   "section": "systems",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://careers.amd.com/careers-home/jobs/91767"
-  },
-  {
-   "company": "AMD",
-   "title": "Spring/Summer 2027 PhD Large Language Model Engineer Co-op",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-06",
-   "section": "systems",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://careers.amd.com/careers-home/jobs/91764"
-  },
-  {
    "company": "Figma",
    "title": "PhD Intern, AI Applied Scientist (2027)",
    "locations": [
@@ -6856,18 +6834,6 @@
     "llm"
    ],
    "apply": "https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/Canada-Toronto-Ontario/Applied-Research-Intern--NLP-ML-GenAI-_JREQ202812"
-  },
-  {
-   "company": "Tower Research Capital",
-   "title": "Quantitative Research Internship - 6 Months, Central Execution Research",
-   "locations": [
-    "London, UK"
-   ],
-   "phd": "required",
-   "posted": "2026-08-13",
-   "section": "quant",
-   "directions": [],
-   "apply": "https://www.tower-research.com/open-positions/?gh_jid=8113986"
   },
   {
    "company": "Cssmerge",

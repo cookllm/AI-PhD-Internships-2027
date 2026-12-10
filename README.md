@@ -2,7 +2,7 @@
 
 AI and machine learning research internships (research scientist, applied scientist, research engineer) that require or prefer a PhD, at AI labs and tech companies. Summer 2027 and off-cycle terms.
 
-**539 open internships at 166 companies, 25 new in the last 7 days. Last updated December 9, 2026 02:17 UTC.**
+**537 open internships at 167 companies, 18 new in the last 7 days. Last updated December 10, 2026 02:17 UTC.**
 
 > **Filter and tailor on the web:** [Browse this list on CookLLM](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=board-cta) to filter by research area (LLM, RL, robotics, safety) and visa sponsorship, or tailor your resume to 2 roles for free. Want new matches in your inbox every morning? Try [daily resume matching](https://cookllm.com/jobs/match?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=daily-email) (jobs membership).
 
@@ -12,97 +12,84 @@ See [how this list is made](#how-this-list-is-made), or [report a correction](#c
 
 Newest first. "PhD or MS" means MS students can apply too; the rest are for PhD students.
 
+#### Bayesianhealth
+
+- [Data Science Intern](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application)<br><sup>Remote&emsp;PhD or MS&emsp;today</sup>
+
+#### Cerebras
+
+- [SI/PI Intern](https://jobs.ashbyhq.com/cerebras/fa3909e6-fae5-4c10-a7c1-2d0a02f7db75/application)<br><sup>Sunnyvale, CA&emsp;PhD or MS&emsp;today</sup>
+
+#### Goaly
+
+- [AI Research Scientist Intern - Summer 2027 (PHD/MS)](https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363/application)<br><sup>Palo Alto, CA&emsp;PhD or MS&emsp;today</sup>
+
+#### Lightmatter
+
+- [Laser Development Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5506048008?gh_jid=5506048008)<br><sup>Mountain View, CA&emsp;today</sup>
+
 #### American Express
 
-- [Data Science Intern](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/26017298)<br><sup>Singapore&emsp;PhD or MS&emsp;1d</sup>
+- [Data Science Intern](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/26017298)<br><sup>Singapore&emsp;PhD or MS&emsp;2d</sup>
 
 #### Ericsson
 
-- [Digital Representation Research Intern](https://ericsson.eightfold.ai/careers/job/563121777643549)<br><sup>Santa Clara, CA&emsp;1d</sup>
+- [Digital Representation Research Intern](https://ericsson.eightfold.ai/careers/job/563121777643549)<br><sup>Santa Clara, CA&emsp;2d</sup>
 
 #### Waymo
 
-- [2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer](https://careers.withwaymo.com/jobs?gh_jid=8458009)<br><sup>Mountain View, CA&emsp;PhD or MS&emsp;1d</sup>
+- [2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer](https://careers.withwaymo.com/jobs?gh_jid=8458009)<br><sup>Mountain View, CA&emsp;PhD or MS&emsp;2d</sup>
 
 #### Preference Model
 
-- [Research Fellow, Alignment & Safety](https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application)<br><sup>San Francisco&emsp;PhD or MS&emsp;4d</sup>
+- [Research Fellow, Alignment & Safety](https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application)<br><sup>San Francisco&emsp;PhD or MS&emsp;5d</sup>
 
 #### Baxter International
 
-- [Associate Data Scientist Co-op](https://baxter.wd1.myworkdayjobs.com/baxter/job/Skaneateles-NY/Associate-Software-Engineer-Co-op_JR-207560-1)<br><sup>Skaneateles, NY&emsp;PhD or MS&emsp;5d</sup>
+- [Associate Data Scientist Co-op](https://baxter.wd1.myworkdayjobs.com/baxter/job/Skaneateles-NY/Associate-Software-Engineer-Co-op_JR-207560-1)<br><sup>Skaneateles, NY&emsp;PhD or MS&emsp;6d</sup>
 
 #### Keysight Technologies
 
-- [Machine Learning Engineer - Internship](https://jobs.keysight.com/jobs/60404)<br><sup>Santa Rosa-Bldg 4, CA&emsp;PhD or MS&emsp;5d</sup>
+- [Machine Learning Engineer - Internship](https://jobs.keysight.com/jobs/60404)<br><sup>Santa Rosa-Bldg 4, CA&emsp;PhD or MS&emsp;6d</sup>
 
 #### Snap
 
-- [Research Intern - UMAP 2027](https://snapchat.wd1.myworkdayjobs.com/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689)<br><sup>Bellevue, WA&emsp;5d</sup>
+- [Research Intern - UMAP 2027](https://snapchat.wd1.myworkdayjobs.com/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689)<br><sup>Bellevue, WA&emsp;6d</sup>
 
-#### Toyota Research Institute <sub>3 roles</sub>
+#### Toyota Research Institute <sub>2 roles</sub>
 
-- [Automated Driving Advanced Development Intern, Pre-training and Interpretability](https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374/apply)<br><sup>Los Altos, CA&emsp;PhD or MS&emsp;5d</sup>
-- [Robotics Intern, Tactile Sensing](https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149/apply)<br><sup>Cambridge, MA&emsp;PhD or MS&emsp;5d</sup>
-- [Seedling Foundry Intern, Human-Scale Mobility](https://jobs.lever.co/tri/ffaf099f-9456-44bb-aa0a-bbacc003e704/apply)<br><sup>Los Altos, CA&emsp;7d</sup>
+- [Automated Driving Advanced Development Intern, Pre-training and Interpretability](https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374/apply)<br><sup>Los Altos, CA&emsp;PhD or MS&emsp;6d</sup>
+- [Robotics Intern, Tactile Sensing](https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149/apply)<br><sup>Cambridge, MA&emsp;PhD or MS&emsp;6d</sup>
 
 #### Canadacareersfr Analysisgroup
 
-- [Stage - Scientifique des données senior (diplôme de doctorat) - Montréal (Date de début 2027)](https://canadacareersfr-analysisgroup.icims.com/jobs/3290/senior-data-science-intern-%28phd%29---montreal-%282027-start-date%29-%7c-stage---scientifique-des-donn%c3%a9es-senior-%28dipl%c3%b4me-de-doctorat%29----montr%c3%a9al--%28date-de-d%c3%a9but-2027%29/job)<br><sup>Montreal, Canada&emsp;6d</sup>
+- [Stage - Scientifique des données senior (diplôme de doctorat) - Montréal (Date de début 2027)](https://canadacareersfr-analysisgroup.icims.com/jobs/3290/senior-data-science-intern-%28phd%29---montreal-%282027-start-date%29-%7c-stage---scientifique-des-donn%c3%a9es-senior-%28dipl%c3%b4me-de-doctorat%29----montr%c3%a9al--%28date-de-d%c3%a9but-2027%29/job)<br><sup>Montreal, Canada&emsp;7d</sup>
 
 #### Datasciencecareers Analysisgroup <sub>2 roles</sub>
 
-- [Senior Data Science Intern (PhD) - Boston (2027 Start Date)](https://datasciencecareers-analysisgroup.icims.com/jobs/3289/senior-data-science-intern-%28phd%29---boston-%282027-start-date%29/job)<br><sup>Boston, MA&emsp;6d</sup>
-- [Senior Data Science Intern (PhD) - Montreal (2027 Start Date) \| Stage - Scientifique des données senior (diplôme de doctorat) - Montréal (Date de début 2027)](https://datasciencecareers-analysisgroup.icims.com/jobs/3290/senior-data-science-intern-%28phd%29---montreal-%282027-start-date%29-%7c-stage---scientifique-des-donn%c3%a9es-senior-%28dipl%c3%b4me-de-doctorat%29----montr%c3%a9al--%28date-de-d%c3%a9but-2027%29/job)<br><sup>Montreal, Canada&emsp;6d</sup>
+- [Senior Data Science Intern (PhD) - Boston (2027 Start Date)](https://datasciencecareers-analysisgroup.icims.com/jobs/3289/senior-data-science-intern-%28phd%29---boston-%282027-start-date%29/job)<br><sup>Boston, MA&emsp;7d</sup>
+- [Senior Data Science Intern (PhD) - Montreal (2027 Start Date) \| Stage - Scientifique des données senior (diplôme de doctorat) - Montréal (Date de début 2027)](https://datasciencecareers-analysisgroup.icims.com/jobs/3290/senior-data-science-intern-%28phd%29---montreal-%282027-start-date%29-%7c-stage---scientifique-des-donn%c3%a9es-senior-%28dipl%c3%b4me-de-doctorat%29----montr%c3%a9al--%28date-de-d%c3%a9but-2027%29/job)<br><sup>Montreal, Canada&emsp;7d</sup>
 
 #### Genentech
 
-- [2027 Summer Intern - Systems Biology \| AI for Biology Translation (AIBT)](https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Systems-Biology---AI-for-Biology-Translation--AIBT-_202611-130688)<br><sup>South San Francisco&emsp;6d</sup>
+- [2027 Summer Intern - Systems Biology \| AI for Biology Translation (AIBT)](https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Systems-Biology---AI-for-Biology-Translation--AIBT-_202611-130688)<br><sup>South San Francisco&emsp;7d</sup>
 
-#### Wayve <sub>2 roles</sub>
+#### Wayve
 
-- [Intern, FORGE](https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1/application)<br><sup>London, UK&emsp;PhD or MS&emsp;6d</sup>
-- [Intern, Spatial AI](https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application)<br><sup>Vancouver, Canada&emsp;7d</sup>
-
-#### AMD
-
-- [Intern: Contamination Detection for LLM Evaluation](https://careers.amd.com/careers-home/jobs/105441)<br><sup>Helsinki, Finland&emsp;PhD or MS&emsp;7d</sup>
-
-#### Calicolabs <sub>3 roles</sub>
-
-- [Intern, Machine Learning and Genomics (MS or PhD)](https://www.calicolabs.com/careers/?gh_jid=8967953002)<br><sup>South San Francisco, CA&emsp;PhD or MS&emsp;7d</sup>
-- [Intern, Machine Learning for Medical Imaging and Genetics in Human Cohorts (MS or PhD)](https://www.calicolabs.com/careers/?gh_jid=8967959002)<br><sup>South San Francisco, CA&emsp;PhD or MS&emsp;7d</sup>
-- [Intern, Machine Learning for Molecule Design (MS or PhD)](https://www.calicolabs.com/careers/?gh_jid=8967962002)<br><sup>South San Francisco, CA&emsp;PhD or MS&emsp;7d</sup>
-
-#### NVIDIA
-
-- [Research Scientist Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Switzerland-Zurich/Research-Scientist-Intern---2027_JR2030742)<br><sup>Zurich, Switzerland&emsp;7d</sup>
-
-#### Samsung Semiconductor
-
-- [Intern, AI Storage Systems Engineering](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003)<br><sup>San Jose, CA&emsp;PhD or MS&emsp;7d</sup>
-
-#### Snorkel AI <sub>2 roles</sub>
-
-- [Research Internship — Frontier Benchmarks & Environments](https://job-boards.greenhouse.io/snorkelai/jobs/6275583004)<br><sup>San Francisco, CA (hybrid)&emsp;7d</sup>
-- [Research Internship — RL](https://job-boards.greenhouse.io/snorkelai/jobs/6277005004)<br><sup>San Francisco, CA (hybrid)&emsp;7d</sup>
-
-#### Sony
-
-- [Research Intern on Generative and Protective AI for Content Creation](https://sonyglobal.wd1.myworkdayjobs.com/sonyglobalcareers/job/Remote---California/Research-Intern-on-Generative-and-Protective-AI-for-Content-Creation_JR-119975)<br><sup>Remote (California)&emsp;PhD or MS&emsp;7d</sup>
+- [Intern, FORGE](https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1/application)<br><sup>London, UK&emsp;PhD or MS&emsp;7d</sup>
 
 ## Contents
 
-- [Internships from company career pages](#internships-from-company-career-pages) 539
+- [Internships from company career pages](#internships-from-company-career-pages) 537
   - [LLM and NLP](#llm-and-nlp) 200
   - [Computer Vision](#computer-vision) 28
-  - [Robotics and Autonomous Driving](#robotics-and-autonomous-driving) 109
-  - [Systems and Infrastructure](#systems-and-infrastructure) 45
-  - [AI for Science](#ai-for-science) 43
+  - [Robotics and Autonomous Driving](#robotics-and-autonomous-driving) 108
+  - [Systems and Infrastructure](#systems-and-infrastructure) 44
+  - [AI for Science](#ai-for-science) 44
   - [Data Science and Recommendation](#data-science-and-recommendation) 40
-  - [Quantitative Research](#quantitative-research) 23
+  - [Quantitative Research](#quantitative-research) 22
   - [Other ML Research](#other-ml-research) 51
-- [Internships posted by research teams](#internships-posted-by-research-teams) 119
+- [Internships posted by research teams](#internships-posted-by-research-teams) 120
 
 ## Internships from company career pages
 
@@ -110,258 +97,258 @@ Newest first. "PhD or MS" means MS students can apply too; the rest are for PhD 
 
 <details><summary>200 roles at 78 companies</summary>
 
+#### Goaly
+
+- [AI Research Scientist Intern - Summer 2027 (PHD/MS)](https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363/application)<br><sup>Palo Alto, CA&emsp;PhD or MS&emsp;today</sup>
+
 #### American Express
 
-- [Data Science Intern](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/26017298)<br><sup>Singapore&emsp;PhD or MS&emsp;1d</sup>
+- [Data Science Intern](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/26017298)<br><sup>Singapore&emsp;PhD or MS&emsp;2d</sup>
 
 #### Preference Model
 
-- [Research Fellow, Alignment & Safety](https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application)<br><sup>San Francisco&emsp;PhD or MS&emsp;4d</sup>
+- [Research Fellow, Alignment & Safety](https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application)<br><sup>San Francisco&emsp;PhD or MS&emsp;5d</sup>
 
 #### Canadacareersfr Analysisgroup
 
-- [Stage - Scientifique des données senior (diplôme de doctorat) - Montréal (Date de début 2027)](https://canadacareersfr-analysisgroup.icims.com/jobs/3290/senior-data-science-intern-%28phd%29---montreal-%282027-start-date%29-%7c-stage---scientifique-des-donn%c3%a9es-senior-%28dipl%c3%b4me-de-doctorat%29----montr%c3%a9al--%28date-de-d%c3%a9but-2027%29/job)<br><sup>Montreal, Canada&emsp;6d</sup>
+- [Stage - Scientifique des données senior (diplôme de doctorat) - Montréal (Date de début 2027)](https://canadacareersfr-analysisgroup.icims.com/jobs/3290/senior-data-science-intern-%28phd%29---montreal-%282027-start-date%29-%7c-stage---scientifique-des-donn%c3%a9es-senior-%28dipl%c3%b4me-de-doctorat%29----montr%c3%a9al--%28date-de-d%c3%a9but-2027%29/job)<br><sup>Montreal, Canada&emsp;7d</sup>
 
 #### Datasciencecareers Analysisgroup <sub>2 roles</sub>
 
-- [Senior Data Science Intern (PhD) - Boston (2027 Start Date)](https://datasciencecareers-analysisgroup.icims.com/jobs/3289/senior-data-science-intern-%28phd%29---boston-%282027-start-date%29/job)<br><sup>Boston, MA&emsp;6d</sup>
-- [Senior Data Science Intern (PhD) - Montreal (2027 Start Date) \| Stage - Scientifique des données senior (diplôme de doctorat) - Montréal (Date de début 2027)](https://datasciencecareers-analysisgroup.icims.com/jobs/3290/senior-data-science-intern-%28phd%29---montreal-%282027-start-date%29-%7c-stage---scientifique-des-donn%c3%a9es-senior-%28dipl%c3%b4me-de-doctorat%29----montr%c3%a9al--%28date-de-d%c3%a9but-2027%29/job)<br><sup>Montreal, Canada&emsp;6d</sup>
+- [Senior Data Science Intern (PhD) - Boston (2027 Start Date)](https://datasciencecareers-analysisgroup.icims.com/jobs/3289/senior-data-science-intern-%28phd%29---boston-%282027-start-date%29/job)<br><sup>Boston, MA&emsp;7d</sup>
+- [Senior Data Science Intern (PhD) - Montreal (2027 Start Date) \| Stage - Scientifique des données senior (diplôme de doctorat) - Montréal (Date de début 2027)](https://datasciencecareers-analysisgroup.icims.com/jobs/3290/senior-data-science-intern-%28phd%29---montreal-%282027-start-date%29-%7c-stage---scientifique-des-donn%c3%a9es-senior-%28dipl%c3%b4me-de-doctorat%29----montr%c3%a9al--%28date-de-d%c3%a9but-2027%29/job)<br><sup>Montreal, Canada&emsp;7d</sup>
 
 #### AMD <sub>2 roles</sub>
 
-- [Intern: Contamination Detection for LLM Evaluation](https://careers.amd.com/careers-home/jobs/105441)<br><sup>Helsinki, Finland&emsp;PhD or MS&emsp;7d</sup>
+- [Intern: Contamination Detection for LLM Evaluation](https://careers.amd.com/careers-home/jobs/105441)<br><sup>Helsinki, Finland&emsp;PhD or MS&emsp;8d</sup>
 - [Summer 2027 PhD Gen AI and Reinforcement Learning Research Intern](https://careers.amd.com/careers-home/jobs/90910)<br><sup>Santa Clara, CA&emsp;2mo</sup>
 
 #### NVIDIA <sub>3 roles</sub>
 
-- [Research Scientist Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Switzerland-Zurich/Research-Scientist-Intern---2027_JR2030742)<br><sup>Zurich, Switzerland&emsp;7d</sup>
-- [Applied Research Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Armenia-Yerevan/Applied-Research-Intern---2027_JR2030233)<br><sup>Armenia; Yerevan&emsp;16d</sup>
-- [PhD Research Intern, Efficient Deep Learning - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Intern--Efficient-Deep-Learning---2027_JR2025478)<br><sup>Santa Clara, CA&emsp;58d</sup>
+- [Research Scientist Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Switzerland-Zurich/Research-Scientist-Intern---2027_JR2030742)<br><sup>Zurich, Switzerland&emsp;8d</sup>
+- [Applied Research Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Armenia-Yerevan/Applied-Research-Intern---2027_JR2030233)<br><sup>Armenia; Yerevan&emsp;17d</sup>
+- [PhD Research Intern, Efficient Deep Learning - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Intern--Efficient-Deep-Learning---2027_JR2025478)<br><sup>Santa Clara, CA&emsp;59d</sup>
 
 #### Snorkel AI <sub>4 roles</sub>
 
-- [Research Internship — Frontier Benchmarks & Environments](https://job-boards.greenhouse.io/snorkelai/jobs/6275583004)<br><sup>San Francisco, CA (hybrid)&emsp;7d</sup>
-- [Research Internship — RL](https://job-boards.greenhouse.io/snorkelai/jobs/6277005004)<br><sup>San Francisco, CA (hybrid)&emsp;7d</sup>
-- [Research Internship — Human AI Systems](https://job-boards.greenhouse.io/snorkelai/jobs/6275141004)<br><sup>San Francisco, CA (hybrid)&emsp;8d</sup>
-- [Research Internship — Open Benchmarks Red Team](https://job-boards.greenhouse.io/snorkelai/jobs/6275128004)<br><sup>San Francisco, CA (hybrid)&emsp;8d</sup>
+- [Research Internship — Frontier Benchmarks & Environments](https://job-boards.greenhouse.io/snorkelai/jobs/6275583004)<br><sup>San Francisco, CA (hybrid)&emsp;8d</sup>
+- [Research Internship — RL](https://job-boards.greenhouse.io/snorkelai/jobs/6277005004)<br><sup>San Francisco, CA (hybrid)&emsp;8d</sup>
+- [Research Internship — Human AI Systems](https://job-boards.greenhouse.io/snorkelai/jobs/6275141004)<br><sup>San Francisco, CA (hybrid)&emsp;9d</sup>
+- [Research Internship — Open Benchmarks Red Team](https://job-boards.greenhouse.io/snorkelai/jobs/6275128004)<br><sup>San Francisco, CA (hybrid)&emsp;9d</sup>
 
 #### Sony <sub>2 roles</sub>
 
-- [Research Intern on Generative and Protective AI for Content Creation](https://sonyglobal.wd1.myworkdayjobs.com/sonyglobalcareers/job/Remote---California/Research-Intern-on-Generative-and-Protective-AI-for-Content-Creation_JR-119975)<br><sup>Remote (California)&emsp;PhD or MS&emsp;7d</sup>
-- [Research Engineer Intern (Ethical Creative and Protective AI Lab)](https://sonyglobal.wd1.myworkdayjobs.com/sonyglobalcareers/job/Remote---New-York/Engineering-Intern--AI-Ethics-_JR-119784)<br><sup>Remote (New York)&emsp;43d</sup>
-
-#### Spotify
-
-- [2027 Summer Internship, Research Scientist - PhD, Content Platform (London)](https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f/apply)<br><sup>London, UK; New York, NY +1&emsp;8d</sup>
+- [Research Intern on Generative and Protective AI for Content Creation](https://sonyglobal.wd1.myworkdayjobs.com/sonyglobalcareers/job/Remote---California/Research-Intern-on-Generative-and-Protective-AI-for-Content-Creation_JR-119975)<br><sup>Remote (California)&emsp;PhD or MS&emsp;8d</sup>
+- [Research Engineer Intern (Ethical Creative and Protective AI Lab)](https://sonyglobal.wd1.myworkdayjobs.com/sonyglobalcareers/job/Remote---New-York/Engineering-Intern--AI-Ethics-_JR-119784)<br><sup>Remote (New York)&emsp;44d</sup>
 
 #### Texas Instruments
 
-- [Machine Learning Research Engineering Intern - Kilby Labs](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/25020328)<br><sup>Dallas, TX&emsp;8d</sup>
+- [Machine Learning Research Engineering Intern - Kilby Labs](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/25020328)<br><sup>Dallas, TX&emsp;9d</sup>
 
 #### TikTok <sub>44 roles</sub>
 
-- [AI Agent Research Engineer Project Intern (TikTok Generalized Arch) - 2027 Start (PhD)](https://careers.tiktok.com/position/7712474642816764213/detail)<br><sup>San Jose&emsp;8d</sup>
-- [Research Engineer Intern (Monetization Technology - Business Integrity) - 2027 Start (PhD)](https://careers.tiktok.com/position/7668204394458466565/detail)<br><sup>San Jose&emsp;11d</sup>
-- [AI Agent Algorithm Engineer Intern (Global E-Commerce, Affiliate) - 2027 Start (PhD)](https://careers.tiktok.com/position/7666287860598081845/detail)<br><sup>Singapore&emsp;17d</sup>
-- [AI Agent Algorithm Engineer Intern (Global E-Commerce, Conversational AI) - 2027 Start (PhD)](https://careers.tiktok.com/position/7666284205945407797/detail)<br><sup>Singapore&emsp;17d</sup>
-- [AI Agent Machine Learning Engineer Intern (Global E-Commerce, Supply Chain and Logistics) - 2027 Start (PhD)](https://careers.tiktok.com/position/7666289679172831541/detail)<br><sup>Singapore&emsp;17d</sup>
-- [AI Machine Learning Engineer Intern (TikTok Search) - 2026 Start (PhD)](https://careers.tiktok.com/position/7531716084228278536/detail)<br><sup>Singapore&emsp;17d</sup>
-- [Agentic AI Decision Platform Software Engineer - Intern (TikTok BRIC) - 2027 Start (PhD)](https://careers.tiktok.com/position/7705012688944810245/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Applied Scientist Intern (Recommendation AI Lab) - 2026 Start (PhD)](https://careers.tiktok.com/position/7659527183984019765/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Applied Scientist Intern - Business Integrity - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://careers.tiktok.com/position/7631063087262419205/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Applied Scientist Intern - Monetization Technology - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://careers.tiktok.com/position/7629248119245261061/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Applied Scientist Intern - Trust and Safety (Multimodal Foundation Model) - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://careers.tiktok.com/position/7633670871815670069/detail)<br><sup>San Jose; Seattle&emsp;17d</sup>
-- [Intelligent Audio Algorithm Research Intern (Audio Innovation) - 2027 Start (PhD)](https://careers.tiktok.com/position/7658100508675148085/detail)<br><sup>Sydney, Australia&emsp;PhD or MS&emsp;17d</sup>
-- [LLM & Agent Algorithm Intern (Search) - 2027 Start (PhD)](https://careers.tiktok.com/position/7665646635395188997/detail)<br><sup>Singapore&emsp;17d</sup>
-- [LLM Algorithm Research Scientist Code AI Intern (AI Innovation Center) - 2026 Start (PhD)](https://careers.tiktok.com/position/7533509326340049159/detail)<br><sup>Singapore&emsp;17d</sup>
-- [LLM/Multimodal AI Engineer Intern (TikTok Search) - 2027 Start (PhD)](https://careers.tiktok.com/position/7667907655215073589/detail)<br><sup>Singapore&emsp;17d</sup>
-- [Machine Learning Engineer - Intern (TikTok BRIC) - 2027 Start (PhD)](https://careers.tiktok.com/position/7703899923206867205/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Machine Learning Engineer Intern (Conversational AI) - 2027 Start (PhD)](https://careers.tiktok.com/position/7670689681491364101/detail)<br><sup>Seattle&emsp;17d</sup>
-- [Machine Learning Engineer Intern (E-Commerce Knowledge Graph) - 2027 Start (PhD)](https://careers.tiktok.com/position/7676652813409552645/detail)<br><sup>San Jose; Seattle&emsp;17d</sup>
-- [Machine Learning Engineer Intern (E-Commerce Recommendation Foundation) - 2027 Start (PhD）](https://careers.tiktok.com/position/7672881840860940597/detail)<br><sup>Seattle; San Jose&emsp;17d</sup>
-- [Machine Learning Engineer Intern (E-Commerce Recommendation Mall) - 2027 Start (PhD)](https://careers.tiktok.com/position/7672920375646488885/detail)<br><sup>Seattle; San Jose&emsp;17d</sup>
-- [Machine Learning Engineer Intern (E-Commerce Recommendation Video) - 2027 Start (PhD）](https://careers.tiktok.com/position/7694044547207268661/detail)<br><sup>San Jose; Seattle&emsp;17d</sup>
-- [Machine Learning Engineer Intern (E-Commerce Recommendation/Search Alliance) - 2027 Start (PhD)](https://careers.tiktok.com/position/7670247810111768837/detail)<br><sup>Seattle; San Jose&emsp;17d</sup>
-- [Machine Learning Engineer Intern (E-Commerce Supply Chain & Logistics-LLM/Agent) - 2027 Start (PhD)](https://careers.tiktok.com/position/7675845333947812149/detail)<br><sup>Seattle; San Jose&emsp;17d</sup>
-- [Machine Learning Engineer Intern (Global E-Commerce) - 2027 Start (PhD)](https://careers.tiktok.com/position/7666291916020107573/detail)<br><sup>Singapore&emsp;17d</sup>
-- [Machine Learning Engineer Intern (Global E-Commerce, Agentic Search) - 2027 Start (PhD)](https://careers.tiktok.com/position/7666292282596788533/detail)<br><sup>Singapore&emsp;17d</sup>
-- [Machine Learning Engineer Intern (Global E-Commerce, Risk Control) - 2027 Start (PhD)](https://careers.tiktok.com/position/7666294579582667013/detail)<br><sup>Singapore&emsp;17d</sup>
-- [Machine Learning Engineer Intern (TikTok BRIC Account Security) - 2027 Start (PhD)](https://careers.tiktok.com/position/7662623341929630005/detail)<br><sup>Singapore&emsp;17d</sup>
-- [Machine Learning Scientist Intern (TikTok - Content Ecology - LLM application) - 2027 Start (PhD)](https://careers.tiktok.com/position/7667933770625599749/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Machine Learning Scientist Intern (TikTok-Recommendation) - 2027 Start (PhD)](https://careers.tiktok.com/position/7662657855099357493/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Multimodal Algo Researcher (AI Innovation Center) Intern - 2026 Soaring Star Talent Program](https://careers.tiktok.com/position/7594678245917428021/detail)<br><sup>Singapore&emsp;17d</sup>
-- [Multimodal Algo Researcher Intern (AI Innovation Center) - 2026 Start (PhD)](https://careers.tiktok.com/position/7533507587720726791/detail)<br><sup>Singapore&emsp;17d</sup>
-- [Research Scientist Intern (Ads Integrity) - 2026 Start (PhD)](https://careers.tiktok.com/position/7546726994756651282/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Research Scientist Intern (Data-TnS-Algo-Foundations & Intelligence Service) - 2027 Start (PhD)](https://careers.tiktok.com/position/7662677746436524293/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Research Scientist Intern (Monetization GenAI) - 2026 Start (PhD)](https://careers.tiktok.com/position/7535623435700766984/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Research Scientist Intern (Monetization Technology - Business Integrity) - 2027 Start (PhD)](https://careers.tiktok.com/position/7668204438271969589/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Research Scientist Intern (TikTok - Content Ecology - Local Services) - 2027 Start (PhD)](https://careers.tiktok.com/position/7707222170826623285/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Research Scientist Intern (TikTok Recommendation-LLMs, RL, GenAI) - 2026 Start (PhD)](https://careers.tiktok.com/position/7519766495683053832/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Research Scientist Intern (Trust and Safety - CV/NLP/Multimodal LLM) - 2027 Start (PhD)](https://careers.tiktok.com/position/7662674242861074741/detail)<br><sup>San Jose; Seattle&emsp;17d</sup>
-- [Research Scientist Intern - End-to-End Generative Search Technology Based on Pre-Trained Foundation Models - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://careers.tiktok.com/position/7629209701593139461/detail)<br><sup>Singapore&emsp;17d</sup>
-- [Research Scientist Intern - LLM Applications for International E-commerce Scenarios - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://careers.tiktok.com/position/7629211025884154165/detail)<br><sup>Singapore&emsp;17d</sup>
-- [Research Scientist Intern - Risk Control Vertical LLM Foundation and Agent - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://careers.tiktok.com/position/7629203247547959557/detail)<br><sup>Singapore&emsp;17d</sup>
-- [Research Scientist Intern – TikTok Recommendation(NextGen LLM) - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://careers.tiktok.com/position/7633668061979543813/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Research Scientist Intern – TikTok Search / Generative AI (LLM) - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://careers.tiktok.com/position/7629250876813642037/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Research Scientist Intern– E-commerce Recommendation(LLM Applications) - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://careers.tiktok.com/position/7629188397976586501/detail)<br><sup>Seattle; San Jose&emsp;17d</sup>
+- [AI Agent Research Engineer Project Intern (TikTok Generalized Arch) - 2027 Start (PhD)](https://careers.tiktok.com/position/7712474642816764213/detail)<br><sup>San Jose&emsp;9d</sup>
+- [Research Engineer Intern (Monetization Technology - Business Integrity) - 2027 Start (PhD)](https://careers.tiktok.com/position/7668204394458466565/detail)<br><sup>San Jose&emsp;12d</sup>
+- [AI Agent Algorithm Engineer Intern (Global E-Commerce, Affiliate) - 2027 Start (PhD)](https://careers.tiktok.com/position/7666287860598081845/detail)<br><sup>Singapore&emsp;18d</sup>
+- [AI Agent Algorithm Engineer Intern (Global E-Commerce, Conversational AI) - 2027 Start (PhD)](https://careers.tiktok.com/position/7666284205945407797/detail)<br><sup>Singapore&emsp;18d</sup>
+- [AI Agent Machine Learning Engineer Intern (Global E-Commerce, Supply Chain and Logistics) - 2027 Start (PhD)](https://careers.tiktok.com/position/7666289679172831541/detail)<br><sup>Singapore&emsp;18d</sup>
+- [AI Machine Learning Engineer Intern (TikTok Search) - 2026 Start (PhD)](https://careers.tiktok.com/position/7531716084228278536/detail)<br><sup>Singapore&emsp;18d</sup>
+- [Agentic AI Decision Platform Software Engineer - Intern (TikTok BRIC) - 2027 Start (PhD)](https://careers.tiktok.com/position/7705012688944810245/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Applied Scientist Intern (Recommendation AI Lab) - 2026 Start (PhD)](https://careers.tiktok.com/position/7659527183984019765/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Applied Scientist Intern - Business Integrity - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://careers.tiktok.com/position/7631063087262419205/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Applied Scientist Intern - Monetization Technology - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://careers.tiktok.com/position/7629248119245261061/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Applied Scientist Intern - Trust and Safety (Multimodal Foundation Model) - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://careers.tiktok.com/position/7633670871815670069/detail)<br><sup>San Jose; Seattle&emsp;18d</sup>
+- [Intelligent Audio Algorithm Research Intern (Audio Innovation) - 2027 Start (PhD)](https://careers.tiktok.com/position/7658100508675148085/detail)<br><sup>Sydney, Australia&emsp;PhD or MS&emsp;18d</sup>
+- [LLM & Agent Algorithm Intern (Search) - 2027 Start (PhD)](https://careers.tiktok.com/position/7665646635395188997/detail)<br><sup>Singapore&emsp;18d</sup>
+- [LLM Algorithm Research Scientist Code AI Intern (AI Innovation Center) - 2026 Start (PhD)](https://careers.tiktok.com/position/7533509326340049159/detail)<br><sup>Singapore&emsp;18d</sup>
+- [LLM/Multimodal AI Engineer Intern (TikTok Search) - 2027 Start (PhD)](https://careers.tiktok.com/position/7667907655215073589/detail)<br><sup>Singapore&emsp;18d</sup>
+- [Machine Learning Engineer - Intern (TikTok BRIC) - 2027 Start (PhD)](https://careers.tiktok.com/position/7703899923206867205/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Machine Learning Engineer Intern (Conversational AI) - 2027 Start (PhD)](https://careers.tiktok.com/position/7670689681491364101/detail)<br><sup>Seattle&emsp;18d</sup>
+- [Machine Learning Engineer Intern (E-Commerce Knowledge Graph) - 2027 Start (PhD)](https://careers.tiktok.com/position/7676652813409552645/detail)<br><sup>San Jose; Seattle&emsp;18d</sup>
+- [Machine Learning Engineer Intern (E-Commerce Recommendation Foundation) - 2027 Start (PhD）](https://careers.tiktok.com/position/7672881840860940597/detail)<br><sup>Seattle; San Jose&emsp;18d</sup>
+- [Machine Learning Engineer Intern (E-Commerce Recommendation Mall) - 2027 Start (PhD)](https://careers.tiktok.com/position/7672920375646488885/detail)<br><sup>Seattle; San Jose&emsp;18d</sup>
+- [Machine Learning Engineer Intern (E-Commerce Recommendation Video) - 2027 Start (PhD）](https://careers.tiktok.com/position/7694044547207268661/detail)<br><sup>San Jose; Seattle&emsp;18d</sup>
+- [Machine Learning Engineer Intern (E-Commerce Recommendation/Search Alliance) - 2027 Start (PhD)](https://careers.tiktok.com/position/7670247810111768837/detail)<br><sup>Seattle; San Jose&emsp;18d</sup>
+- [Machine Learning Engineer Intern (E-Commerce Supply Chain & Logistics-LLM/Agent) - 2027 Start (PhD)](https://careers.tiktok.com/position/7675845333947812149/detail)<br><sup>Seattle; San Jose&emsp;18d</sup>
+- [Machine Learning Engineer Intern (Global E-Commerce) - 2027 Start (PhD)](https://careers.tiktok.com/position/7666291916020107573/detail)<br><sup>Singapore&emsp;18d</sup>
+- [Machine Learning Engineer Intern (Global E-Commerce, Agentic Search) - 2027 Start (PhD)](https://careers.tiktok.com/position/7666292282596788533/detail)<br><sup>Singapore&emsp;18d</sup>
+- [Machine Learning Engineer Intern (Global E-Commerce, Risk Control) - 2027 Start (PhD)](https://careers.tiktok.com/position/7666294579582667013/detail)<br><sup>Singapore&emsp;18d</sup>
+- [Machine Learning Engineer Intern (TikTok BRIC Account Security) - 2027 Start (PhD)](https://careers.tiktok.com/position/7662623341929630005/detail)<br><sup>Singapore&emsp;18d</sup>
+- [Machine Learning Scientist Intern (TikTok - Content Ecology - LLM application) - 2027 Start (PhD)](https://careers.tiktok.com/position/7667933770625599749/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Machine Learning Scientist Intern (TikTok-Recommendation) - 2027 Start (PhD)](https://careers.tiktok.com/position/7662657855099357493/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Multimodal Algo Researcher (AI Innovation Center) Intern - 2026 Soaring Star Talent Program](https://careers.tiktok.com/position/7594678245917428021/detail)<br><sup>Singapore&emsp;18d</sup>
+- [Multimodal Algo Researcher Intern (AI Innovation Center) - 2026 Start (PhD)](https://careers.tiktok.com/position/7533507587720726791/detail)<br><sup>Singapore&emsp;18d</sup>
+- [Research Scientist Intern (Ads Integrity) - 2026 Start (PhD)](https://careers.tiktok.com/position/7546726994756651282/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Research Scientist Intern (Data-TnS-Algo-Foundations & Intelligence Service) - 2027 Start (PhD)](https://careers.tiktok.com/position/7662677746436524293/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Research Scientist Intern (Monetization GenAI) - 2026 Start (PhD)](https://careers.tiktok.com/position/7535623435700766984/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Research Scientist Intern (Monetization Technology - Business Integrity) - 2027 Start (PhD)](https://careers.tiktok.com/position/7668204438271969589/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Research Scientist Intern (TikTok - Content Ecology - Local Services) - 2027 Start (PhD)](https://careers.tiktok.com/position/7707222170826623285/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Research Scientist Intern (TikTok Recommendation-LLMs, RL, GenAI) - 2026 Start (PhD)](https://careers.tiktok.com/position/7519766495683053832/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Research Scientist Intern (Trust and Safety - CV/NLP/Multimodal LLM) - 2027 Start (PhD)](https://careers.tiktok.com/position/7662674242861074741/detail)<br><sup>San Jose; Seattle&emsp;18d</sup>
+- [Research Scientist Intern - End-to-End Generative Search Technology Based on Pre-Trained Foundation Models - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://careers.tiktok.com/position/7629209701593139461/detail)<br><sup>Singapore&emsp;18d</sup>
+- [Research Scientist Intern - LLM Applications for International E-commerce Scenarios - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://careers.tiktok.com/position/7629211025884154165/detail)<br><sup>Singapore&emsp;18d</sup>
+- [Research Scientist Intern - Risk Control Vertical LLM Foundation and Agent - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://careers.tiktok.com/position/7629203247547959557/detail)<br><sup>Singapore&emsp;18d</sup>
+- [Research Scientist Intern – TikTok Recommendation(NextGen LLM) - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://careers.tiktok.com/position/7633668061979543813/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Research Scientist Intern – TikTok Search / Generative AI (LLM) - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://careers.tiktok.com/position/7629250876813642037/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Research Scientist Intern– E-commerce Recommendation(LLM Applications) - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://careers.tiktok.com/position/7629188397976586501/detail)<br><sup>Seattle; San Jose&emsp;18d</sup>
 
 #### Woven by Toyota <sub>2 roles</sub>
 
-- [AI / ML Engineer, Digital Twin Platform (Internship)](https://jobs.lever.co/woven-by-toyota/e56cc0db-ba40-4899-b618-fc17fb82f4b8/apply)<br><sup>Tokyo, Japan&emsp;8d</sup>
-- [AI/MLエンジニア・Digital Twin Platform（インターンシップ）](https://jobs.lever.co/woven-by-toyota/1208064c-b9d2-42c2-bbd4-a3d7ea6e5e59/apply)<br><sup>東京都中央区&emsp;8d</sup>
+- [AI / ML Engineer, Digital Twin Platform (Internship)](https://jobs.lever.co/woven-by-toyota/e56cc0db-ba40-4899-b618-fc17fb82f4b8/apply)<br><sup>Tokyo, Japan&emsp;9d</sup>
+- [AI/MLエンジニア・Digital Twin Platform（インターンシップ）](https://jobs.lever.co/woven-by-toyota/1208064c-b9d2-42c2-bbd4-a3d7ea6e5e59/apply)<br><sup>東京都中央区&emsp;9d</sup>
 
 #### SambaNova
 
-- [Machine Learning Engineer Intern](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004)<br><sup>Austin, TX; San Jose, CA&emsp;PhD or MS&emsp;13d</sup>
+- [Machine Learning Engineer Intern](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004)<br><sup>Austin, TX; San Jose, CA&emsp;PhD or MS&emsp;14d</sup>
 
 #### Mistral AI
 
-- [AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD)](https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b/application)<br><sup>Paris, France&emsp;PhD or MS&emsp;14d</sup>
+- [AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD)](https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b/application)<br><sup>Paris, France&emsp;PhD or MS&emsp;15d</sup>
 
 #### miHoYo <sub>3 roles</sub>
 
-- [LLM Evaluation算法实习生-基模](https://jobs.mihoyo.com/#/position/7835)<br><sup>上海; 北京&emsp;PhD or MS&emsp;17d</sup>
-- [LLM预训练算法实习生(数据与Scaling Law方向)-基模](https://jobs.mihoyo.com/#/position/8078)<br><sup>上海, China&emsp;PhD or MS&emsp;17d</sup>
-- [多模态RL研究实习生(audio方向)](https://jobs.mihoyo.com/#/position/8407)<br><sup>上海; 北京&emsp;17d</sup>
+- [LLM Evaluation算法实习生-基模](https://jobs.mihoyo.com/#/position/7835)<br><sup>上海; 北京&emsp;PhD or MS&emsp;18d</sup>
+- [LLM预训练算法实习生(数据与Scaling Law方向)-基模](https://jobs.mihoyo.com/#/position/8078)<br><sup>上海, China&emsp;PhD or MS&emsp;18d</sup>
+- [多模态RL研究实习生(audio方向)](https://jobs.mihoyo.com/#/position/8407)<br><sup>上海; 北京&emsp;18d</sup>
 
 #### Campus Americas
 
-- [AI Research Intern (PhD), 2027 Summer U.S.](https://campus-americas.icims.com/jobs/26269/ai-research-intern-%28phd%29%2c-2027-summer-u.s./job)<br><sup>San Francisco, CA&emsp;18d</sup>
+- [AI Research Intern (PhD), 2027 Summer U.S.](https://campus-americas.icims.com/jobs/26269/ai-research-intern-%28phd%29%2c-2027-summer-u.s./job)<br><sup>San Francisco, CA&emsp;19d</sup>
 
 #### Aisi
 
-- [Research Residency – Red Team](https://job-boards.eu.greenhouse.io/aisi/jobs/5043106101)<br><sup>London, UK&emsp;19d</sup>
+- [Research Residency – Red Team](https://job-boards.eu.greenhouse.io/aisi/jobs/5043106101)<br><sup>London, UK&emsp;20d</sup>
 
 #### Microsoft <sub>27 roles</sub>
 
-- [Research Intern - AI Safety, Alignment, and Post-Training](https://apply.careers.microsoft.com/careers/job/1970393557076142)<br><sup>Redmond, WA; Mountain View, CA&emsp;19d</sup>
-- [Research Intern - Deep Learning Group](https://apply.careers.microsoft.com/careers/job/1970393557076095)<br><sup>Redmond, WA&emsp;19d</sup>
-- [Research Intern - Model Foundations for Knowledge & Reasoning - Microsoft Research](https://apply.careers.microsoft.com/careers/job/1970393557075474)<br><sup>Vancouver, Canada&emsp;20d</sup>
-- [Research Intern - Self-Improving & Secure AI Agents - Microsoft Research](https://apply.careers.microsoft.com/careers/job/1970393557075136)<br><sup>Redmond, WA&emsp;20d</sup>
-- [Research Intern - Firmware Security](https://apply.careers.microsoft.com/careers/job/1970393557075140)<br><sup>Redmond, WA&emsp;PhD or MS&emsp;21d</sup>
-- [Research Intern - Frontier Tuning](https://apply.careers.microsoft.com/careers/job/1970393557075074)<br><sup>Redmond, WA; Mountain View, CA +5&emsp;21d</sup>
-- [Research Intern - AI Coding Agents](https://apply.careers.microsoft.com/careers/job/1970393557073416)<br><sup>Redmond, WA&emsp;25d</sup>
-- [Cambridge Internship Program: MSRC AI Security Research](https://apply.careers.microsoft.com/careers/job/1970393557070382)<br><sup>Cambridge, UK&emsp;PhD or MS&emsp;27d</sup>
-- [Research Intern - Next-Generation AI Agents](https://apply.careers.microsoft.com/careers/job/1970393557070079)<br><sup>Redmond, WA&emsp;29d</sup>
-- [Research Intern - Coding Agents & Post-Training Optimization](https://apply.careers.microsoft.com/careers/job/1970393557053024)<br><sup>Redmond, WA&emsp;36d</sup>
-- [Research Intern - Speech Processing](https://apply.careers.microsoft.com/careers/job/1970393557053016)<br><sup>Redmond, WA&emsp;36d</sup>
-- [Research Intern - Office of Applied Research](https://apply.careers.microsoft.com/careers/job/1970393557051409)<br><sup>Redmond, WA; New York, NY&emsp;39d</sup>
-- [Applied Science: PhD Internship Opportunities, Turing](https://apply.careers.microsoft.com/careers/job/1970393557050154)<br><sup>Redmond, WA&emsp;40d</sup>
-- [Cambridge Internship Program Azure Research, Security and Privacy](https://apply.careers.microsoft.com/careers/job/1970393557050102)<br><sup>Cambridge, UK&emsp;PhD or MS&emsp;40d</sup>
-- [Research Intern - Machine Learning and Optimization - Redmond](https://apply.careers.microsoft.com/careers/job/1970393557049981)<br><sup>Redmond, WA&emsp;41d</sup>
-- [Research Intern: Audio and Speech Processing](https://apply.careers.microsoft.com/careers/job/1970393557043468)<br><sup>Munich, Germany&emsp;49d</sup>
-- [Applied Science PhD Internship](https://apply.careers.microsoft.com/careers/job/1970393557042487)<br><sup>Reading, UK&emsp;50d</sup>
-- [Research Intern - Extended Perception Interaction Cognition (EPIC)](https://apply.careers.microsoft.com/careers/job/1970393557043754)<br><sup>Redmond, WA&emsp;50d</sup>
-- [Research Intern - Agentic Data Memory](https://apply.careers.microsoft.com/careers/job/1970393557040344)<br><sup>Redmond, WA&emsp;53d</sup>
-- [Research Intern - MSR AI Interaction and Learning](https://apply.careers.microsoft.com/careers/job/1970393557042156)<br><sup>Redmond, WA; New York, NY&emsp;53d</sup>
-- [Research Intern - Machine Learning at MSR NYC](https://apply.careers.microsoft.com/careers/job/1970393557042145)<br><sup>New York, NY; Cambridge, MA&emsp;53d</sup>
-- [Research Intern - Interactive Multimodal Futures Group (Situated, Social & Ubiquitous Computing)](https://apply.careers.microsoft.com/careers/job/1970393557041012)<br><sup>Redmond, WA&emsp;55d</sup>
-- [Researcher Intern, CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557027387)<br><sup>Redmond, WA; Mountain View, CA&emsp;55d</sup>
-- [Stagiaire en recherche - apprentissage automatique / Research Intern - Machine Learning](https://apply.careers.microsoft.com/careers/job/1970393557040927)<br><sup>Montreal, Canada&emsp;55d</sup>
-- [Research Intern - Agentic Graph Learning](https://apply.careers.microsoft.com/careers/job/1970393557039243)<br><sup>Redmond, WA&emsp;57d</sup>
+- [Research Intern - AI Safety, Alignment, and Post-Training](https://apply.careers.microsoft.com/careers/job/1970393557076142)<br><sup>Redmond, WA; Mountain View, CA&emsp;20d</sup>
+- [Research Intern - Deep Learning Group](https://apply.careers.microsoft.com/careers/job/1970393557076095)<br><sup>Redmond, WA&emsp;20d</sup>
+- [Research Intern - Model Foundations for Knowledge & Reasoning - Microsoft Research](https://apply.careers.microsoft.com/careers/job/1970393557075474)<br><sup>Vancouver, Canada&emsp;21d</sup>
+- [Research Intern - Self-Improving & Secure AI Agents - Microsoft Research](https://apply.careers.microsoft.com/careers/job/1970393557075136)<br><sup>Redmond, WA&emsp;21d</sup>
+- [Research Intern - Firmware Security](https://apply.careers.microsoft.com/careers/job/1970393557075140)<br><sup>Redmond, WA&emsp;PhD or MS&emsp;22d</sup>
+- [Research Intern - Frontier Tuning](https://apply.careers.microsoft.com/careers/job/1970393557075074)<br><sup>Redmond, WA; Mountain View, CA +5&emsp;22d</sup>
+- [Research Intern - AI Coding Agents](https://apply.careers.microsoft.com/careers/job/1970393557073416)<br><sup>Redmond, WA&emsp;26d</sup>
+- [Cambridge Internship Program: MSRC AI Security Research](https://apply.careers.microsoft.com/careers/job/1970393557070382)<br><sup>Cambridge, UK&emsp;PhD or MS&emsp;28d</sup>
+- [Research Intern - Next-Generation AI Agents](https://apply.careers.microsoft.com/careers/job/1970393557070079)<br><sup>Redmond, WA&emsp;30d</sup>
+- [Research Intern - Coding Agents & Post-Training Optimization](https://apply.careers.microsoft.com/careers/job/1970393557053024)<br><sup>Redmond, WA&emsp;37d</sup>
+- [Research Intern - Speech Processing](https://apply.careers.microsoft.com/careers/job/1970393557053016)<br><sup>Redmond, WA&emsp;37d</sup>
+- [Research Intern - Office of Applied Research](https://apply.careers.microsoft.com/careers/job/1970393557051409)<br><sup>Redmond, WA; New York, NY&emsp;40d</sup>
+- [Applied Science: PhD Internship Opportunities, Turing](https://apply.careers.microsoft.com/careers/job/1970393557050154)<br><sup>Redmond, WA&emsp;41d</sup>
+- [Cambridge Internship Program Azure Research, Security and Privacy](https://apply.careers.microsoft.com/careers/job/1970393557050102)<br><sup>Cambridge, UK&emsp;PhD or MS&emsp;41d</sup>
+- [Research Intern - Machine Learning and Optimization - Redmond](https://apply.careers.microsoft.com/careers/job/1970393557049981)<br><sup>Redmond, WA&emsp;42d</sup>
+- [Research Intern: Audio and Speech Processing](https://apply.careers.microsoft.com/careers/job/1970393557043468)<br><sup>Munich, Germany&emsp;50d</sup>
+- [Applied Science PhD Internship](https://apply.careers.microsoft.com/careers/job/1970393557042487)<br><sup>Reading, UK&emsp;51d</sup>
+- [Research Intern - Extended Perception Interaction Cognition (EPIC)](https://apply.careers.microsoft.com/careers/job/1970393557043754)<br><sup>Redmond, WA&emsp;51d</sup>
+- [Research Intern - Agentic Data Memory](https://apply.careers.microsoft.com/careers/job/1970393557040344)<br><sup>Redmond, WA&emsp;54d</sup>
+- [Research Intern - MSR AI Interaction and Learning](https://apply.careers.microsoft.com/careers/job/1970393557042156)<br><sup>Redmond, WA; New York, NY&emsp;54d</sup>
+- [Research Intern - Machine Learning at MSR NYC](https://apply.careers.microsoft.com/careers/job/1970393557042145)<br><sup>New York, NY; Cambridge, MA&emsp;54d</sup>
+- [Research Intern - Interactive Multimodal Futures Group (Situated, Social & Ubiquitous Computing)](https://apply.careers.microsoft.com/careers/job/1970393557041012)<br><sup>Redmond, WA&emsp;56d</sup>
+- [Researcher Intern, CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557027387)<br><sup>Redmond, WA; Mountain View, CA&emsp;56d</sup>
+- [Stagiaire en recherche - apprentissage automatique / Research Intern - Machine Learning](https://apply.careers.microsoft.com/careers/job/1970393557040927)<br><sup>Montreal, Canada&emsp;56d</sup>
+- [Research Intern - Agentic Graph Learning](https://apply.careers.microsoft.com/careers/job/1970393557039243)<br><sup>Redmond, WA&emsp;58d</sup>
 - [Research Intern - Document Intelligence and Content Understanding](https://apply.careers.microsoft.com/careers/job/1970393557037649)<br><sup>Redmond, WA&emsp;2mo</sup>
 - [Applied Science: PhD Internship Opportunities - Multiple Locations](https://apply.careers.microsoft.com/careers/job/1970393556986140)<br><sup>Redmond, WA; Mountain View, CA&emsp;2mo</sup>
 
 #### Thomson Reuters <sub>2 roles</sub>
 
-- [Research Intern - Agentic AI / NLP / ML](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-Kingdom-London/Research-Intern---Agentic-AI---NLP---ML_JREQ205375)<br><sup>London, UK&emsp;19d</sup>
-- [Research Intern - KG / Agentic AI / ML](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-Kingdom-London/Research-Intern---KG---Agentic-AI---ML_JREQ205376)<br><sup>London, UK&emsp;19d</sup>
+- [Research Intern - Agentic AI / NLP / ML](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-Kingdom-London/Research-Intern---Agentic-AI---NLP---ML_JREQ205375)<br><sup>London, UK&emsp;20d</sup>
+- [Research Intern - KG / Agentic AI / ML](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-Kingdom-London/Research-Intern---KG---Agentic-AI---ML_JREQ205376)<br><sup>London, UK&emsp;20d</sup>
 
 #### Crusoe
 
-- [AI Applied Research PhD Intern, Summer 2027](https://jobs.ashbyhq.com/Crusoe/8d1d162e-7bed-44fb-aff8-6af75b62937b/application)<br><sup>San Francisco; CA - US&emsp;20d</sup>
+- [AI Applied Research PhD Intern, Summer 2027](https://jobs.ashbyhq.com/Crusoe/8d1d162e-7bed-44fb-aff8-6af75b62937b/application)<br><sup>San Francisco; CA - US&emsp;21d</sup>
 
 #### NetEase <sub>3 roles</sub>
 
-- [AI Agent工程实习生(美术平台研发方向)](https://hr.163.com/position/detail?id=79144)<br><sup>广州市, China&emsp;PhD or MS&emsp;24d</sup>
-- [游戏技术美术AITA(Agent研发向日常实习生)](https://hr.163.com/position/detail?id=66222)<br><sup>杭州市, China&emsp;PhD or MS&emsp;30d</sup>
-- [内容算法工程师实习生](https://hr.163.com/position/detail?id=79229)<br><sup>北京市, China&emsp;PhD or MS&emsp;55d</sup>
+- [AI Agent工程实习生(美术平台研发方向)](https://hr.163.com/position/detail?id=79144)<br><sup>广州市, China&emsp;PhD or MS&emsp;25d</sup>
+- [游戏技术美术AITA(Agent研发向日常实习生)](https://hr.163.com/position/detail?id=66222)<br><sup>杭州市, China&emsp;PhD or MS&emsp;31d</sup>
+- [内容算法工程师实习生](https://hr.163.com/position/detail?id=79229)<br><sup>北京市, China&emsp;PhD or MS&emsp;56d</sup>
 
 #### DocuSign
 
-- [Applied Science Intern](https://hubcareers-docusign.icims.com/jobs/30563/applied-science-intern/job)<br><sup>San Francisco, CA&emsp;PhD or MS&emsp;26d</sup>
+- [Applied Science Intern](https://hubcareers-docusign.icims.com/jobs/30563/applied-science-intern/job)<br><sup>San Francisco, CA&emsp;PhD or MS&emsp;27d</sup>
 
 #### Toyota Research Institute <sub>3 roles</sub>
 
-- [Human-Centered AI Research Intern, Causal Reasoning Models (Summer 2027)](https://jobs.lever.co/tri/be41a03c-460e-4ff7-b817-f012aa1c4b37/apply)<br><sup>Los Altos, CA&emsp;28d</sup>
-- [Human-Centered AI Research Intern, Human Language Models](https://jobs.lever.co/tri/d4184c04-b963-489a-9a0b-91bc57d6267e/apply)<br><sup>Los Altos, CA&emsp;34d</sup>
+- [Human-Centered AI Research Intern, Causal Reasoning Models (Summer 2027)](https://jobs.lever.co/tri/be41a03c-460e-4ff7-b817-f012aa1c4b37/apply)<br><sup>Los Altos, CA&emsp;29d</sup>
+- [Human-Centered AI Research Intern, Human Language Models](https://jobs.lever.co/tri/d4184c04-b963-489a-9a0b-91bc57d6267e/apply)<br><sup>Los Altos, CA&emsp;35d</sup>
 - [Human-Centered AI Research Intern, Causal Reasoning Models](https://jobs.lever.co/tri/6433edb6-76be-409f-9a73-9b9d9c207f9f/apply)<br><sup>Los Altos, CA&emsp;2mo</sup>
 
 #### Duolingo
 
-- [AI Research Intern (PhD)](https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002)<br><sup>New York, NY; Pittsburgh, PA&emsp;32d</sup>
+- [AI Research Intern (PhD)](https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002)<br><sup>New York, NY; Pittsburgh, PA&emsp;33d</sup>
 
 #### Keysight Technologies <sub>2 roles</sub>
 
-- [Agentic AI — PhD Intern (Autonomous AI Agent)](https://jobs.keysight.com/jobs/54741)<br><sup>Calabasas, CA&emsp;32d</sup>
-- [Agentic AI — PhD Intern (Modeling Agent)](https://jobs.keysight.com/jobs/54739)<br><sup>Calabasas, CA&emsp;32d</sup>
+- [Agentic AI — PhD Intern (Autonomous AI Agent)](https://jobs.keysight.com/jobs/54741)<br><sup>Calabasas, CA&emsp;33d</sup>
+- [Agentic AI — PhD Intern (Modeling Agent)](https://jobs.keysight.com/jobs/54739)<br><sup>Calabasas, CA&emsp;33d</sup>
 
 #### Betterhelpcom
 
-- [Data Science Extern](https://job-boards.greenhouse.io/betterhelpcom/jobs/5439919008)<br><sup>Remote (US)&emsp;33d</sup>
+- [Data Science Extern](https://job-boards.greenhouse.io/betterhelpcom/jobs/5439919008)<br><sup>Remote (US)&emsp;34d</sup>
 
 #### Trajectory
 
-- [Member of Technical Staff - Research Intern](https://jobs.ashbyhq.com/trajectory/a3fd075c-2480-4567-9bec-e587f2208ac8/application)<br><sup>San Francisco&emsp;PhD or MS&emsp;33d</sup>
+- [Member of Technical Staff - Research Intern](https://jobs.ashbyhq.com/trajectory/a3fd075c-2480-4567-9bec-e587f2208ac8/application)<br><sup>San Francisco&emsp;PhD or MS&emsp;34d</sup>
 
 #### Sierra
 
-- [Research Intern](https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081/application)<br><sup>San Francisco, CA&emsp;39d</sup>
+- [Research Intern](https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081/application)<br><sup>San Francisco, CA&emsp;40d</sup>
 
 #### Stripe
 
-- [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328662)<br><sup>San Francisco; New York City +2&emsp;39d</sup>
+- [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328662)<br><sup>San Francisco; New York City +2&emsp;40d</sup>
 
 #### Hackerrank
 
-- [AI Researcher Intern](https://job-boards.greenhouse.io/hackerrank/jobs/8281055)<br><sup>Onsite in Bangalore, India&emsp;PhD or MS&emsp;42d</sup>
+- [AI Researcher Intern](https://job-boards.greenhouse.io/hackerrank/jobs/8281055)<br><sup>Onsite in Bangalore, India&emsp;PhD or MS&emsp;43d</sup>
 
 #### Ai2 <sub>2 roles</sub>
 
-- [Research Internship, Open Ecosystem](https://job-boards.greenhouse.io/thealleninstitute/jobs/8319350)<br><sup>Seattle, WA&emsp;PhD or MS&emsp;43d</sup>
-- [Research Internship, AI for Science](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293615)<br><sup>Seattle, WA&emsp;50d</sup>
+- [Research Internship, Open Ecosystem](https://job-boards.greenhouse.io/thealleninstitute/jobs/8319350)<br><sup>Seattle, WA&emsp;PhD or MS&emsp;44d</sup>
+- [Research Internship, AI for Science](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293615)<br><sup>Seattle, WA&emsp;51d</sup>
 
 #### Saviynt
 
-- [Research Scientist Intern - PhD](https://jobs.lever.co/saviynt/183188c3-c043-4f91-b3f0-30ec4961f4c7/apply)<br><sup>Milpitas, CA&emsp;43d</sup>
+- [Research Scientist Intern - PhD](https://jobs.lever.co/saviynt/183188c3-c043-4f91-b3f0-30ec4961f4c7/apply)<br><sup>Milpitas, CA&emsp;44d</sup>
 
 #### Careers Cotiviti <sub>2 roles</sub>
 
-- [Intern AI Engineer, Early-Career – LLM Context & Data Layer (Healthcare)](https://careers-cotiviti.icims.com/jobs/19531/intern-ai-engineer%2c-early-career-%e2%80%93-llm-context-%26-data-layer-%28healthcare%29/job)<br><sup>Remote (US)&emsp;PhD or MS&emsp;47d</sup>
+- [Intern AI Engineer, Early-Career – LLM Context & Data Layer (Healthcare)](https://careers-cotiviti.icims.com/jobs/19531/intern-ai-engineer%2c-early-career-%e2%80%93-llm-context-%26-data-layer-%28healthcare%29/job)<br><sup>Remote (US)&emsp;PhD or MS&emsp;48d</sup>
 - [Intern - Gen AI Research Engineer (Hiring Now!)](https://careers-cotiviti.icims.com/jobs/20183/intern---gen-ai-research-engineer-%28hiring-now%21%29/job)<br><sup>Remote (US)&emsp;PhD or MS&emsp;2mo</sup>
 
 #### Google <sub>2 roles</sub>
 
-- [Part-Time Research Scientist PhD Intern, 2027](https://careers.google.com/jobs/results/88486192428786374-parttime-research-scientist-phd-intern/)<br><sup>Tel Aviv, Israel; Haifa, Israel&emsp;50d</sup>
-- [Research Scientist PhD Intern, 2027](https://careers.google.com/jobs/results/111285665542349510-research-scientist-phd-intern/)<br><sup>Zürich, Switzerland; Munich, Germany +1&emsp;51d</sup>
+- [Part-Time Research Scientist PhD Intern, 2027](https://careers.google.com/jobs/results/88486192428786374-parttime-research-scientist-phd-intern/)<br><sup>Tel Aviv, Israel; Haifa, Israel&emsp;51d</sup>
+- [Research Scientist PhD Intern, 2027](https://careers.google.com/jobs/results/111285665542349510-research-scientist-phd-intern/)<br><sup>Zürich, Switzerland; Munich, Germany +1&emsp;52d</sup>
 
 #### Graphcore
 
-- [AI Technology PhD Research Internship](https://job-boards.greenhouse.io/graphcore/jobs/8894738002)<br><sup>Bristol, UK; Cambridge, UK +1&emsp;50d</sup>
+- [AI Technology PhD Research Internship](https://job-boards.greenhouse.io/graphcore/jobs/8894738002)<br><sup>Bristol, UK; Cambridge, UK +1&emsp;51d</sup>
 
 #### Salesforce
 
-- [Summer 2027 Intern - AI Research](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1)<br><sup>Palo Alto, CA; Singapore&emsp;PhD or MS&emsp;50d</sup>
+- [Summer 2027 Intern - AI Research](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1)<br><sup>Palo Alto, CA; Singapore&emsp;PhD or MS&emsp;51d</sup>
 
 #### Adobe
 
-- [2027 Intern - Research PhD Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/XMLNAME-2027-Intern---Research-PhD-Intern_R173016)<br><sup>Bangalore, India&emsp;51d</sup>
+- [2027 Intern - Research PhD Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/XMLNAME-2027-Intern---Research-PhD-Intern_R173016)<br><sup>Bangalore, India&emsp;52d</sup>
 
 #### Scale AI
 
-- [Safety Research Scholar - Human Frontier Labs](https://job-boards.greenhouse.io/scaleai/jobs/4744402005)<br><sup>Canada; UK +1&emsp;PhD or MS&emsp;53d</sup>
+- [Safety Research Scholar - Human Frontier Labs](https://job-boards.greenhouse.io/scaleai/jobs/4744402005)<br><sup>Canada; UK +1&emsp;PhD or MS&emsp;54d</sup>
 
 #### Huawei Finland R&D
 
-- [Visiting Scholars for AI Safety](https://huaweifinlandrnd.teamtailor.com/jobs/8555027-visiting-scholars-for-ai-safety)<br><sup>Location not listed&emsp;PhD or MS&emsp;54d</sup>
+- [Visiting Scholars for AI Safety](https://huaweifinlandrnd.teamtailor.com/jobs/8555027-visiting-scholars-for-ai-safety)<br><sup>Location not listed&emsp;PhD or MS&emsp;55d</sup>
 
 #### KLA
 
-- [Software Engineer Intern - AI](https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Software-Engineer-Intern---AI_2641817)<br><sup>Ann Arbor, MI&emsp;PhD or MS&emsp;57d</sup>
+- [Software Engineer Intern - AI](https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Software-Engineer-Intern---AI_2641817)<br><sup>Ann Arbor, MI&emsp;PhD or MS&emsp;58d</sup>
 
 #### General Motors
 
-- [Summer 2027 Intern - Research and Development - Smart Manufacturing Systems](https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Warren-Michigan-United-States-of-America/Summer-2027-Intern---Research-and-Development---Smart-Manufacturing-Systems_JR-202621657)<br><sup>Warren, MI&emsp;PhD or MS&emsp;58d</sup>
+- [Summer 2027 Intern - Research and Development - Smart Manufacturing Systems](https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Warren-Michigan-United-States-of-America/Summer-2027-Intern---Research-and-Development---Smart-Manufacturing-Systems_JR-202621657)<br><sup>Warren, MI&emsp;PhD or MS&emsp;59d</sup>
 
 #### Sigma Computing
 
@@ -422,14 +409,14 @@ Newest first. "PhD or MS" means MS students can apply too; the rest are for PhD 
 
 #### Intuit <sub>2 roles</sub>
 
-- [Summer 2027: AI Science Intern](https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536)<br><sup>Mountain View, CA; San Diego, CA +2&emsp;PhD or MS&emsp;2mo</sup>
-- [Summer 2027: PhD AI Research Intern](https://jobs.intuit.com/job/mountain-view/summer-2027-phd-ai-research-intern/27595/100620927776)<br><sup>Mountain View, CA&emsp;2mo</sup>
+- [Summer 2027: AI Science Intern](https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536)<br><sup>Mountain View, CA; San Diego, CA +2&emsp;PhD or MS&emsp;3mo</sup>
+- [Summer 2027: PhD AI Research Intern](https://jobs.intuit.com/job/mountain-view/summer-2027-phd-ai-research-intern/27595/100620927776)<br><sup>Mountain View, CA&emsp;3mo</sup>
+
+<details><summary>Posted more than 90 days ago (50)</summary>
 
 #### Marvell
 
 - [Ph.D. Intern - AI/ML & Design Automation](https://marvell.wd1.myworkdayjobs.com/marvellcareers/job/Santa-Clara-CA/PhD-Intern---AI-ML---Design-Automation_2604412)<br><sup>Santa Clara, CA&emsp;3mo</sup>
-
-<details><summary>Posted more than 90 days ago (49)</summary>
 
 #### Careershub Shure
 
@@ -571,50 +558,50 @@ Newest first. "PhD or MS" means MS students can apply too; the rest are for PhD 
 
 #### TikTok <sub>8 roles</sub>
 
-- [Generative AI Researcher Intern (Intelligent Creation-Vision and Graphics) - 2027 Start (PhD)](https://careers.tiktok.com/position/7668183035989281029/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Machine Learning Engineer Intern (E-Commerce Recommendation Live) - 2027 Start (PhD)](https://careers.tiktok.com/position/7694045969844209973/detail)<br><sup>Seattle; San Jose&emsp;17d</sup>
-- [Machine Learning Scientist Intern (Global E-Commerce Content Recommendation) - 2026 Summer (PhD)](https://careers.tiktok.com/position/7525650208522193159/detail)<br><sup>Seattle&emsp;17d</sup>
-- [Research Engineer - Intern (Video and Edge, Multimedia Lab) - 2027 Start (PhD) - Intern (Video and Edge, Multimedia Lab) - 2027 Start (PhD)](https://careers.tiktok.com/position/7696664743112788277/detail)<br><sup>San Diego&emsp;17d</sup>
-- [Research Scientist Intern (TikTok-Neural Graphics and World Models) - 2027 Start (PhD)](https://careers.tiktok.com/position/7667935738840090933/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Research Scientist Intern (TikTok-Privacy Innovation Lab) - 2027 Start (PhD)](https://careers.tiktok.com/position/7703923326767483141/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Researcher Intern (Intelligent Creation-Vision and Graphics) - 2026 Start (PhD)](https://careers.tiktok.com/position/7533685770852059410/detail)<br><sup>Seattle&emsp;17d</sup>
-- [Researcher Intern (Vision and Graphics) - 2026 Start (PhD)](https://careers.tiktok.com/position/7528196025854380306/detail)<br><sup>San Jose&emsp;17d</sup>
+- [Generative AI Researcher Intern (Intelligent Creation-Vision and Graphics) - 2027 Start (PhD)](https://careers.tiktok.com/position/7668183035989281029/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Machine Learning Engineer Intern (E-Commerce Recommendation Live) - 2027 Start (PhD)](https://careers.tiktok.com/position/7694045969844209973/detail)<br><sup>Seattle; San Jose&emsp;18d</sup>
+- [Machine Learning Scientist Intern (Global E-Commerce Content Recommendation) - 2026 Summer (PhD)](https://careers.tiktok.com/position/7525650208522193159/detail)<br><sup>Seattle&emsp;18d</sup>
+- [Research Engineer - Intern (Video and Edge, Multimedia Lab) - 2027 Start (PhD) - Intern (Video and Edge, Multimedia Lab) - 2027 Start (PhD)](https://careers.tiktok.com/position/7696664743112788277/detail)<br><sup>San Diego&emsp;18d</sup>
+- [Research Scientist Intern (TikTok-Neural Graphics and World Models) - 2027 Start (PhD)](https://careers.tiktok.com/position/7667935738840090933/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Research Scientist Intern (TikTok-Privacy Innovation Lab) - 2027 Start (PhD)](https://careers.tiktok.com/position/7703923326767483141/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Researcher Intern (Intelligent Creation-Vision and Graphics) - 2026 Start (PhD)](https://careers.tiktok.com/position/7533685770852059410/detail)<br><sup>Seattle&emsp;18d</sup>
+- [Researcher Intern (Vision and Graphics) - 2026 Start (PhD)](https://careers.tiktok.com/position/7528196025854380306/detail)<br><sup>San Jose&emsp;18d</sup>
 
 #### Cartesian
 
-- [Applied ML/CS PhD Internship (6+ months)](https://job-boards.greenhouse.io/cartesiansystems/jobs/4515322009)<br><sup>Cambridge, MA&emsp;19d</sup>
+- [Applied ML/CS PhD Internship (6+ months)](https://job-boards.greenhouse.io/cartesiansystems/jobs/4515322009)<br><sup>Cambridge, MA&emsp;20d</sup>
 
 #### Microsoft
 
-- [Research Intern - Computer Vision and Deep Learning](https://apply.careers.microsoft.com/careers/job/1970393557075490)<br><sup>Redmond, WA&emsp;PhD or MS&emsp;20d</sup>
+- [Research Intern - Computer Vision and Deep Learning](https://apply.careers.microsoft.com/careers/job/1970393557075490)<br><sup>Redmond, WA&emsp;PhD or MS&emsp;21d</sup>
 
 #### Adobe
 
-- [2027 Intern - Research Scientist](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/London/XMLNAME-2027-Intern---Research-Scientist_R173345)<br><sup>London, UK&emsp;PhD or MS&emsp;26d</sup>
+- [2027 Intern - Research Scientist](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/London/XMLNAME-2027-Intern---Research-Scientist_R173345)<br><sup>London, UK&emsp;PhD or MS&emsp;27d</sup>
 
 #### Qualcomm
 
-- [FY27 Intern - Deep Learning Researcher Internship - 4 months, Amsterdam](https://careers.qualcomm.com/careers/job/446721932621)<br><sup>Amsterdam Drenthe, Netherlands&emsp;36d</sup>
+- [FY27 Intern - Deep Learning Researcher Internship - 4 months, Amsterdam](https://careers.qualcomm.com/careers/job/446721932621)<br><sup>Amsterdam Drenthe, Netherlands&emsp;37d</sup>
 
 #### KLA <sub>2 roles</sub>
 
-- [Image Processing Intern](https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Image-Processing-Intern_2642159)<br><sup>Milpitas, CA&emsp;PhD or MS&emsp;41d</sup>
+- [Image Processing Intern](https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Image-Processing-Intern_2642159)<br><sup>Milpitas, CA&emsp;PhD or MS&emsp;42d</sup>
 - [Algorithm Engineering Intern (AI, Computer Vision & Software Engineering)](https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-2)<br><sup>Milpitas, CA&emsp;2mo</sup>
 
 #### Intel <sub>3 roles</sub>
 
-- [AI Software Engineering PhD Intern](https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/AI-Software-Engineering-PhD-Intern_JR0286730)<br><sup>Phoenix, AZ&emsp;43d</sup>
-- [AI Data Science / Software Engineering PhD Intern New 2027](https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288139)<br><sup>Hillsboro, OR; Santa Clara, CA&emsp;50d</sup>
+- [AI Software Engineering PhD Intern](https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/AI-Software-Engineering-PhD-Intern_JR0286730)<br><sup>Phoenix, AZ&emsp;44d</sup>
+- [AI Data Science / Software Engineering PhD Intern New 2027](https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288139)<br><sup>Hillsboro, OR; Santa Clara, CA&emsp;51d</sup>
 - [Research Scientist Intern - Graphics, ML](https://intel.wd1.myworkdayjobs.com/external/job/Virtual-US/Research-Scientist-Intern---Graphics--ML_JR0287525)<br><sup>Remote (US)&emsp;2mo</sup>
 
 #### Amazon <sub>2 roles</sub>
 
-- [2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10585292/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition)<br><sup>Bucharest, Romania; Luxembourg +4&emsp;49d</sup>
+- [2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10585292/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition)<br><sup>Bucharest, Romania; Luxembourg +4&emsp;50d</sup>
 - [2027 Applied Science Internship - Computer Vision - United States, PhD Student Science Recruiting](https://www.amazon.jobs/en/jobs/10564601/2027-applied-science-internship-computer-vision-united-states-phd-student-science-recruiting)<br><sup>Seattle, WA&emsp;2mo</sup>
 
 #### NVIDIA
 
-- [PhD Research Intern, Fundamental Generative AI - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Intern--Fundamental-Generative-AI---2027_JR2025406)<br><sup>Santa Clara, CA&emsp;58d</sup>
+- [PhD Research Intern, Fundamental Generative AI - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Intern--Fundamental-Generative-AI---2027_JR2025406)<br><sup>Santa Clara, CA&emsp;59d</sup>
 
 #### Roblox
 
@@ -656,25 +643,25 @@ Newest first. "PhD or MS" means MS students can apply too; the rest are for PhD 
 
 ### Robotics and Autonomous Driving
 
-<details><summary>109 roles at 32 companies</summary>
+<details><summary>108 roles at 32 companies</summary>
 
 #### Waymo <sub>32 roles</sub>
 
-- [2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer](https://careers.withwaymo.com/jobs?gh_jid=8458009)<br><sup>Mountain View, CA&emsp;PhD or MS&emsp;1d</sup>
-- [2027 Summer Intern, PhD, Generative Sensor Simulation](https://careers.withwaymo.com/jobs?gh_jid=8414710)<br><sup>Mountain View, CA&emsp;8d</sup>
-- [2027 Summer Intern, PhD, Research, Multimodal LLM](https://careers.withwaymo.com/jobs?gh_jid=8418200)<br><sup>Mountain View, CA&emsp;8d</sup>
-- [2027 Summer Intern, PhD, Driver Understanding and Evaluation, Large Model Evaluation](https://careers.withwaymo.com/jobs?gh_jid=8415223)<br><sup>Mountain View, CA&emsp;13d</sup>
-- [2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model)](https://careers.withwaymo.com/jobs?gh_jid=8358262)<br><sup>Mountain View, CA&emsp;PhD or MS&emsp;32d</sup>
-- [2027 Summer Intern, PhD, Machine Learning - Generative World Models & Controllable Simulation](https://careers.withwaymo.com/jobs?gh_jid=8351210)<br><sup>Mountain View, CA&emsp;32d</sup>
-- [2027 Summer Intern, PhD, Research Scientist Intern](https://careers.withwaymo.com/jobs?gh_jid=8337719)<br><sup>Mountain View, CA&emsp;39d</sup>
-- [2027 Summer Intern, PhD, AI Foundations - Recipes](https://careers.withwaymo.com/jobs?gh_jid=8306841)<br><sup>Mountain View, CA&emsp;47d</sup>
-- [2027 Summer Intern, PhD, Research, Multimodal Foundation Models](https://careers.withwaymo.com/jobs?gh_jid=8306867)<br><sup>Mountain View, CA&emsp;47d</sup>
-- [2027 Summer Intern, PhD, Research, RSI for Autonomous Driving](https://careers.withwaymo.com/jobs?gh_jid=8306779)<br><sup>Mountain View, CA&emsp;47d</sup>
-- [2027 Summer Intern, PhD, Machine Learning - Simulation & Closed-Loop Training](https://careers.withwaymo.com/jobs?gh_jid=8283558)<br><sup>Mountain View, CA&emsp;50d</sup>
-- [2027 Summer Intern, PhD, Research Scientist, Visual Reasoning](https://careers.withwaymo.com/jobs?gh_jid=8292367)<br><sup>Mountain View, CA&emsp;50d</sup>
-- [2027 Summer Intern, PhD, Research, Behavior Post-training](https://careers.withwaymo.com/jobs?gh_jid=8289816)<br><sup>Mountain View, CA; San Francisco, CA&emsp;50d</sup>
-- [2027 Summer Intern, PhD, Research, VLM Harnesses for AV Planning](https://careers.withwaymo.com/jobs?gh_jid=8301854)<br><sup>Mountain View, CA&emsp;50d</sup>
-- [2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction](https://careers.withwaymo.com/jobs?gh_jid=8279620)<br><sup>Mountain View, CA&emsp;PhD or MS&emsp;56d</sup>
+- [2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer](https://careers.withwaymo.com/jobs?gh_jid=8458009)<br><sup>Mountain View, CA&emsp;PhD or MS&emsp;2d</sup>
+- [2027 Summer Intern, PhD, Generative Sensor Simulation](https://careers.withwaymo.com/jobs?gh_jid=8414710)<br><sup>Mountain View, CA&emsp;9d</sup>
+- [2027 Summer Intern, PhD, Research, Multimodal LLM](https://careers.withwaymo.com/jobs?gh_jid=8418200)<br><sup>Mountain View, CA&emsp;9d</sup>
+- [2027 Summer Intern, PhD, Driver Understanding and Evaluation, Large Model Evaluation](https://careers.withwaymo.com/jobs?gh_jid=8415223)<br><sup>Mountain View, CA&emsp;14d</sup>
+- [2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model)](https://careers.withwaymo.com/jobs?gh_jid=8358262)<br><sup>Mountain View, CA&emsp;PhD or MS&emsp;33d</sup>
+- [2027 Summer Intern, PhD, Machine Learning - Generative World Models & Controllable Simulation](https://careers.withwaymo.com/jobs?gh_jid=8351210)<br><sup>Mountain View, CA&emsp;33d</sup>
+- [2027 Summer Intern, PhD, Research Scientist Intern](https://careers.withwaymo.com/jobs?gh_jid=8337719)<br><sup>Mountain View, CA&emsp;40d</sup>
+- [2027 Summer Intern, PhD, AI Foundations - Recipes](https://careers.withwaymo.com/jobs?gh_jid=8306841)<br><sup>Mountain View, CA&emsp;48d</sup>
+- [2027 Summer Intern, PhD, Research, Multimodal Foundation Models](https://careers.withwaymo.com/jobs?gh_jid=8306867)<br><sup>Mountain View, CA&emsp;48d</sup>
+- [2027 Summer Intern, PhD, Research, RSI for Autonomous Driving](https://careers.withwaymo.com/jobs?gh_jid=8306779)<br><sup>Mountain View, CA&emsp;48d</sup>
+- [2027 Summer Intern, PhD, Machine Learning - Simulation & Closed-Loop Training](https://careers.withwaymo.com/jobs?gh_jid=8283558)<br><sup>Mountain View, CA&emsp;51d</sup>
+- [2027 Summer Intern, PhD, Research Scientist, Visual Reasoning](https://careers.withwaymo.com/jobs?gh_jid=8292367)<br><sup>Mountain View, CA&emsp;51d</sup>
+- [2027 Summer Intern, PhD, Research, Behavior Post-training](https://careers.withwaymo.com/jobs?gh_jid=8289816)<br><sup>Mountain View, CA; San Francisco, CA&emsp;51d</sup>
+- [2027 Summer Intern, PhD, Research, VLM Harnesses for AV Planning](https://careers.withwaymo.com/jobs?gh_jid=8301854)<br><sup>Mountain View, CA&emsp;51d</sup>
+- [2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction](https://careers.withwaymo.com/jobs?gh_jid=8279620)<br><sup>Mountain View, CA&emsp;PhD or MS&emsp;57d</sup>
 - [2027 Summer Intern, PhD, Research, AV Planning](https://careers.withwaymo.com/jobs?gh_jid=8258070)<br><sup>Mountain View, CA&emsp;2mo</sup>
 - [2027 Summer Intern, PhD, Research, Post Training](https://careers.withwaymo.com/jobs?gh_jid=8257006)<br><sup>Mountain View, CA; San Francisco, CA&emsp;2mo</sup>
 - [2027 Summer Intern, PhD, Machine Learning, Planning/Prediction](https://careers.withwaymo.com/jobs?gh_jid=8262154)<br><sup>Mountain View, CA&emsp;2mo</sup>
@@ -693,123 +680,122 @@ Newest first. "PhD or MS" means MS students can apply too; the rest are for PhD 
 - [2027 Summer Intern, MS/PhD, Conflict Behavior](https://careers.withwaymo.com/jobs?gh_jid=8210138)<br><sup>Mountain View, CA&emsp;PhD or MS&emsp;2mo</sup>
 - [2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics](https://careers.withwaymo.com/jobs?gh_jid=8197899)<br><sup>Mountain View, CA&emsp;2mo</sup>
 
-#### Toyota Research Institute <sub>19 roles</sub>
+#### Toyota Research Institute <sub>18 roles</sub>
 
-- [Automated Driving Advanced Development Intern, Pre-training and Interpretability](https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374/apply)<br><sup>Los Altos, CA&emsp;PhD or MS&emsp;5d</sup>
-- [Robotics Intern, Tactile Sensing](https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149/apply)<br><sup>Cambridge, MA&emsp;PhD or MS&emsp;5d</sup>
-- [Seedling Foundry Intern, Human-Scale Mobility](https://jobs.lever.co/tri/ffaf099f-9456-44bb-aa0a-bbacc003e704/apply)<br><sup>Los Altos, CA&emsp;7d</sup>
-- [Robotics Intern, Generalist Robot Learning (GRL)](https://jobs.lever.co/tri/4cac9569-cc90-4dcd-96b8-d9777c35c943/apply)<br><sup>Los Altos, CA&emsp;20d</sup>
-- [Automated Driving Advanced Development Intern, Machine Learning Research (Cambridge)](https://jobs.lever.co/tri/3a7510ff-7cef-4d6e-8c32-0b6e6b8a2476/apply)<br><sup>Cambridge, MA&emsp;PhD or MS&emsp;22d</sup>
-- [Research Intern, Spatial Intelligence for Robotics](https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e/apply)<br><sup>Cambridge, MA&emsp;22d</sup>
-- [Research Intern, Continual Adaptation for Robotics](https://jobs.lever.co/tri/6c9002a1-6ed1-42b7-829c-5ba6661446ac/apply)<br><sup>Cambridge, MA&emsp;25d</sup>
-- [Robotics Intern, World Action Models for Robot Policy](https://jobs.lever.co/tri/e1ed2b1f-d345-4e7c-b963-76195369538d/apply)<br><sup>Cambridge, MA&emsp;PhD or MS&emsp;32d</sup>
-- [Automated Driving Advanced Development Intern, Machine Learning Research](https://jobs.lever.co/tri/e7cc38d2-2b08-4349-b322-4d56cac9fb1b/apply)<br><sup>Los Altos, CA&emsp;34d</sup>
-- [Machine Learning/Agentic AI Intern](https://jobs.lever.co/tri/f8c9ed26-4574-4ad2-954b-b7f5ec365495/apply)<br><sup>Cambridge, MA&emsp;39d</sup>
-- [Human Interactive Driving Research Intern, Decision-Making for Driving at the Limits](https://jobs.lever.co/tri/3e69a8d4-6286-4d00-8677-7597e98fdb56/apply)<br><sup>Los Altos, CA&emsp;40d</sup>
-- [Human Interactive Driving Research Intern, Learning-Based Control for Safe Autonomous Driving](https://jobs.lever.co/tri/e67d9f3e-f731-4f66-ab87-bdc45fe45d88/apply)<br><sup>Los Altos, CA&emsp;PhD or MS&emsp;40d</sup>
-- [Human Interactive Driving Research Intern, Perception for Driving at the Limits](https://jobs.lever.co/tri/33c33641-756d-4cd1-8238-0100af2224b8/apply)<br><sup>Los Altos, CA&emsp;40d</sup>
-- [Human Interactive Driving Research Intern, World Models](https://jobs.lever.co/tri/828d98d0-f914-404f-b537-5d05236128bb/apply)<br><sup>Los Altos, CA&emsp;40d</sup>
-- [Robotics Intern, Human-Machine Interaction Research](https://jobs.lever.co/tri/16336213-1880-482f-87d0-b15fa4141047/apply)<br><sup>Los Altos, CA&emsp;40d</sup>
-- [Robotics Intern - Trustworthy Learning under Uncertainty](https://jobs.lever.co/tri/6f60ff79-c902-466a-912c-7ab849ce6424/apply)<br><sup>Los Altos, CA&emsp;43d</sup>
-- [Robotics Intern, Post-Training and Continual Learning](https://jobs.lever.co/tri/f6541d1f-b72f-456f-829f-bf118ac10c43/apply)<br><sup>Los Altos, CA&emsp;43d</sup>
-- [Robotics Intern, World Foundation Models](https://jobs.lever.co/tri/016bbb58-857a-4367-b1aa-0cdc9f818478/apply)<br><sup>Los Altos, CA&emsp;43d</sup>
-- [Human Aware Interactions and Learning Intern](https://jobs.lever.co/tri/71e99c38-aa29-4414-956d-cc526644b9b7/apply)<br><sup>Cambridge, MA&emsp;PhD or MS&emsp;47d</sup>
+- [Automated Driving Advanced Development Intern, Pre-training and Interpretability](https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374/apply)<br><sup>Los Altos, CA&emsp;PhD or MS&emsp;6d</sup>
+- [Robotics Intern, Tactile Sensing](https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149/apply)<br><sup>Cambridge, MA&emsp;PhD or MS&emsp;6d</sup>
+- [Seedling Foundry Intern, Human-Scale Mobility](https://jobs.lever.co/tri/ffaf099f-9456-44bb-aa0a-bbacc003e704/apply)<br><sup>Los Altos, CA&emsp;8d</sup>
+- [Robotics Intern, Generalist Robot Learning (GRL)](https://jobs.lever.co/tri/4cac9569-cc90-4dcd-96b8-d9777c35c943/apply)<br><sup>Los Altos, CA&emsp;21d</sup>
+- [Research Intern, Spatial Intelligence for Robotics](https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e/apply)<br><sup>Cambridge, MA&emsp;23d</sup>
+- [Research Intern, Continual Adaptation for Robotics](https://jobs.lever.co/tri/6c9002a1-6ed1-42b7-829c-5ba6661446ac/apply)<br><sup>Cambridge, MA&emsp;26d</sup>
+- [Robotics Intern, World Action Models for Robot Policy](https://jobs.lever.co/tri/e1ed2b1f-d345-4e7c-b963-76195369538d/apply)<br><sup>Cambridge, MA&emsp;PhD or MS&emsp;33d</sup>
+- [Automated Driving Advanced Development Intern, Machine Learning Research](https://jobs.lever.co/tri/e7cc38d2-2b08-4349-b322-4d56cac9fb1b/apply)<br><sup>Los Altos, CA&emsp;35d</sup>
+- [Machine Learning/Agentic AI Intern](https://jobs.lever.co/tri/f8c9ed26-4574-4ad2-954b-b7f5ec365495/apply)<br><sup>Cambridge, MA&emsp;40d</sup>
+- [Human Interactive Driving Research Intern, Decision-Making for Driving at the Limits](https://jobs.lever.co/tri/3e69a8d4-6286-4d00-8677-7597e98fdb56/apply)<br><sup>Los Altos, CA&emsp;41d</sup>
+- [Human Interactive Driving Research Intern, Learning-Based Control for Safe Autonomous Driving](https://jobs.lever.co/tri/e67d9f3e-f731-4f66-ab87-bdc45fe45d88/apply)<br><sup>Los Altos, CA&emsp;PhD or MS&emsp;41d</sup>
+- [Human Interactive Driving Research Intern, Perception for Driving at the Limits](https://jobs.lever.co/tri/33c33641-756d-4cd1-8238-0100af2224b8/apply)<br><sup>Los Altos, CA&emsp;41d</sup>
+- [Human Interactive Driving Research Intern, World Models](https://jobs.lever.co/tri/828d98d0-f914-404f-b537-5d05236128bb/apply)<br><sup>Los Altos, CA&emsp;41d</sup>
+- [Robotics Intern, Human-Machine Interaction Research](https://jobs.lever.co/tri/16336213-1880-482f-87d0-b15fa4141047/apply)<br><sup>Los Altos, CA&emsp;41d</sup>
+- [Robotics Intern - Trustworthy Learning under Uncertainty](https://jobs.lever.co/tri/6f60ff79-c902-466a-912c-7ab849ce6424/apply)<br><sup>Los Altos, CA&emsp;44d</sup>
+- [Robotics Intern, Post-Training and Continual Learning](https://jobs.lever.co/tri/f6541d1f-b72f-456f-829f-bf118ac10c43/apply)<br><sup>Los Altos, CA&emsp;44d</sup>
+- [Robotics Intern, World Foundation Models](https://jobs.lever.co/tri/016bbb58-857a-4367-b1aa-0cdc9f818478/apply)<br><sup>Los Altos, CA&emsp;44d</sup>
+- [Human Aware Interactions and Learning Intern](https://jobs.lever.co/tri/71e99c38-aa29-4414-956d-cc526644b9b7/apply)<br><sup>Cambridge, MA&emsp;PhD or MS&emsp;48d</sup>
 
 #### Wayve <sub>4 roles</sub>
 
-- [Intern, FORGE](https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1/application)<br><sup>London, UK&emsp;PhD or MS&emsp;6d</sup>
-- [Intern, Spatial AI](https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application)<br><sup>Vancouver, Canada&emsp;7d</sup>
-- [Research Scientist Intern - GAIA World Models](https://jobs.ashbyhq.com/wayve/a3a5deb2-b7d1-42d4-a5d6-adb3907cfe2a/application)<br><sup>London, UK&emsp;PhD or MS&emsp;28d</sup>
-- [Research Scientist Intern - Reward Models & Reinforcement Learning](https://jobs.ashbyhq.com/wayve/05c6e89d-7e3f-4674-a0ba-ba3e151441fc/application)<br><sup>London, UK&emsp;PhD or MS&emsp;55d</sup>
+- [Intern, FORGE](https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1/application)<br><sup>London, UK&emsp;PhD or MS&emsp;7d</sup>
+- [Intern, Spatial AI](https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application)<br><sup>Vancouver, Canada&emsp;8d</sup>
+- [Research Scientist Intern - GAIA World Models](https://jobs.ashbyhq.com/wayve/a3a5deb2-b7d1-42d4-a5d6-adb3907cfe2a/application)<br><sup>London, UK&emsp;PhD or MS&emsp;29d</sup>
+- [Research Scientist Intern - Reward Models & Reinforcement Learning](https://jobs.ashbyhq.com/wayve/05c6e89d-7e3f-4674-a0ba-ba3e151441fc/application)<br><sup>London, UK&emsp;PhD or MS&emsp;56d</sup>
 
 #### Zoox
 
-- [PhD Data Scientist Intern [Summer 2027]](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d/apply)<br><sup>Foster City, CA&emsp;8d</sup>
+- [PhD Data Scientist Intern [Summer 2027]](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d/apply)<br><sup>Foster City, CA&emsp;9d</sup>
 
 #### Analog Devices
 
-- [Robot Learning Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/external/job/US-CA-San-Jose-Rio-Robles/Robot-Learning-Engineer-Intern_R269543)<br><sup>Rio Robles, CA&emsp;16d</sup>
+- [Robot Learning Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/external/job/US-CA-San-Jose-Rio-Robles/Robot-Learning-Engineer-Intern_R269543)<br><sup>Rio Robles, CA&emsp;17d</sup>
 
 #### Georgian
 
-- [Physical AI & Robotics Intern (2027)](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228/application)<br><sup>Toronto Headquarters, Canada&emsp;PhD or MS&emsp;19d</sup>
+- [Physical AI & Robotics Intern (2027)](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228/application)<br><sup>Toronto Headquarters, Canada&emsp;PhD or MS&emsp;20d</sup>
 
 #### Texas Instruments
 
-- [Systems Engineering Intern (Robotics and AI) at Kilby Labs](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/25016336)<br><sup>Dallas, TX&emsp;20d</sup>
+- [Systems Engineering Intern (Robotics and AI) at Kilby Labs](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/25016336)<br><sup>Dallas, TX&emsp;21d</sup>
 
 #### Stack AV
 
-- [Research Intern (PhD), Autonomy](https://job-boards.greenhouse.io/stackav/jobs/5287594007)<br><sup>Pittsburgh, PA; Remote (US)&emsp;26d</sup>
+- [Research Intern (PhD), Autonomy](https://job-boards.greenhouse.io/stackav/jobs/5287594007)<br><sup>Pittsburgh, PA; Remote (US)&emsp;27d</sup>
 
 #### Rhoda AI
 
-- [Research Intern](https://jobs.ashbyhq.com/rhoda-ai/20056166-79de-420b-8569-d0b15ee83599/application)<br><sup>Mountain View&emsp;PhD or MS&emsp;27d</sup>
+- [Research Intern](https://jobs.ashbyhq.com/rhoda-ai/20056166-79de-420b-8569-d0b15ee83599/application)<br><sup>Mountain View&emsp;PhD or MS&emsp;28d</sup>
 
 #### General Motors <sub>5 roles</sub>
 
-- [AI Researcher (AV) Internship (PhD Student)](https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Herzliya-Tel-Aviv-District-Israel/AI-Researcher--AV--Internship--PhD-Student-_JR-202623638)<br><sup>Herzliya, Israel&emsp;30d</sup>
-- [2027 Summer Intern, SEAM, Embodied AI (PhD)](https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI_JR-202622143)<br><sup>Sunnyvale, CA&emsp;51d</sup>
-- [2027 Summer Intern, AI Research, Embodied AI (PhD)](https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI_JR-202622146)<br><sup>Sunnyvale, CA&emsp;55d</sup>
+- [AI Researcher (AV) Internship (PhD Student)](https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Herzliya-Tel-Aviv-District-Israel/AI-Researcher--AV--Internship--PhD-Student-_JR-202623638)<br><sup>Herzliya, Israel&emsp;31d</sup>
+- [2027 Summer Intern, SEAM, Embodied AI (PhD)](https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI_JR-202622143)<br><sup>Sunnyvale, CA&emsp;52d</sup>
+- [2027 Summer Intern, AI Research, Embodied AI (PhD)](https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI_JR-202622146)<br><sup>Sunnyvale, CA&emsp;56d</sup>
 - [2027 Summer Intern – Machine Learning Intern, Autonomous Vehicles: Software Validation (PhD)](https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--PhD-_JR-202621649)<br><sup>Sunnyvale, CA&emsp;2mo</sup>
 - [2027 Summer Intern – AI/ML Engineer, Autonomous Vehicles: Simulation (PhD)](https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicles--Simulation--PhD-_JR-202621511)<br><sup>Sunnyvale, CA&emsp;2mo</sup>
 
 #### Rivian <sub>2 roles</sub>
 
-- [UIUC Research Park Intern - ML AI Motor Controls Algorithm](https://careers.rivian.com/careers-home/jobs/35896)<br><sup>Champaign, IL&emsp;PhD or MS&emsp;32d</sup>
-- [Software Engineering Intern - Machine Learning Research, Perception (Spring 2027 Co-Op)](https://careers.rivian.com/careers-home/jobs/33801)<br><sup>Palo Alto, CA&emsp;54d</sup>
+- [UIUC Research Park Intern - ML AI Motor Controls Algorithm](https://careers.rivian.com/careers-home/jobs/35896)<br><sup>Champaign, IL&emsp;PhD or MS&emsp;33d</sup>
+- [Software Engineering Intern - Machine Learning Research, Perception (Spring 2027 Co-Op)](https://careers.rivian.com/careers-home/jobs/33801)<br><sup>Palo Alto, CA&emsp;55d</sup>
 
 #### Qualcomm
 
-- [FY27 PhD Internship: Data-Centric AI for End-to-End Autonomous Driving - 6 months, Munich, Unterschleißheim, Germany](https://careers.qualcomm.com/careers/job/446722003217)<br><sup>Munich, Germany&emsp;33d</sup>
+- [FY27 PhD Internship: Data-Centric AI for End-to-End Autonomous Driving - 6 months, Munich, Unterschleißheim, Germany](https://careers.qualcomm.com/careers/job/446722003217)<br><sup>Munich, Germany&emsp;34d</sup>
 
 #### Intel
 
-- [Robotics PhD Intern](https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Robotics-PhD-Intern_JR0288833)<br><sup>Hillsboro, OR&emsp;35d</sup>
+- [Robotics PhD Intern](https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Robotics-PhD-Intern_JR0288833)<br><sup>Hillsboro, OR&emsp;36d</sup>
 
 #### NVIDIA <sub>11 roles</sub>
 
-- [PhD Researcher Intern, World Foundation Models](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Korea-Seoul/PhD-Researcher-Intern--World-Foundation-Models_JR2028487)<br><sup>Seoul, South Korea&emsp;41d</sup>
-- [Research Intern, Robotics — NVIDIA Research](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Singapore-Pasir-Panjang/Research-Intern--Robotics---NVIDIA-Research_JR2028498)<br><sup>Pasir Panjang, Singapore&emsp;46d</sup>
-- [Reinforcement Learning and World Model for Autonomous Simulation Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/China-Shanghai/Reinforcement-Learning-and-World-Model-for-Autonomous-Simulation-Intern---2027_JR2028022)<br><sup>Shanghai, China&emsp;47d</sup>
-- [PhD Research Intern, Robotic Perception and Learning - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-WA-Redmond/PhD-Research-Intern--Robotic-Perception-and-Learning---2027_JR2027089)<br><sup>Redmond, WA&emsp;49d</sup>
-- [PhD Research Intern, Generalist Embodied Agents Research - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generalist-Embodied-Agents-Research---2027_JR2025103)<br><sup>Multiple locations&emsp;57d</sup>
-- [PhD Research Intern, Learning Embodied Skills from Human Data - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Learning-Embodied-Skills-from-Human-Data---2027_JR2025405)<br><sup>Santa Clara, CA&emsp;57d</sup>
-- [PhD Research Intern, Robotics - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Intern--Robotics---Summer-2027_JR2025647)<br><sup>Multiple locations&emsp;57d</sup>
-- [PhD Research Intern, Autonomous Systems and Physical AI Research - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Autonomous-Systems-and-Physical-AI-Research---2027_JR2024171)<br><sup>Santa Clara, CA&emsp;58d</sup>
-- [PhD Research Intern, Embodied and Agentic AI - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Embodied-and-Agentic-AI---2027_JR2025792)<br><sup>Santa Clara, CA&emsp;58d</sup>
-- [PhD Research Intern, Generative AI - 2026](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generative-AI---2026_JR2016035)<br><sup>Santa Clara, CA&emsp;58d</sup>
-- [PhD Research Intern, Physical AI - Foundation Models - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generative-AI-for-Physical-AI---2027_JR2025025)<br><sup>Santa Clara, CA&emsp;58d</sup>
+- [PhD Researcher Intern, World Foundation Models](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Korea-Seoul/PhD-Researcher-Intern--World-Foundation-Models_JR2028487)<br><sup>Seoul, South Korea&emsp;42d</sup>
+- [Research Intern, Robotics — NVIDIA Research](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Singapore-Pasir-Panjang/Research-Intern--Robotics---NVIDIA-Research_JR2028498)<br><sup>Pasir Panjang, Singapore&emsp;47d</sup>
+- [Reinforcement Learning and World Model for Autonomous Simulation Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/China-Shanghai/Reinforcement-Learning-and-World-Model-for-Autonomous-Simulation-Intern---2027_JR2028022)<br><sup>Shanghai, China&emsp;48d</sup>
+- [PhD Research Intern, Robotic Perception and Learning - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-WA-Redmond/PhD-Research-Intern--Robotic-Perception-and-Learning---2027_JR2027089)<br><sup>Redmond, WA&emsp;50d</sup>
+- [PhD Research Intern, Generalist Embodied Agents Research - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generalist-Embodied-Agents-Research---2027_JR2025103)<br><sup>Multiple locations&emsp;58d</sup>
+- [PhD Research Intern, Learning Embodied Skills from Human Data - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Learning-Embodied-Skills-from-Human-Data---2027_JR2025405)<br><sup>Santa Clara, CA&emsp;58d</sup>
+- [PhD Research Intern, Robotics - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Intern--Robotics---Summer-2027_JR2025647)<br><sup>Multiple locations&emsp;58d</sup>
+- [PhD Research Intern, Autonomous Systems and Physical AI Research - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Autonomous-Systems-and-Physical-AI-Research---2027_JR2024171)<br><sup>Santa Clara, CA&emsp;59d</sup>
+- [PhD Research Intern, Embodied and Agentic AI - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Embodied-and-Agentic-AI---2027_JR2025792)<br><sup>Santa Clara, CA&emsp;59d</sup>
+- [PhD Research Intern, Generative AI - 2026](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generative-AI---2026_JR2016035)<br><sup>Santa Clara, CA&emsp;59d</sup>
+- [PhD Research Intern, Physical AI - Foundation Models - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generative-AI-for-Physical-AI---2027_JR2025025)<br><sup>Santa Clara, CA&emsp;59d</sup>
 
 #### Boston Dynamics
 
-- [Atlas VLA Research Intern](https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Atlas-VLA-Research-Intern_R3317)<br><sup>Waltham&emsp;PhD or MS&emsp;42d</sup>
+- [Atlas VLA Research Intern](https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Atlas-VLA-Research-Intern_R3317)<br><sup>Waltham&emsp;PhD or MS&emsp;43d</sup>
 
 #### Skydio <sub>2 roles</sub>
 
-- [Autonomy Engineer Intern, Reinforcement Learning, 2027 (Zurich)](https://jobs.ashbyhq.com/skydio/bdf927bf-8ec0-4bf4-9145-8211db836b6a/application)<br><sup>Zurich, Switzerland&emsp;43d</sup>
-- [PhD Autonomy Engineer Intern - Deep Learning / Computer Vision, 2027](https://jobs.ashbyhq.com/skydio/f1a72f5b-6157-47c1-8de9-379a32c7419f/application)<br><sup>San Mateo, CA&emsp;44d</sup>
+- [Autonomy Engineer Intern, Reinforcement Learning, 2027 (Zurich)](https://jobs.ashbyhq.com/skydio/bdf927bf-8ec0-4bf4-9145-8211db836b6a/application)<br><sup>Zurich, Switzerland&emsp;44d</sup>
+- [PhD Autonomy Engineer Intern - Deep Learning / Computer Vision, 2027](https://jobs.ashbyhq.com/skydio/f1a72f5b-6157-47c1-8de9-379a32c7419f/application)<br><sup>San Mateo, CA&emsp;45d</sup>
 
 #### Tracelabs
 
-- [Research Intern](https://jobs.ashbyhq.com/tracelabs/68034b74-c6d1-4f10-afb4-b3912efe7e96/application)<br><sup>New York City&emsp;PhD or MS&emsp;46d</sup>
+- [Research Intern](https://jobs.ashbyhq.com/tracelabs/68034b74-c6d1-4f10-afb4-b3912efe7e96/application)<br><sup>New York City&emsp;PhD or MS&emsp;47d</sup>
 
 #### Cssmerge
 
-- [AI Research Intern (PhD)](https://job-boards.greenhouse.io/cssmerge/jobs/8909115002)<br><sup>San Francisco, CA&emsp;47d</sup>
+- [AI Research Intern (PhD)](https://job-boards.greenhouse.io/cssmerge/jobs/8909115002)<br><sup>San Francisco, CA&emsp;48d</sup>
 
 #### RoboForce
 
-- [AI Resident](https://job-boards.greenhouse.io/roboforce/jobs/5459229008)<br><sup>Milpitas, CA&emsp;PhD or MS&emsp;49d</sup>
+- [AI Resident](https://job-boards.greenhouse.io/roboforce/jobs/5459229008)<br><sup>Milpitas, CA&emsp;PhD or MS&emsp;50d</sup>
 
 #### Ai2
 
-- [Research Internship, Robotics](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293641)<br><sup>Seattle, WA&emsp;50d</sup>
+- [Research Internship, Robotics](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293641)<br><sup>Seattle, WA&emsp;51d</sup>
 
 #### Field AI <sub>5 roles</sub>
 
-- [Robotics Research, Embodied AI Intern (Spring & Summer 2027)](https://jobs.lever.co/field-ai/ef35c537-b864-479f-9dbe-b30429ac7704/apply)<br><sup>Irvine, CA&emsp;56d</sup>
-- [Robotics Research, Robot Learning & Manipulation Intern (Spring, Summer, & Fall 2027)](https://jobs.lever.co/field-ai/b37569c3-d07f-4968-82dc-44020f34e54e/apply)<br><sup>Irvine, CA&emsp;PhD or MS&emsp;56d</sup>
+- [Robotics Research, Embodied AI Intern (Spring & Summer 2027)](https://jobs.lever.co/field-ai/ef35c537-b864-479f-9dbe-b30429ac7704/apply)<br><sup>Irvine, CA&emsp;57d</sup>
+- [Robotics Research, Robot Learning & Manipulation Intern (Spring, Summer, & Fall 2027)](https://jobs.lever.co/field-ai/b37569c3-d07f-4968-82dc-44020f34e54e/apply)<br><sup>Irvine, CA&emsp;PhD or MS&emsp;57d</sup>
 - [Robotics Research, Humanoid Whole Body Learning Intern (Summer 2027) PhD](https://jobs.lever.co/field-ai/4d6e794b-1fcb-472f-babb-9b482eb02edf/apply)<br><sup>Boston, MA&emsp;2mo</sup>
 - [Robotics Research, Humanoid Manipulation Intern (Spring 2027) \| PhD](https://jobs.lever.co/field-ai/40a22216-c73b-4ec1-bfc1-dc0e1938eaba/apply)<br><sup>Boston, MA&emsp;2mo</sup>
 - [Robotics Research, Humanoid Manipulation Intern (Summer 2027) \| PhD](https://jobs.lever.co/field-ai/ada8184d-153b-4172-8f55-2b0ae74c6820/apply)<br><sup>Boston, MA&emsp;2mo</sup>
@@ -864,11 +850,11 @@ Newest first. "PhD or MS" means MS students can apply too; the rest are for PhD 
 
 #### Qualcomm
 
-- [Intern- Deep Learning R&D for Automated Driving](https://careers.qualcomm.com/careers/job/446715887234)<br><sup>Seoul, South Korea&emsp;11mo</sup>
+- [Intern- Deep Learning R&D for Automated Driving](https://careers.qualcomm.com/careers/job/446715887234)<br><sup>Seoul, South Korea&emsp;12mo</sup>
 
 #### Toyota Research Institute
 
-- [Human Interactive Driving Intern – World Models](https://jobs.lever.co/tri/63d61db3-ac43-4c0d-8b9b-5006e3b92149/apply)<br><sup>Los Altos, CA&emsp;12mo</sup>
+- [Human Interactive Driving Intern – World Models](https://jobs.lever.co/tri/63d61db3-ac43-4c0d-8b9b-5006e3b92149/apply)<br><sup>Los Altos, CA&emsp;13mo</sup>
 
 #### Dexmate
 
@@ -880,82 +866,80 @@ Newest first. "PhD or MS" means MS students can apply too; the rest are for PhD 
 
 ### Systems and Infrastructure
 
-<details><summary>45 roles at 17 companies</summary>
+<details><summary>44 roles at 18 companies</summary>
 
-#### Samsung Semiconductor <sub>9 roles</sub>
+#### Cerebras
 
-- [Intern, AI Storage Systems Engineering](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003)<br><sup>San Jose, CA&emsp;PhD or MS&emsp;7d</sup>
-- [Intern, LLM Inference Acceleration Architecture (MoE & Attention–FFN Disaggregation)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8216717003)<br><sup>San Jose, CA&emsp;PhD or MS&emsp;14d</sup>
-- [Intern, Architecture Research Engineer (Agentic AI Workload Characterization)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003)<br><sup>San Jose, CA&emsp;PhD or MS&emsp;20d</sup>
-- [Intern, Architecture Research Engineer (MoE Placement for Serving at Scale)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208494003)<br><sup>San Jose, CA&emsp;PhD or MS&emsp;20d</sup>
-- [Intern, HBM Memory Architecture](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8206036003)<br><sup>San Jose, CA&emsp;PhD or MS&emsp;20d</sup>
-- [Intern, LLM Inference Acceleration Architecture (Distributed Memory-Centric Accelerators)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208641003)<br><sup>San Jose, CA&emsp;PhD or MS&emsp;20d</sup>
-- [Intern, ML Compiler (Kernel Auto-Tuning)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203052003)<br><sup>San Jose, CA&emsp;PhD or MS&emsp;25d</sup>
-- [Intern, AI System Architecture Research Scientist](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197305003)<br><sup>San Jose, CA&emsp;27d</sup>
-- [Intern, AI Application Engineer](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8163994003)<br><sup>Folsom, CA&emsp;PhD or MS&emsp;36d</sup>
+- [SI/PI Intern](https://jobs.ashbyhq.com/cerebras/fa3909e6-fae5-4c10-a7c1-2d0a02f7db75/application)<br><sup>Sunnyvale, CA&emsp;PhD or MS&emsp;today</sup>
+
+#### Lightmatter <sub>3 roles</sub>
+
+- [Laser Development Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5506048008?gh_jid=5506048008)<br><sup>Mountain View, CA&emsp;today</sup>
+- [Photonics Circuit Simulation Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5479849008?gh_jid=5479849008)<br><sup>Mountain View, CA&emsp;21d</sup>
+- [Chip Architecture Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5468924008?gh_jid=5468924008)<br><sup>Boston, MA; Mountain View, CA&emsp;28d</sup>
+
+#### Samsung Semiconductor <sub>8 roles</sub>
+
+- [Intern, AI Storage Systems Engineering](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003)<br><sup>San Jose, CA&emsp;PhD or MS&emsp;8d</sup>
+- [Intern, LLM Inference Acceleration Architecture (MoE & Attention–FFN Disaggregation)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8216717003)<br><sup>San Jose, CA&emsp;PhD or MS&emsp;15d</sup>
+- [Intern, Architecture Research Engineer (Agentic AI Workload Characterization)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003)<br><sup>San Jose, CA&emsp;PhD or MS&emsp;21d</sup>
+- [Intern, Architecture Research Engineer (MoE Placement for Serving at Scale)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208494003)<br><sup>San Jose, CA&emsp;PhD or MS&emsp;21d</sup>
+- [Intern, HBM Memory Architecture](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8206036003)<br><sup>San Jose, CA&emsp;PhD or MS&emsp;21d</sup>
+- [Intern, ML Compiler (Kernel Auto-Tuning)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203052003)<br><sup>San Jose, CA&emsp;PhD or MS&emsp;26d</sup>
+- [Intern, AI System Architecture Research Scientist](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197305003)<br><sup>San Jose, CA&emsp;28d</sup>
+- [Intern, AI Application Engineer](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8163994003)<br><sup>Folsom, CA&emsp;PhD or MS&emsp;37d</sup>
 
 #### TikTok <sub>6 roles</sub>
 
-- [Research Engineer Intern (TikTok Generalized Arch) - 2027 Start (PhD)](https://careers.tiktok.com/position/7704981006856145205/detail)<br><sup>San Jose&emsp;8d</sup>
-- [AI Infrastructure Engineer Intern (Algorithm Infrastructure) - 2027 Start (PhD)](https://careers.tiktok.com/position/7670120579999385861/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Client Security & Data Foundation Machine Learning Engineer - Intern (TikTok BRIC) - 2027 Start (PhD)](https://careers.tiktok.com/position/7708750900450134325/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Research Engineer Intern (AI Infrastructure) - Large Model Applications - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://careers.tiktok.com/position/7629211028353616133/detail)<br><sup>Singapore&emsp;17d</sup>
-- [Research Engineer Intern (Ads ML Infra) - 2026 Start (PhD)](https://careers.tiktok.com/position/7559986947671673095/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Software Engineer Intern (ML Infra) - 2027 Start (PhD)](https://careers.tiktok.com/position/7668696895234197813/detail)<br><sup>San Jose&emsp;17d</sup>
+- [Research Engineer Intern (TikTok Generalized Arch) - 2027 Start (PhD)](https://careers.tiktok.com/position/7704981006856145205/detail)<br><sup>San Jose&emsp;9d</sup>
+- [AI Infrastructure Engineer Intern (Algorithm Infrastructure) - 2027 Start (PhD)](https://careers.tiktok.com/position/7670120579999385861/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Client Security & Data Foundation Machine Learning Engineer - Intern (TikTok BRIC) - 2027 Start (PhD)](https://careers.tiktok.com/position/7708750900450134325/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Research Engineer Intern (AI Infrastructure) - Large Model Applications - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://careers.tiktok.com/position/7629211028353616133/detail)<br><sup>Singapore&emsp;18d</sup>
+- [Research Engineer Intern (Ads ML Infra) - 2026 Start (PhD)](https://careers.tiktok.com/position/7559986947671673095/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Software Engineer Intern (ML Infra) - 2027 Start (PhD)](https://careers.tiktok.com/position/7668696895234197813/detail)<br><sup>San Jose&emsp;18d</sup>
 
 #### Microsoft <sub>6 roles</sub>
 
-- [Cambridge Research Intern - Distributed AI systems for agentic workflows](https://apply.careers.microsoft.com/careers/job/1970393557106762)<br><sup>Cambridge, UK&emsp;11d</sup>
-- [Research Intern - AI Systems Architecture and Efficient LLM Inference](https://apply.careers.microsoft.com/careers/job/1970393557079428)<br><sup>Redmond, WA&emsp;14d</sup>
-- [Research Intern - AI System Architecture Modeling and Performance](https://apply.careers.microsoft.com/careers/job/1970393557077583)<br><sup>Hillsboro, OR; Redmond, WA&emsp;18d</sup>
-- [Research Intern - AI /Machine Learning Numerics & Efficiency](https://apply.careers.microsoft.com/careers/job/1970393557076159)<br><sup>Redmond, WA; Mountain View, CA&emsp;19d</sup>
-- [Research Intern - AI Serving Systems and Hardware - Microsoft Research](https://apply.careers.microsoft.com/careers/job/1970393557076203)<br><sup>Vancouver, Canada&emsp;19d</sup>
-- [Research Intern - MSR Software-Hardware Co-design](https://apply.careers.microsoft.com/careers/job/1970393557073455)<br><sup>Redmond, WA&emsp;25d</sup>
+- [Cambridge Research Intern - Distributed AI systems for agentic workflows](https://apply.careers.microsoft.com/careers/job/1970393557106762)<br><sup>Cambridge, UK&emsp;12d</sup>
+- [Research Intern - AI Systems Architecture and Efficient LLM Inference](https://apply.careers.microsoft.com/careers/job/1970393557079428)<br><sup>Redmond, WA&emsp;15d</sup>
+- [Research Intern - AI System Architecture Modeling and Performance](https://apply.careers.microsoft.com/careers/job/1970393557077583)<br><sup>Hillsboro, OR; Redmond, WA&emsp;19d</sup>
+- [Research Intern - AI /Machine Learning Numerics & Efficiency](https://apply.careers.microsoft.com/careers/job/1970393557076159)<br><sup>Redmond, WA; Mountain View, CA&emsp;20d</sup>
+- [Research Intern - AI Serving Systems and Hardware - Microsoft Research](https://apply.careers.microsoft.com/careers/job/1970393557076203)<br><sup>Vancouver, Canada&emsp;20d</sup>
+- [Research Intern - MSR Software-Hardware Co-design](https://apply.careers.microsoft.com/careers/job/1970393557073455)<br><sup>Redmond, WA&emsp;26d</sup>
 
 #### SambaNova <sub>2 roles</sub>
 
-- [AI Performance Engineer Intern](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004)<br><sup>Austin, TX; San Jose, CA&emsp;PhD or MS&emsp;13d</sup>
-- [ML Infrastructure Engineer Intern](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271289004)<br><sup>Austin, TX; San Jose, CA&emsp;PhD or MS&emsp;13d</sup>
+- [AI Performance Engineer Intern](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004)<br><sup>Austin, TX; San Jose, CA&emsp;PhD or MS&emsp;14d</sup>
+- [ML Infrastructure Engineer Intern](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271289004)<br><sup>Austin, TX; San Jose, CA&emsp;PhD or MS&emsp;14d</sup>
 
 #### Itri
 
-- [EOSL_Digital Circuit Design Intern (S200/S400)](https://itri.applytojob.com/apply/80VyuQ2SoM/EOSLDigital-Circuit-Design-Intern-S200S400)<br><sup>Hsinchu County, Taiwan&emsp;PhD or MS&emsp;17d</sup>
+- [EOSL_Digital Circuit Design Intern (S200/S400)](https://itri.applytojob.com/apply/80VyuQ2SoM/EOSLDigital-Circuit-Design-Intern-S200S400)<br><sup>Hsinchu County, Taiwan&emsp;PhD or MS&emsp;18d</sup>
 
 #### miHoYo
 
-- [高性能算子开发实习生-基模](https://jobs.mihoyo.com/#/position/7836)<br><sup>北京, China&emsp;PhD or MS&emsp;17d</sup>
-
-#### Lightmatter <sub>2 roles</sub>
-
-- [Photonics Circuit Simulation Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5479849008?gh_jid=5479849008)<br><sup>Mountain View, CA&emsp;20d</sup>
-- [Chip Architecture Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5468924008?gh_jid=5468924008)<br><sup>Boston, MA; Mountain View, CA&emsp;27d</sup>
+- [高性能算子开发实习生-基模](https://jobs.mihoyo.com/#/position/7836)<br><sup>北京, China&emsp;PhD or MS&emsp;18d</sup>
 
 #### Hewlett Packard Enterprise
 
-- [Large-Scale Integrated Photonics Lab Research Associate Intern](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/Large-Scale-Integrated-Photonics-Lab-Research-Associate-Intern_1218729)<br><sup>Milpitas, CA&emsp;28d</sup>
+- [Large-Scale Integrated Photonics Lab Research Associate Intern](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/Large-Scale-Integrated-Photonics-Lab-Research-Associate-Intern_1218729)<br><sup>Milpitas, CA&emsp;29d</sup>
 
 #### NVIDIA <sub>4 roles</sub>
 
-- [AI Developer Technology Engineering Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/China-Shenzhen/AI-Developer-Technology-Engineering-Intern---2027_JR2024818)<br><sup>Shenzhen, China&emsp;PhD or MS&emsp;33d</sup>
-- [PhD Research Intern, Architecture – 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Architecture---2027_JR2025395)<br><sup>Multiple locations&emsp;57d</sup>
-- [PhD Research Intern, Hardware and Systems Architecture - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Hardware-and-Systems-Architecture---2027_JR2025893)<br><sup>Santa Clara, CA&emsp;57d</sup>
-- [PhD Research Intern, AI Accelerator Design and VLSI - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-Accelerator-Design-and-VLSI---2027_JR2026584-1)<br><sup>Santa Clara, CA&emsp;58d</sup>
+- [AI Developer Technology Engineering Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/China-Shenzhen/AI-Developer-Technology-Engineering-Intern---2027_JR2024818)<br><sup>Shenzhen, China&emsp;PhD or MS&emsp;34d</sup>
+- [PhD Research Intern, Architecture – 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Architecture---2027_JR2025395)<br><sup>Multiple locations&emsp;58d</sup>
+- [PhD Research Intern, Hardware and Systems Architecture - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Hardware-and-Systems-Architecture---2027_JR2025893)<br><sup>Santa Clara, CA&emsp;58d</sup>
+- [PhD Research Intern, AI Accelerator Design and VLSI - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-Accelerator-Design-and-VLSI---2027_JR2026584-1)<br><sup>Santa Clara, CA&emsp;59d</sup>
 
 #### Waymo <sub>2 roles</sub>
 
-- [2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency](https://careers.withwaymo.com/jobs?gh_jid=8287385)<br><sup>Mountain View, CA&emsp;PhD or MS&emsp;46d</sup>
+- [2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency](https://careers.withwaymo.com/jobs?gh_jid=8287385)<br><sup>Mountain View, CA&emsp;PhD or MS&emsp;47d</sup>
 - [2027 Summer Intern, MS/PhD, Software Engineer, Sys Intel & Machine Learning](https://careers.withwaymo.com/jobs?gh_jid=8233746)<br><sup>Mountain View, CA&emsp;PhD or MS&emsp;2mo</sup>
 
 #### Intel <sub>2 roles</sub>
 
-- [AI Hardware Engineering Intern](https://intel.wd1.myworkdayjobs.com/external/job/US-California-Santa-Clara/AI-Hardware-Engineering-Intern_JR0287533)<br><sup>Santa Clara, CA&emsp;47d</sup>
+- [AI Hardware Engineering Intern](https://intel.wd1.myworkdayjobs.com/external/job/US-California-Santa-Clara/AI-Hardware-Engineering-Intern_JR0287533)<br><sup>Santa Clara, CA&emsp;48d</sup>
 - [AI SOC Power Delivery Pathfinding PhD Intern](https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/AI-SOC-Power-Delivery-Pathfinding-PhD-Intern_JR0287538)<br><sup>Hillsboro, OR&emsp;2mo</sup>
-
-#### AMD <sub>3 roles</sub>
-
-- [Spring/Summer 2027 PhD AI Agentic/ML System Co-op](https://careers.amd.com/careers-home/jobs/91767)<br><sup>San Jose, CA&emsp;PhD or MS&emsp;2mo</sup>
-- [Spring/Summer 2027 PhD Large Language Model Engineer Co-op](https://careers.amd.com/careers-home/jobs/91764)<br><sup>San Jose, CA&emsp;2mo</sup>
-- [Summer 2027 PhD AI Research Infrastructure, RL Post-Training Intern](https://careers.amd.com/careers-home/jobs/90950)<br><sup>Santa Clara, CA&emsp;2mo</sup>
 
 #### Marvell <sub>2 roles</sub>
 
@@ -965,6 +949,10 @@ Newest first. "PhD or MS" means MS students can apply too; the rest are for PhD 
 #### Amazon
 
 - [2027 Summer Applied Science Internship - Information & Knowledge Management (Machine Learning)- United States, PhD Student Science Recruiting](https://www.amazon.jobs/en/jobs/10564585/2027-summer-applied-science-internship-information-knowledge-management-machine-learning-united-states-phd-student-science-recruiting)<br><sup>Seattle, WA&emsp;2mo</sup>
+
+#### AMD
+
+- [Summer 2027 PhD AI Research Infrastructure, RL Post-Training Intern](https://careers.amd.com/careers-home/jobs/90950)<br><sup>Santa Clara, CA&emsp;2mo</sup>
 
 <details><summary>Posted more than 90 days ago (3)</summary>
 
@@ -986,108 +974,112 @@ Newest first. "PhD or MS" means MS students can apply too; the rest are for PhD 
 
 ### AI for Science
 
-<details><summary>43 roles at 26 companies</summary>
+<details><summary>44 roles at 27 companies</summary>
+
+#### Bayesianhealth
+
+- [Data Science Intern](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application)<br><sup>Remote&emsp;PhD or MS&emsp;today</sup>
 
 #### Baxter International
 
-- [Associate Data Scientist Co-op](https://baxter.wd1.myworkdayjobs.com/baxter/job/Skaneateles-NY/Associate-Software-Engineer-Co-op_JR-207560-1)<br><sup>Skaneateles, NY&emsp;PhD or MS&emsp;5d</sup>
+- [Associate Data Scientist Co-op](https://baxter.wd1.myworkdayjobs.com/baxter/job/Skaneateles-NY/Associate-Software-Engineer-Co-op_JR-207560-1)<br><sup>Skaneateles, NY&emsp;PhD or MS&emsp;6d</sup>
 
 #### Genentech <sub>4 roles</sub>
 
-- [2027 Summer Intern - Systems Biology \| AI for Biology Translation (AIBT)](https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Systems-Biology---AI-for-Biology-Translation--AIBT-_202611-130688)<br><sup>South San Francisco&emsp;6d</sup>
-- [2027 Summer Intern - AI for Drug Discovery](https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery_202611-129909)<br><sup>South San Francisco&emsp;16d</sup>
-- [2027 Summer Intern - Computational Biology & Medicine (CBM) Immunology](https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology---Medicine--CBM--Immunology_202611-129665)<br><sup>South San Francisco&emsp;20d</sup>
-- [2027 Summer Intern – Translational Safety (Bioinformatics)](https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Safety--Bioinformatics-_202611-129409)<br><sup>South San Francisco&emsp;22d</sup>
+- [2027 Summer Intern - Systems Biology \| AI for Biology Translation (AIBT)](https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Systems-Biology---AI-for-Biology-Translation--AIBT-_202611-130688)<br><sup>South San Francisco&emsp;7d</sup>
+- [2027 Summer Intern - AI for Drug Discovery](https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery_202611-129909)<br><sup>South San Francisco&emsp;17d</sup>
+- [2027 Summer Intern - Computational Biology & Medicine (CBM) Immunology](https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology---Medicine--CBM--Immunology_202611-129665)<br><sup>South San Francisco&emsp;21d</sup>
+- [2027 Summer Intern – Translational Safety (Bioinformatics)](https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Safety--Bioinformatics-_202611-129409)<br><sup>South San Francisco&emsp;23d</sup>
 
 #### Calicolabs <sub>3 roles</sub>
 
-- [Intern, Machine Learning and Genomics (MS or PhD)](https://www.calicolabs.com/careers/?gh_jid=8967953002)<br><sup>South San Francisco, CA&emsp;PhD or MS&emsp;7d</sup>
-- [Intern, Machine Learning for Medical Imaging and Genetics in Human Cohorts (MS or PhD)](https://www.calicolabs.com/careers/?gh_jid=8967959002)<br><sup>South San Francisco, CA&emsp;PhD or MS&emsp;7d</sup>
-- [Intern, Machine Learning for Molecule Design (MS or PhD)](https://www.calicolabs.com/careers/?gh_jid=8967962002)<br><sup>South San Francisco, CA&emsp;PhD or MS&emsp;7d</sup>
+- [Intern, Machine Learning and Genomics (MS or PhD)](https://www.calicolabs.com/careers/?gh_jid=8967953002)<br><sup>South San Francisco, CA&emsp;PhD or MS&emsp;8d</sup>
+- [Intern, Machine Learning for Medical Imaging and Genetics in Human Cohorts (MS or PhD)](https://www.calicolabs.com/careers/?gh_jid=8967959002)<br><sup>South San Francisco, CA&emsp;PhD or MS&emsp;8d</sup>
+- [Intern, Machine Learning for Molecule Design (MS or PhD)](https://www.calicolabs.com/careers/?gh_jid=8967962002)<br><sup>South San Francisco, CA&emsp;PhD or MS&emsp;8d</sup>
 
 #### Microsoft <sub>3 roles</sub>
 
-- [AI for Science Internship - AI for biomolecular modelling and simulation](https://apply.careers.microsoft.com/careers/job/1970393557106763)<br><sup>Berlin, Germany; Cambridge, UK&emsp;PhD or MS&emsp;8d</sup>
-- [Research Intern - Machine Learning and Statistics](https://apply.careers.microsoft.com/careers/job/1970393557040502)<br><sup>Cambridge, MA; Redmond, WA&emsp;56d</sup>
-- [Research Intern - Machine Learning for Biology and Healthcare](https://apply.careers.microsoft.com/careers/job/1970393557040333)<br><sup>Cambridge, MA; Cambridge, UK +1&emsp;56d</sup>
+- [AI for Science Internship - AI for biomolecular modelling and simulation](https://apply.careers.microsoft.com/careers/job/1970393557106763)<br><sup>Berlin, Germany; Cambridge, UK&emsp;PhD or MS&emsp;9d</sup>
+- [Research Intern - Machine Learning and Statistics](https://apply.careers.microsoft.com/careers/job/1970393557040502)<br><sup>Cambridge, MA; Redmond, WA&emsp;57d</sup>
+- [Research Intern - Machine Learning for Biology and Healthcare](https://apply.careers.microsoft.com/careers/job/1970393557040333)<br><sup>Cambridge, MA; Cambridge, UK +1&emsp;57d</sup>
 
 #### Roche
 
-- [2027 Summer Intern - Computational Science](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Computational-Science_202611-130266)<br><sup>Santa Clara, CA&emsp;9d</sup>
+- [2027 Summer Intern - Computational Science](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Computational-Science_202611-130266)<br><sup>Santa Clara, CA&emsp;10d</sup>
 
 #### Mistral AI
 
-- [AI Scientist - Physics Models (Internship, Masters or Phd)](https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2/application)<br><sup>Paris, France&emsp;PhD or MS&emsp;14d</sup>
+- [AI Scientist - Physics Models (Internship, Masters or Phd)](https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2/application)<br><sup>Paris, France&emsp;PhD or MS&emsp;15d</sup>
 
 #### Amgen <sub>2 roles</sub>
 
-- [Grad Intern - siRNA Stability and Data Science (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/careers/job/US---California---Thousand-Oaks/Grad-Intern---siRNA-Stability-and-Data-Science--Summer-2027-_R-261404)<br><sup>Thousand Oaks, CA&emsp;PhD or MS&emsp;16d</sup>
-- [Grad Intern - Global Patient Safety (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/INTERN-Global-Patient-Safety--Summer-2027-_R-260517)<br><sup>Remote (US)&emsp;PhD or MS&emsp;20d</sup>
+- [Grad Intern - siRNA Stability and Data Science (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/careers/job/US---California---Thousand-Oaks/Grad-Intern---siRNA-Stability-and-Data-Science--Summer-2027-_R-261404)<br><sup>Thousand Oaks, CA&emsp;PhD or MS&emsp;17d</sup>
+- [Grad Intern - Global Patient Safety (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/INTERN-Global-Patient-Safety--Summer-2027-_R-260517)<br><sup>Remote (US)&emsp;PhD or MS&emsp;21d</sup>
 
 #### Bactobio
 
-- [PhD Intern – Bioinformatics Applied AI (Agentic Workflow Development)](https://bactobio.pinpointhq.com/en/postings/444e4805-52c0-41f0-abdd-075b366f2653)<br><sup>London, UK&emsp;17d</sup>
+- [PhD Intern – Bioinformatics Applied AI (Agentic Workflow Development)](https://bactobio.pinpointhq.com/en/postings/444e4805-52c0-41f0-abdd-075b366f2653)<br><sup>London, UK&emsp;18d</sup>
 
 #### Elucid
 
-- [Machine Learning PhD Intern: Spring 2027](https://elucid.applytojob.com/apply/A4aXsoyfPV/Machine-Learning-PhD-Intern-Spring-2027)<br><sup>Boston, MA&emsp;17d</sup>
+- [Machine Learning PhD Intern: Spring 2027](https://elucid.applytojob.com/apply/A4aXsoyfPV/Machine-Learning-PhD-Intern-Spring-2027)<br><sup>Boston, MA&emsp;18d</sup>
 
 #### Ai2 <sub>2 roles</sub>
 
-- [Research Internship, Climate Modeling](https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052)<br><sup>Seattle, WA&emsp;18d</sup>
-- [Research Internship, AI for Neuroscience](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293636)<br><sup>Seattle, WA&emsp;25d</sup>
+- [Research Internship, Climate Modeling](https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052)<br><sup>Seattle, WA&emsp;19d</sup>
+- [Research Internship, AI for Neuroscience](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293636)<br><sup>Seattle, WA&emsp;26d</sup>
 
 #### Biohub
 
-- [AI Research Scientist Intern](https://job-boards.greenhouse.io/biohub/jobs/8400682)<br><sup>New York, NY (hybrid); Redwood City, CA (hybrid)&emsp;18d</sup>
+- [AI Research Scientist Intern](https://job-boards.greenhouse.io/biohub/jobs/8400682)<br><sup>New York, NY (hybrid); Redwood City, CA (hybrid)&emsp;19d</sup>
 
 #### Applied Materials
 
-- [2027 Spring System Data Scientist /Analyst Co-op, MS or Phd - Gloucester, MA](https://amat.wd1.myworkdayjobs.com/external/job/GloucesterMA/XMLNAME-2027-Spring-System-Data-Scientist--Analyst-Co-op--MS-or-Phd---Gloucester--MA_R2632175)<br><sup>Gloucester, MA&emsp;PhD or MS&emsp;21d</sup>
+- [2027 Spring System Data Scientist /Analyst Co-op, MS or Phd - Gloucester, MA](https://amat.wd1.myworkdayjobs.com/external/job/GloucesterMA/XMLNAME-2027-Spring-System-Data-Scientist--Analyst-Co-op--MS-or-Phd---Gloucester--MA_R2632175)<br><sup>Gloucester, MA&emsp;PhD or MS&emsp;22d</sup>
 
 #### Analog Devices <sub>2 roles</sub>
 
-- [Healthcare Algorithms Research Intern](https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Boston/Healthcare-Algorithms-Research-Intern_R268370)<br><sup>Boston, MA&emsp;22d</sup>
-- [Machine Learning for Computational Sensing Research Intern](https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Boston/Machine-Learning-for-Computational-Sensing-Research-Intern_R268371)<br><sup>Boston, MA&emsp;30d</sup>
+- [Healthcare Algorithms Research Intern](https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Boston/Healthcare-Algorithms-Research-Intern_R268370)<br><sup>Boston, MA&emsp;23d</sup>
+- [Machine Learning for Computational Sensing Research Intern](https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Boston/Machine-Learning-for-Computational-Sensing-Research-Intern_R268371)<br><sup>Boston, MA&emsp;31d</sup>
 
 #### GlobalFoundries
 
-- [AI-Enabled Computational Materials & Device Engineering PhD Intern, (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/external/job/USA---New-York---Malta/AI-Enabled-Computational-Materials---Device-Engineering-PhD-Intern---Summer-2027-_JR-2604435)<br><sup>Malta, NY&emsp;23d</sup>
+- [AI-Enabled Computational Materials & Device Engineering PhD Intern, (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/external/job/USA---New-York---Malta/AI-Enabled-Computational-Materials---Device-Engineering-PhD-Intern---Summer-2027-_JR-2604435)<br><sup>Malta, NY&emsp;24d</sup>
 
 #### Kineticsystems
 
-- [Clinical AI Research Fellowship](https://jobs.ashbyhq.com/kineticsystems/c05daaa9-531d-4b28-99cb-54af82db65c2/application)<br><sup>Remote&emsp;25d</sup>
+- [Clinical AI Research Fellowship](https://jobs.ashbyhq.com/kineticsystems/c05daaa9-531d-4b28-99cb-54af82db65c2/application)<br><sup>Remote&emsp;26d</sup>
 
 #### Genesis Molecular AI
 
-- [Computational Chemistry Intern - 2027](https://jobs.ashbyhq.com/genesis-molecular-ai/3de36849-b8da-4da9-bd22-d706343db9e1/application)<br><sup>San Mateo, CA&emsp;PhD or MS&emsp;28d</sup>
+- [Computational Chemistry Intern - 2027](https://jobs.ashbyhq.com/genesis-molecular-ai/3de36849-b8da-4da9-bd22-d706343db9e1/application)<br><sup>San Mateo, CA&emsp;PhD or MS&emsp;29d</sup>
 
 #### Careers Cotiviti
 
-- [Intern - Generative AI/Agentic AI/Research](https://careers-cotiviti.icims.com/jobs/18929/intern---generative-ai-agentic-ai-research/job)<br><sup>Remote (US)&emsp;PhD or MS&emsp;29d</sup>
+- [Intern - Generative AI/Agentic AI/Research](https://careers-cotiviti.icims.com/jobs/18929/intern---generative-ai-agentic-ai-research/job)<br><sup>Remote (US)&emsp;PhD or MS&emsp;30d</sup>
 
 #### Lila Sciences <sub>4 roles</sub>
 
-- [Co-op, AI for Protein Design](https://job-boards.greenhouse.io/lilasciences/jobs/4480337009)<br><sup>San Francisco, CA&emsp;32d</sup>
-- [Co-Op, AI-Driven Equation Discovery](https://job-boards.greenhouse.io/lilasciences/jobs/4469152009)<br><sup>Cambridge, MA; San Francisco, CA&emsp;PhD or MS&emsp;39d</sup>
-- [Co-Op, Agentic Simulations for Materials Science](https://job-boards.greenhouse.io/lilasciences/jobs/4465059009)<br><sup>Cambridge, MA; San Francisco, CA&emsp;PhD or MS&emsp;43d</sup>
-- [Co-Op, Reaction Prediction & Benchmarking](https://job-boards.greenhouse.io/lilasciences/jobs/4465064009)<br><sup>Cambridge, MA; San Francisco, CA&emsp;PhD or MS&emsp;43d</sup>
+- [Co-op, AI for Protein Design](https://job-boards.greenhouse.io/lilasciences/jobs/4480337009)<br><sup>San Francisco, CA&emsp;33d</sup>
+- [Co-Op, AI-Driven Equation Discovery](https://job-boards.greenhouse.io/lilasciences/jobs/4469152009)<br><sup>Cambridge, MA; San Francisco, CA&emsp;PhD or MS&emsp;40d</sup>
+- [Co-Op, Agentic Simulations for Materials Science](https://job-boards.greenhouse.io/lilasciences/jobs/4465059009)<br><sup>Cambridge, MA; San Francisco, CA&emsp;PhD or MS&emsp;44d</sup>
+- [Co-Op, Reaction Prediction & Benchmarking](https://job-boards.greenhouse.io/lilasciences/jobs/4465064009)<br><sup>Cambridge, MA; San Francisco, CA&emsp;PhD or MS&emsp;44d</sup>
 
 #### Toyota Research Institute <sub>2 roles</sub>
 
-- [Bridging Atomistic Modeling to Real Electrochemical Systems Modeling Intern](https://jobs.lever.co/tri/44812007-50a8-49e6-87ed-3fac9fa6b418/apply)<br><sup>Los Altos, CA&emsp;35d</sup>
-- [Accelerated Science Intern, Representation Learning for Molecules and Materials](https://jobs.lever.co/tri/9c851b9d-169d-4bb3-b164-828098e077e7/apply)<br><sup>Los Altos, CA&emsp;39d</sup>
+- [Bridging Atomistic Modeling to Real Electrochemical Systems Modeling Intern](https://jobs.lever.co/tri/44812007-50a8-49e6-87ed-3fac9fa6b418/apply)<br><sup>Los Altos, CA&emsp;36d</sup>
+- [Accelerated Science Intern, Representation Learning for Molecules and Materials](https://jobs.lever.co/tri/9c851b9d-169d-4bb3-b164-828098e077e7/apply)<br><sup>Los Altos, CA&emsp;40d</sup>
 
 #### Sanofi
 
-- [2027 Summer Intern EGDS Morristown NJ](https://sanofi.wd3.myworkdayjobs.com/sanoficareers/job/Morristown-NJ/XMLNAME-2027-Summer-Intern-EGDS-Morristown-NJ_R2870002)<br><sup>Morristown, NJ&emsp;36d</sup>
+- [2027 Summer Intern EGDS Morristown NJ](https://sanofi.wd3.myworkdayjobs.com/sanoficareers/job/Morristown-NJ/XMLNAME-2027-Summer-Intern-EGDS-Morristown-NJ_R2870002)<br><sup>Morristown, NJ&emsp;37d</sup>
 
 #### NVIDIA <sub>4 roles</sub>
 
-- [PhD Research Intern, AI for Climate and Weather Simulation - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-for-Climate-and-Weather-Simulation---2027_JR2026949)<br><sup>Santa Clara, CA; Remote (UK)&emsp;49d</sup>
-- [PhD Research Intern, Cross-Disciplinary Vision Science - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Cross-Disciplinary-Vision-Science---Summer-2027_JR2026499)<br><sup>Multiple locations&emsp;57d</sup>
-- [PhD Research Intern, AI-Aided Engineering – 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-Aided-Engineering---2027_JR2026940)<br><sup>Santa Clara, CA&emsp;58d</sup>
-- [PhD Research Intern, Quantum and AI for Chemistry - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Canada-Toronto/PhD-Research-Intern--Quantum-and-AI-for-Chemistry---2027_JR2024997)<br><sup>Toronto, Canada&emsp;58d</sup>
+- [PhD Research Intern, AI for Climate and Weather Simulation - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-for-Climate-and-Weather-Simulation---2027_JR2026949)<br><sup>Santa Clara, CA; Remote (UK)&emsp;50d</sup>
+- [PhD Research Intern, Cross-Disciplinary Vision Science - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Cross-Disciplinary-Vision-Science---Summer-2027_JR2026499)<br><sup>Multiple locations&emsp;58d</sup>
+- [PhD Research Intern, AI-Aided Engineering – 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-Aided-Engineering---2027_JR2026940)<br><sup>Santa Clara, CA&emsp;59d</sup>
+- [PhD Research Intern, Quantum and AI for Chemistry - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Canada-Toronto/PhD-Research-Intern--Quantum-and-AI-for-Chemistry---2027_JR2024997)<br><sup>Toronto, Canada&emsp;59d</sup>
 
 #### Genbio
 
@@ -1121,59 +1113,59 @@ Newest first. "PhD or MS" means MS students can apply too; the rest are for PhD 
 
 #### Snap
 
-- [Research Intern - UMAP 2027](https://snapchat.wd1.myworkdayjobs.com/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689)<br><sup>Bellevue, WA&emsp;5d</sup>
+- [Research Intern - UMAP 2027](https://snapchat.wd1.myworkdayjobs.com/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689)<br><sup>Bellevue, WA&emsp;6d</sup>
 
 #### Capital One
 
-- [Current PhD - Data Science Internship - Summer 2027](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/McLean-VA/Current-PhD---Data-Science-Internship---Summer-2027_R244287-1)<br><sup>McLean, VA&emsp;9d</sup>
+- [Current PhD - Data Science Internship - Summer 2027](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/McLean-VA/Current-PhD---Data-Science-Internship---Summer-2027_R244287-1)<br><sup>McLean, VA&emsp;10d</sup>
 
 #### Netflix
 
-- [Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027](https://explore.jobs.netflix.net/careers/job/790319819644)<br><sup>Los Gatos, CA; Los Angeles, CA +1&emsp;PhD or MS&emsp;9d</sup>
+- [Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027](https://explore.jobs.netflix.net/careers/job/790319819644)<br><sup>Los Gatos, CA; Los Angeles, CA +1&emsp;PhD or MS&emsp;10d</sup>
 
 #### TikTok <sub>17 roles</sub>
 
-- [AI Feature/Computing/Storage Engineer Intern (TikTok Recommendation Ecosystem) - 2027 Start (PhD)](https://careers.tiktok.com/position/7667928179986827573/detail)<br><sup>Singapore&emsp;13d</sup>
-- [Machine Learning Engineer Intern (Data-Global E-Commerce-Search) - 2027 Start (PhD)](https://careers.tiktok.com/position/7712192759532357893/detail)<br><sup>Seattle&emsp;13d</sup>
-- [(General Hire) Machine Learning Engineer Intern (Performance Monetization) - 2027 Start (PhD)](https://careers.tiktok.com/position/7669693205558561077/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Data Science Intern (Advertisement Team) - 2026 Start (PhD)](https://careers.tiktok.com/position/7602395891774802181/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Data Science Intern (Advertisement Team) - 2027 Start (PhD)](https://careers.tiktok.com/position/7673226686054107445/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Data Scientist Intern (TikTok Shop Business Product DS) - 2026 Start (PhD)](https://careers.tiktok.com/position/7532660880120400135/detail)<br><sup>Seattle&emsp;17d</sup>
-- [Data Scientist Intern (TikTok Shop User Product DS) - 2026 Start (PhD)](https://careers.tiktok.com/position/7532254890627696903/detail)<br><sup>Seattle&emsp;17d</sup>
-- [Machine Learning Engineer Intern (E-Commerce User Growth) - 2027 Start (PhD)](https://careers.tiktok.com/position/7694356134081972533/detail)<br><sup>Seattle; San Jose&emsp;17d</sup>
-- [Machine Learning Engineer Intern (Global E-Commerce, Recommendation) - 2027 Start (PhD)](https://careers.tiktok.com/position/7666289654154938629/detail)<br><sup>Singapore&emsp;17d</sup>
-- [Machine Learning Engineer Intern (Global E-Commerce, User Growth) - 2027 Start (PhD)](https://careers.tiktok.com/position/7666292282597214517/detail)<br><sup>Singapore&emsp;17d</sup>
-- [Machine Learning Engineer Intern (TikTok-Data-Search-Basic Ranking) - 2027 Start (PhD)](https://careers.tiktok.com/position/7667339583362025781/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Machine Learning Engineer Intern (TikTok-Data-Search-Local Service) - 2027 Start (PhD)](https://careers.tiktok.com/position/7668381860191734021/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Machine Learning Engineer Intern (TikTok-Data-Search-Search Quality) - 2027 Start (PhD)](https://careers.tiktok.com/position/7665475888805611781/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Machine Learning Scientist Intern (TikTok-Local Services) - 2027 Start (PhD)](https://careers.tiktok.com/position/7667934169444485429/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Research Scientist Intern (Monetization Technology - Ads Core) - 2027 Start (PhD)](https://careers.tiktok.com/position/7703777085291415813/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Research Scientist Intern (TikTok-Data-Content Intelligence) - 2027 Start (PhD)](https://careers.tiktok.com/position/7662662842545539381/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Research Scientist Intern (TikTok-Data-Search-Visual Search) - 2027 Start (PhD)](https://careers.tiktok.com/position/7667349591727278341/detail)<br><sup>San Jose&emsp;17d</sup>
+- [AI Feature/Computing/Storage Engineer Intern (TikTok Recommendation Ecosystem) - 2027 Start (PhD)](https://careers.tiktok.com/position/7667928179986827573/detail)<br><sup>Singapore&emsp;14d</sup>
+- [Machine Learning Engineer Intern (Data-Global E-Commerce-Search) - 2027 Start (PhD)](https://careers.tiktok.com/position/7712192759532357893/detail)<br><sup>Seattle&emsp;14d</sup>
+- [(General Hire) Machine Learning Engineer Intern (Performance Monetization) - 2027 Start (PhD)](https://careers.tiktok.com/position/7669693205558561077/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Data Science Intern (Advertisement Team) - 2026 Start (PhD)](https://careers.tiktok.com/position/7602395891774802181/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Data Science Intern (Advertisement Team) - 2027 Start (PhD)](https://careers.tiktok.com/position/7673226686054107445/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Data Scientist Intern (TikTok Shop Business Product DS) - 2026 Start (PhD)](https://careers.tiktok.com/position/7532660880120400135/detail)<br><sup>Seattle&emsp;18d</sup>
+- [Data Scientist Intern (TikTok Shop User Product DS) - 2026 Start (PhD)](https://careers.tiktok.com/position/7532254890627696903/detail)<br><sup>Seattle&emsp;18d</sup>
+- [Machine Learning Engineer Intern (E-Commerce User Growth) - 2027 Start (PhD)](https://careers.tiktok.com/position/7694356134081972533/detail)<br><sup>Seattle; San Jose&emsp;18d</sup>
+- [Machine Learning Engineer Intern (Global E-Commerce, Recommendation) - 2027 Start (PhD)](https://careers.tiktok.com/position/7666289654154938629/detail)<br><sup>Singapore&emsp;18d</sup>
+- [Machine Learning Engineer Intern (Global E-Commerce, User Growth) - 2027 Start (PhD)](https://careers.tiktok.com/position/7666292282597214517/detail)<br><sup>Singapore&emsp;18d</sup>
+- [Machine Learning Engineer Intern (TikTok-Data-Search-Basic Ranking) - 2027 Start (PhD)](https://careers.tiktok.com/position/7667339583362025781/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Machine Learning Engineer Intern (TikTok-Data-Search-Local Service) - 2027 Start (PhD)](https://careers.tiktok.com/position/7668381860191734021/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Machine Learning Engineer Intern (TikTok-Data-Search-Search Quality) - 2027 Start (PhD)](https://careers.tiktok.com/position/7665475888805611781/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Machine Learning Scientist Intern (TikTok-Local Services) - 2027 Start (PhD)](https://careers.tiktok.com/position/7667934169444485429/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Research Scientist Intern (Monetization Technology - Ads Core) - 2027 Start (PhD)](https://careers.tiktok.com/position/7703777085291415813/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Research Scientist Intern (TikTok-Data-Content Intelligence) - 2027 Start (PhD)](https://careers.tiktok.com/position/7662662842545539381/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Research Scientist Intern (TikTok-Data-Search-Visual Search) - 2027 Start (PhD)](https://careers.tiktok.com/position/7667349591727278341/detail)<br><sup>San Jose&emsp;18d</sup>
 
 #### Amazon <sub>2 roles</sub>
 
-- [Data Scientist I 6M Intern](https://www.amazon.jobs/en/jobs/10443572/data-scientist-i-6m-intern)<br><sup>Chennai, India&emsp;PhD or MS&emsp;15d</sup>
+- [Data Scientist I 6M Intern](https://www.amazon.jobs/en/jobs/10443572/data-scientist-i-6m-intern)<br><sup>Chennai, India&emsp;PhD or MS&emsp;16d</sup>
 - [2027 Data Science Internship - United States, PhD or Masters Student](https://www.amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student)<br><sup>Seattle, WA&emsp;PhD or MS&emsp;2mo</sup>
 
 #### Microsoft <sub>3 roles</sub>
 
-- [Data Science - PhD Internship Opportunities](https://apply.careers.microsoft.com/careers/job/1970393557072640)<br><sup>Zürich, Switzerland&emsp;20d</sup>
-- [Data Science: PhD Internship Opportunities - Redmond](https://apply.careers.microsoft.com/careers/job/1970393556982928)<br><sup>Redmond, WA&emsp;34d</sup>
-- [Data Science - Forward Deployed Engineer: PhD Internship Opportunities](https://apply.careers.microsoft.com/careers/job/1970393557040991)<br><sup>Redmond, WA&emsp;50d</sup>
+- [Data Science - PhD Internship Opportunities](https://apply.careers.microsoft.com/careers/job/1970393557072640)<br><sup>Zürich, Switzerland&emsp;21d</sup>
+- [Data Science: PhD Internship Opportunities - Redmond](https://apply.careers.microsoft.com/careers/job/1970393556982928)<br><sup>Redmond, WA&emsp;35d</sup>
+- [Data Science - Forward Deployed Engineer: PhD Internship Opportunities](https://apply.careers.microsoft.com/careers/job/1970393557040991)<br><sup>Redmond, WA&emsp;51d</sup>
 
 #### Google <sub>2 roles</sub>
 
-- [Business Data Scientist Intern, PhD, Summer 2027](https://careers.google.com/jobs/results/134577198026629830-business-data-scientist-intern/)<br><sup>Mountain View, CA; Ann Arbor, MI +29&emsp;22d</sup>
+- [Business Data Scientist Intern, PhD, Summer 2027](https://careers.google.com/jobs/results/134577198026629830-business-data-scientist-intern/)<br><sup>Mountain View, CA; Ann Arbor, MI +29&emsp;23d</sup>
 - [Data Scientist, Research Intern, PhD, Summer 2027](https://careers.google.com/jobs/results/89965613241246406-data-scientist/)<br><sup>Mountain View, CA; Ann Arbor, MI +29&emsp;2mo</sup>
 
 #### Expedia Group
 
-- [Applied Science Intern - PhD - 2027 - London](https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Applied-Science-Intern---PhD---2027---London_R-110737)<br><sup>London, UK; Austin Domain 11 - HomeAway&emsp;49d</sup>
+- [Applied Science Intern - PhD - 2027 - London](https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Applied-Science-Intern---PhD---2027---London_R-110737)<br><sup>London, UK; Austin Domain 11 - HomeAway&emsp;50d</sup>
 
 #### Duolingo
 
-- [Data Scientist, Intern (PhD)](https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002)<br><sup>New York, NY; Pittsburgh, PA&emsp;54d</sup>
+- [Data Scientist, Intern (PhD)](https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002)<br><sup>New York, NY; Pittsburgh, PA&emsp;55d</sup>
 
 #### Roblox
 
@@ -1218,27 +1210,27 @@ Newest first. "PhD or MS" means MS students can apply too; the rest are for PhD 
 
 ### Quantitative Research
 
-<details><summary>23 roles at 11 companies</summary>
+<details><summary>22 roles at 10 companies</summary>
 
 #### IMC
 
-- [2027 IMC PhD Fellowship](https://job-boards.eu.greenhouse.io/imc/jobs/5036172101)<br><sup>Amsterdam, Netherlands; Chicago +4&emsp;8d</sup>
+- [2027 IMC PhD Fellowship](https://job-boards.eu.greenhouse.io/imc/jobs/5036172101)<br><sup>Amsterdam, Netherlands; Chicago +4&emsp;9d</sup>
 
 #### D. E. Shaw
 
-- [Quantitative Researcher, Ph.D. Intern (New York) – Summer 2027](https://www.deshaw.com/careers/Quantitative-Researcher-Ph-D-Intern-New-York-Summer-2027-5891)<br><sup>New York&emsp;17d</sup>
+- [Quantitative Researcher, Ph.D. Intern (New York) – Summer 2027](https://www.deshaw.com/careers/Quantitative-Researcher-Ph-D-Intern-New-York-Summer-2027-5891)<br><sup>New York&emsp;18d</sup>
 
 #### Schonfeld
 
-- [2027 PhD Quantitative Research Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8400915)<br><sup>London, UK&emsp;19d</sup>
+- [2027 PhD Quantitative Research Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8400915)<br><sup>London, UK&emsp;20d</sup>
 
 #### Optiver
 
-- [Expressions of Interest - Quantitative Research Internship, PhD (Summer 2028 -Shanghai)](https://www.optiver.com/join-us/jobs/8901902002/?gh_jid=8901902002)<br><sup>Shanghai, China&emsp;50d</sup>
+- [Expressions of Interest - Quantitative Research Internship, PhD (Summer 2028 -Shanghai)](https://www.optiver.com/join-us/jobs/8901902002/?gh_jid=8901902002)<br><sup>Shanghai, China&emsp;51d</sup>
 
 #### Gravitonresearchcapital
 
-- [Quantitative Researcher PhD - 2027 Internship](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899671002)<br><sup>Amsterdam, Netherlands; London, UK +1&emsp;51d</sup>
+- [Quantitative Researcher PhD - 2027 Internship](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899671002)<br><sup>Amsterdam, Netherlands; London, UK +1&emsp;52d</sup>
 
 #### Susquehanna International Group
 
@@ -1248,16 +1240,12 @@ Newest first. "PhD or MS" means MS students can apply too; the rest are for PhD 
 
 - [Research Intern (London)](https://jobs.ashbyhq.com/voleon/ef2b0892-1772-4240-a535-4043d66d848e/application)<br><sup>London, UK&emsp;2mo</sup>
 
-<details><summary>Posted more than 90 days ago (16)</summary>
+<details><summary>Posted more than 90 days ago (15)</summary>
 
 #### IMC <sub>2 roles</sub>
 
 - [Deep Learning Research Intern - 2027 - Sydney](https://job-boards.eu.greenhouse.io/imc/jobs/4956547101)<br><sup>Sydney, Australia&emsp;3mo</sup>
 - [Deep Learning Research Intern - Summer 2027 - Amsterdam](https://job-boards.eu.greenhouse.io/imc/jobs/4912874101)<br><sup>Amsterdam, Netherlands; New York&emsp;PhD or MS&emsp;5mo</sup>
-
-#### Tower Research Capital
-
-- [Quantitative Research Internship - 6 Months, Central Execution Research](https://www.tower-research.com/open-positions/?gh_jid=8113986)<br><sup>London, UK&emsp;3mo</sup>
 
 #### The Voleon Group
 
@@ -1297,100 +1285,100 @@ Newest first. "PhD or MS" means MS students can apply too; the rest are for PhD 
 
 #### Ericsson
 
-- [Digital Representation Research Intern](https://ericsson.eightfold.ai/careers/job/563121777643549)<br><sup>Santa Clara, CA&emsp;1d</sup>
+- [Digital Representation Research Intern](https://ericsson.eightfold.ai/careers/job/563121777643549)<br><sup>Santa Clara, CA&emsp;2d</sup>
 
 #### Keysight Technologies <sub>4 roles</sub>
 
-- [Machine Learning Engineer - Internship](https://jobs.keysight.com/jobs/60404)<br><sup>Santa Rosa-Bldg 4, CA&emsp;PhD or MS&emsp;5d</sup>
-- [Machine Learning — PhD Intern (Variable Circuit, Place-and-Route, and Layout Representations)](https://jobs.keysight.com/jobs/55050)<br><sup>Spain-Barcelona WTC-Keysight, Spain&emsp;30d</sup>
-- [Machine Learning — PhD Intern (Modeling and Data Analysis)](https://jobs.keysight.com/jobs/54742)<br><sup>Calabasas, CA&emsp;32d</sup>
-- [Machine Learning — PhD Intern (Benchmarking for Inverse Design and Optimization)](https://jobs.keysight.com/jobs/55049)<br><sup>Spain-Barcelona WTC-Keysight, Spain&emsp;33d</sup>
+- [Machine Learning Engineer - Internship](https://jobs.keysight.com/jobs/60404)<br><sup>Santa Rosa-Bldg 4, CA&emsp;PhD or MS&emsp;6d</sup>
+- [Machine Learning — PhD Intern (Variable Circuit, Place-and-Route, and Layout Representations)](https://jobs.keysight.com/jobs/55050)<br><sup>Spain-Barcelona WTC-Keysight, Spain&emsp;31d</sup>
+- [Machine Learning — PhD Intern (Modeling and Data Analysis)](https://jobs.keysight.com/jobs/54742)<br><sup>Calabasas, CA&emsp;33d</sup>
+- [Machine Learning — PhD Intern (Benchmarking for Inverse Design and Optimization)](https://jobs.keysight.com/jobs/55049)<br><sup>Spain-Barcelona WTC-Keysight, Spain&emsp;34d</sup>
 
 #### GE Aerospace
 
-- [GE Aerospace Research - 2027 Internship: Enterprise Optimization](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---2027-Internship--Enterprise-Optimization_R5044005-1)<br><sup>Niskayuna&emsp;8d</sup>
+- [GE Aerospace Research - 2027 Internship: Enterprise Optimization](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---2027-Internship--Enterprise-Optimization_R5044005-1)<br><sup>Niskayuna&emsp;9d</sup>
 
 #### Netflix
 
-- [Machine Learning/AI Scientist Intern (PhD), Summer 2027](https://explore.jobs.netflix.net/careers/job/790319819645)<br><sup>Los Gatos, CA; Los Angeles, CA +1&emsp;9d</sup>
+- [Machine Learning/AI Scientist Intern (PhD), Summer 2027](https://explore.jobs.netflix.net/careers/job/790319819645)<br><sup>Los Gatos, CA; Los Angeles, CA +1&emsp;10d</sup>
 
 #### Prior Labs
 
-- [Research Scientist Intern (PhD) - Cohort '27](https://jobs.ashbyhq.com/prior-labs/4c1e34d6-b5b9-4b17-94a0-22dc838af20f/application)<br><sup>Berlin, Germany&emsp;15d</sup>
+- [Research Scientist Intern (PhD) - Cohort '27](https://jobs.ashbyhq.com/prior-labs/4c1e34d6-b5b9-4b17-94a0-22dc838af20f/application)<br><sup>Berlin, Germany&emsp;16d</sup>
 
 #### TikTok <sub>6 roles</sub>
 
-- [Machine Learning Engineer (Content Understanding) Intern, (TikTok Live Foundation Sydney) - 2027 start (PhD)](https://careers.tiktok.com/position/7660367431023102213/detail)<br><sup>Sydney, Australia&emsp;17d</sup>
-- [Machine Learning Engineer Intern (E-Commerce Governance) - 2027 Start (PhD)](https://careers.tiktok.com/position/7694045969156426037/detail)<br><sup>San Jose&emsp;17d</sup>
-- [Machine Learning Engineer Intern (E-Commerce Governance)- 2027 Start (PhD)](https://careers.tiktok.com/position/7674029136531015941/detail)<br><sup>Seattle&emsp;17d</sup>
-- [Machine Learning Engineer Intern (Global E-Commerce, Platform Governance) - 2027 Start (PhD)](https://careers.tiktok.com/position/7666294185007925557/detail)<br><sup>Singapore&emsp;17d</sup>
-- [Machine Learning Engineer Intern (Trust & Safety) - 2026 Start (PhD)](https://careers.tiktok.com/position/7533150108277623048/detail)<br><sup>Singapore&emsp;17d</sup>
-- [Machine Learning Engineer Intern, Trust and Safety Engineering - 2027 Start (PhD)](https://careers.tiktok.com/position/7613562053996005637/detail)<br><sup>Sydney, Australia&emsp;17d</sup>
+- [Machine Learning Engineer (Content Understanding) Intern, (TikTok Live Foundation Sydney) - 2027 start (PhD)](https://careers.tiktok.com/position/7660367431023102213/detail)<br><sup>Sydney, Australia&emsp;18d</sup>
+- [Machine Learning Engineer Intern (E-Commerce Governance) - 2027 Start (PhD)](https://careers.tiktok.com/position/7694045969156426037/detail)<br><sup>San Jose&emsp;18d</sup>
+- [Machine Learning Engineer Intern (E-Commerce Governance)- 2027 Start (PhD)](https://careers.tiktok.com/position/7674029136531015941/detail)<br><sup>Seattle&emsp;18d</sup>
+- [Machine Learning Engineer Intern (Global E-Commerce, Platform Governance) - 2027 Start (PhD)](https://careers.tiktok.com/position/7666294185007925557/detail)<br><sup>Singapore&emsp;18d</sup>
+- [Machine Learning Engineer Intern (Trust & Safety) - 2026 Start (PhD)](https://careers.tiktok.com/position/7533150108277623048/detail)<br><sup>Singapore&emsp;18d</sup>
+- [Machine Learning Engineer Intern, Trust and Safety Engineering - 2027 Start (PhD)](https://careers.tiktok.com/position/7613562053996005637/detail)<br><sup>Sydney, Australia&emsp;18d</sup>
 
 #### Microsoft <sub>3 roles</sub>
 
-- [Research Intern - AI Software Systems](https://apply.careers.microsoft.com/careers/job/1970393557075527)<br><sup>Redmond, WA&emsp;20d</sup>
-- [Microsoft Research Cambridge Internship Program - Machine Intelligence](https://apply.careers.microsoft.com/careers/job/1970393557050083)<br><sup>Cambridge, UK&emsp;41d</sup>
-- [Research Intern - Efficient AI Software Systems](https://apply.careers.microsoft.com/careers/job/1970393557041731)<br><sup>Redmond, WA&emsp;54d</sup>
+- [Research Intern - AI Software Systems](https://apply.careers.microsoft.com/careers/job/1970393557075527)<br><sup>Redmond, WA&emsp;21d</sup>
+- [Microsoft Research Cambridge Internship Program - Machine Intelligence](https://apply.careers.microsoft.com/careers/job/1970393557050083)<br><sup>Cambridge, UK&emsp;42d</sup>
+- [Research Intern - Efficient AI Software Systems](https://apply.careers.microsoft.com/careers/job/1970393557041731)<br><sup>Redmond, WA&emsp;55d</sup>
 
 #### Texas Instruments
 
-- [Synthetic Data for Edge AI System Engineer Intern](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/25016339)<br><sup>Dallas, TX&emsp;20d</sup>
+- [Synthetic Data for Edge AI System Engineer Intern](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/25016339)<br><sup>Dallas, TX&emsp;21d</sup>
 
 #### Careers Peraton
 
-- [Summer 2027 Cyber Research Intern](https://careers-peraton.icims.com/jobs/170120/summer-2027-cyber-research-intern/job)<br><sup>Silver Spring, MD; Basking Ridge, NJ +2&emsp;PhD or MS&emsp;21d</sup>
+- [Summer 2027 Cyber Research Intern](https://careers-peraton.icims.com/jobs/170120/summer-2027-cyber-research-intern/job)<br><sup>Silver Spring, MD; Basking Ridge, NJ +2&emsp;PhD or MS&emsp;22d</sup>
 
 #### Socket
 
-- [Research Intern](https://jobs.ashbyhq.com/socket/7b97ecb2-2fc6-4895-b8d9-7ce4174322e2/application)<br><sup>United States&emsp;21d</sup>
+- [Research Intern](https://jobs.ashbyhq.com/socket/7b97ecb2-2fc6-4895-b8d9-7ce4174322e2/application)<br><sup>United States&emsp;22d</sup>
 
 #### Toyota Research Institute <sub>3 roles</sub>
 
-- [Future Product Innovation Research Intern, Computational Cognitive Science](https://jobs.lever.co/tri/0d74ff26-05cc-4616-bda0-97d821c9452b/apply)<br><sup>Los Altos, CA&emsp;21d</sup>
-- [Future Product Innovation Research Intern, Human Computer Interaction](https://jobs.lever.co/tri/e01def2d-0ee0-4f24-bf38-0b52a8047ea7/apply)<br><sup>Los Altos, CA&emsp;27d</sup>
-- [Future Product Innovation Research Intern, Human-AI Computational Design](https://jobs.lever.co/tri/ad346610-e4a6-4cd2-a357-11d731b136a2/apply)<br><sup>Los Altos, CA&emsp;27d</sup>
+- [Future Product Innovation Research Intern, Computational Cognitive Science](https://jobs.lever.co/tri/0d74ff26-05cc-4616-bda0-97d821c9452b/apply)<br><sup>Los Altos, CA&emsp;22d</sup>
+- [Future Product Innovation Research Intern, Human Computer Interaction](https://jobs.lever.co/tri/e01def2d-0ee0-4f24-bf38-0b52a8047ea7/apply)<br><sup>Los Altos, CA&emsp;28d</sup>
+- [Future Product Innovation Research Intern, Human-AI Computational Design](https://jobs.lever.co/tri/ad346610-e4a6-4cd2-a357-11d731b136a2/apply)<br><sup>Los Altos, CA&emsp;28d</sup>
 
 #### Horizon3
 
-- [Research Intern, Adversarial Intelligence](https://jobs.ashbyhq.com/horizon3ai/818f854b-f212-4817-8227-3b9e654d39a2/application)<br><sup>Chicago, IL&emsp;PhD or MS&emsp;25d</sup>
+- [Research Intern, Adversarial Intelligence](https://jobs.ashbyhq.com/horizon3ai/818f854b-f212-4817-8227-3b9e654d39a2/application)<br><sup>Chicago, IL&emsp;PhD or MS&emsp;26d</sup>
 
 #### Arm
 
-- [Intern, Research Scientist, AI](https://careers.arm.com/job/seattle/intern-research-scientist-ai/33099/103208989872)<br><sup>Seattle, WA&emsp;27d</sup>
+- [Intern, Research Scientist, AI](https://careers.arm.com/job/seattle/intern-research-scientist-ai/33099/103208989872)<br><sup>Seattle, WA&emsp;28d</sup>
 
 #### Analog Devices
 
-- [Advanced Algorithms Research Intern](https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Boston/Advanced-Algorithms-Research-Intern_R268506)<br><sup>Boston, MA&emsp;30d</sup>
+- [Advanced Algorithms Research Intern](https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Boston/Advanced-Algorithms-Research-Intern_R268506)<br><sup>Boston, MA&emsp;31d</sup>
 
 #### KLA
 
-- [Advanced Algorithm Intern](https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Advanced-Algorithm-Intern_2641569-1)<br><sup>Milpitas, CA&emsp;30d</sup>
+- [Advanced Algorithm Intern](https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Advanced-Algorithm-Intern_2641569-1)<br><sup>Milpitas, CA&emsp;31d</sup>
 
 #### PayPal
 
-- [Machine Learning Engineer PhD Intern - Summer 2027](https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-PhD-Intern---Summer-2027_R0138579)<br><sup>San Jose, CA&emsp;34d</sup>
+- [Machine Learning Engineer PhD Intern - Summer 2027](https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-PhD-Intern---Summer-2027_R0138579)<br><sup>San Jose, CA&emsp;35d</sup>
 
 #### Hewlett Packard Enterprise <sub>2 roles</sub>
 
-- [Research/PhD](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bengaluru-Karntaka-India/Research-PhD_1191423)<br><sup>Bengaluru, India&emsp;40d</sup>
+- [Research/PhD](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bengaluru-Karntaka-India/Research-PhD_1191423)<br><sup>Bengaluru, India&emsp;41d</sup>
 - [PhD Research Intern](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/PhD-Research-Intern_1213426)<br><sup>Milpitas, CA&emsp;2mo</sup>
 
 #### Deutsche Bank
 
-- [PhD・修士課程候補者向け短期有期契約 / Short-Term Fixed-Term Opportunity for PhD](https://db.wd3.myworkdayjobs.com/dbwebsite/job/Japan-Tokyo-Azabudai-Hills-Mori-JP-Tower/PhD----Short-Term-Fixed-Term-Opportunity-for-PhD_R0453965)<br><sup>Azabudai Hills Mori JP Tower, Japan&emsp;PhD or MS&emsp;41d</sup>
+- [PhD・修士課程候補者向け短期有期契約 / Short-Term Fixed-Term Opportunity for PhD](https://db.wd3.myworkdayjobs.com/dbwebsite/job/Japan-Tokyo-Azabudai-Hills-Mori-JP-Tower/PhD----Short-Term-Fixed-Term-Opportunity-for-PhD_R0453965)<br><sup>Azabudai Hills Mori JP Tower, Japan&emsp;PhD or MS&emsp;42d</sup>
 
 #### Adobe
 
-- [2027 Intern - Applied and Research Scientist/Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Applied-and-Research-Scientist-Engineer_R172064)<br><sup>San Jose, CA; College Park, MD +1&emsp;PhD or MS&emsp;50d</sup>
+- [2027 Intern - Applied and Research Scientist/Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Applied-and-Research-Scientist-Engineer_R172064)<br><sup>San Jose, CA; College Park, MD +1&emsp;PhD or MS&emsp;51d</sup>
 
 #### Zillow
 
-- [Applied Scientist (Economics) Intern](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/Seattle-WA-2nd-Ave/Applied-Scientist--Economics--Intern_P751642-1)<br><sup>Seattle, WA&emsp;PhD or MS&emsp;50d</sup>
+- [Applied Scientist (Economics) Intern](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/Seattle-WA-2nd-Ave/Applied-Scientist--Economics--Intern_P751642-1)<br><sup>Seattle, WA&emsp;PhD or MS&emsp;51d</sup>
 
 #### General Motors
 
-- [2027 Summer Intern - Research and Development - AI/Machine Learning](https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Mountain-View-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---AI-Machine-Learning_JR-202621620)<br><sup>Mountain View, CA&emsp;58d</sup>
+- [2027 Summer Intern - Research and Development - AI/Machine Learning](https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Mountain-View-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---AI-Machine-Learning_JR-202621620)<br><sup>Mountain View, CA&emsp;59d</sup>
 
 #### Intel
 
@@ -1462,42 +1450,45 @@ Newest first. "PhD or MS" means MS students can apply too; the rest are for PhD 
 
 ## Internships posted by research teams
 
-In the last 30 days, members of hiring teams announced 119 research internships on X and LinkedIn that are not in the career-page list above. The most recent are below. [View the original posts and their authors on CookLLM](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts) (jobs membership).
+In the last 30 days, members of hiring teams announced 120 research internships on X and LinkedIn that are not in the career-page list above. The most recent are below. [View the original posts and their authors on CookLLM](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts) (jobs membership).
+
+#### Amazon <sub>2 roles</sub>
+
+- [PhD intern](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts-row)<br><sup>LinkedIn&emsp;today</sup>
+- [PhD Applied Scientist Intern](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts-row)<br><sup>Bellevue, WA&emsp;LinkedIn&emsp;1d</sup>
+
+#### Meta <sub>2 roles</sub>
+
+- [PhD Research Scientist Intern](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts-row)<br><sup>LinkedIn (2 posts)&emsp;1d</sup>
+- [PhD intern](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts-row)<br><sup>LinkedIn&emsp;3d</sup>
+
+#### Meta Superintelligence Labs
+
+- [PhD Research Scientist Intern](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts-row)<br><sup>X&emsp;1d</sup>
 
 #### AMD
 
-- [Intern, AI Engineer (Life Sciences) / Research Engineer](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts-row)<br><sup>Helsinki, Finland&emsp;LinkedIn&emsp;1d</sup>
+- [Intern, AI Engineer (Life Sciences) / Research Engineer](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts-row)<br><sup>Helsinki, Finland&emsp;LinkedIn&emsp;2d</sup>
 
-#### Apple <sub>4 roles</sub>
+#### Apple
 
-- [Machine Learning and Artificial Intelligence PhD Internships](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts-row)<br><sup>LinkedIn, X&emsp;1d</sup>
-- [(PhD) intern](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts-row)<br><sup>X&emsp;4d</sup>
-- [Machine Learning Research Intern (PhD) - Science of Training](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts-row)<br><sup>Cambridge, UK&emsp;X (3 posts)&emsp;4d</sup>
-- [PhD research intern](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts-row)<br><sup>Cambridge, UK&emsp;LinkedIn&emsp;4d</sup>
+- [Machine Learning and Artificial Intelligence PhD Internships](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts-row)<br><sup>LinkedIn, X&emsp;2d</sup>
 
 #### Google
 
-- [Research Intern, PhD / Student Researcher, PhD / Student Researcher - BS/MS](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts-row)<br><sup>North America&emsp;LinkedIn&emsp;1d</sup>
+- [Research Intern, PhD / Student Researcher, PhD / Student Researcher - BS/MS](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts-row)<br><sup>North America&emsp;LinkedIn&emsp;2d</sup>
 
 #### Siemens
 
-- [PhD research intern](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts-row)<br><sup>LinkedIn&emsp;1d</sup>
-
-#### Meta
-
-- [PhD intern](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts-row)<br><sup>LinkedIn&emsp;2d</sup>
+- [PhD research intern](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts-row)<br><sup>LinkedIn&emsp;2d</sup>
 
 #### Microsoft
 
-- [PhD research intern / Applied Scientist](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts-row)<br><sup>United States; Cambridge +1&emsp;LinkedIn&emsp;3d</sup>
-
-#### Sarvam AI
-
-- [Data Scientist Intern](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts-row)<br><sup>X&emsp;5d</sup>
+- [PhD research intern / Applied Scientist](https://cookllm.com/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=direct-posts-row)<br><sup>United States; Cambridge +1&emsp;LinkedIn&emsp;4d</sup>
 
 ## How this list is made
 
-- **Sources.** We track 5,548 companies; the ones listed here have at least one open PhD internship today.
+- **Sources.** We track 5,586 companies; the ones listed here have at least one open PhD internship today.
 - **What counts.** A role is listed when it is an internship and the posting says a PhD is required or preferred. If you spot a misclassified role, see [Corrections](#corrections).
 - **Freshness.** A role drops off when the company closes the posting.
 - **Hiring posts.** The posts listed here come from people on the hiring team. Posts from staffing agencies are left out.

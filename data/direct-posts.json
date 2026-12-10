@@ -1,10 +1,52 @@
 {
- "updated": "2026-12-09T02:17:00+00:00",
- "snapshot": "2026-12-09T00:21:32.635Z",
+ "updated": "2026-12-10T02:17:00+00:00",
+ "snapshot": "2026-12-10T00:21:58.536Z",
  "days": 30,
- "count": 119,
- "companies": 31,
+ "count": 120,
+ "companies": 32,
  "latest": [
+  {
+   "company": "Amazon",
+   "title": "PhD intern",
+   "locations": [],
+   "posted": "2026-12-10",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
+  {
+   "company": "Meta Superintelligence Labs",
+   "title": "PhD Research Scientist Intern",
+   "locations": [],
+   "posted": "2026-12-09",
+   "platforms": [
+    "X"
+   ],
+   "posts": 1
+  },
+  {
+   "company": "Meta",
+   "title": "PhD Research Scientist Intern",
+   "locations": [],
+   "posted": "2026-12-09",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 2
+  },
+  {
+   "company": "Amazon",
+   "title": "PhD Applied Scientist Intern",
+   "locations": [
+    "Bellevue, WA"
+   ],
+   "posted": "2026-12-09",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
   {
    "company": "Apple",
    "title": "Machine Learning and Artificial Intelligence PhD Internships",
@@ -71,50 +113,6 @@
    "posted": "2026-12-06",
    "platforms": [
     "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Apple",
-   "title": "(PhD) intern",
-   "locations": [],
-   "posted": "2026-12-05",
-   "platforms": [
-    "X"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Apple",
-   "title": "Machine Learning Research Intern (PhD) - Science of Training",
-   "locations": [
-    "Cambridge, UK"
-   ],
-   "posted": "2026-12-05",
-   "platforms": [
-    "X"
-   ],
-   "posts": 3
-  },
-  {
-   "company": "Apple",
-   "title": "PhD research intern",
-   "locations": [
-    "Cambridge, UK"
-   ],
-   "posted": "2026-12-05",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Sarvam AI",
-   "title": "Data Scientist Intern",
-   "locations": [],
-   "posted": "2026-12-04",
-   "platforms": [
-    "X"
    ],
    "posts": 1
   }
