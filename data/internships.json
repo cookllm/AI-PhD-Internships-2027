@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-10T02:17:00+00:00",
- "snapshot": "2026-12-10T00:21:58.536Z",
+ "updated": "2026-12-11T02:17:00+00:00",
+ "snapshot": "2026-12-11T01:18:40.499Z",
  "roles": [
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-11",
+   "section": "robotics",
+   "directions": [
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8471060"
+  },
+  {
+   "company": "AstraZeneca",
+   "title": "Process Development AI & Data Science Engineering Intern",
+   "locations": [
+    "US – Santa Monica Colorado Avenue – CA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-10",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://astrazeneca.wd3.myworkdayjobs.com/careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331"
+  },
   {
    "company": "Bayesianhealth",
    "title": "Data Science Intern",
@@ -28,6 +57,49 @@
    "section": "systems",
    "directions": [],
    "apply": "https://jobs.ashbyhq.com/cerebras/fa3909e6-fae5-4c10-a7c1-2d0a02f7db75/application"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - AI for Biology and Translation (AIBT)",
+   "locations": [
+    "South San Francisco"
+   ],
+   "phd": "required",
+   "posted": "2026-12-10",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-131178"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - Clinical AI | AI for Biology & Translation (AIBT)",
+   "locations": [
+    "South San Francisco"
+   ],
+   "phd": "required",
+   "posted": "2026-12-10",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-AI---AI-for-Biology---Translation--AIBT-_202612-131156"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - Computational Biology and Medicine / AI for Drug Response Modeling",
+   "locations": [
+    "South San Francisco"
+   ],
+   "phd": "required",
+   "posted": "2026-12-10",
+   "section": "science",
+   "directions": [
+    "vision",
+    "science"
+   ],
+   "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology-and-Medicine---AI-for-Drug-Response-Modeling_202612-131035"
   },
   {
    "company": "Goaly",
@@ -97,6 +169,18 @@
     "driving"
    ],
    "apply": "https://careers.withwaymo.com/jobs?gh_jid=8458009"
+  },
+  {
+   "company": "KLA",
+   "title": "AI/ML Engineering Intern – Model Evaluation, Scalability & Agentic AI",
+   "locations": [
+    "Milpitas, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-07",
+   "section": "other",
+   "directions": [],
+   "apply": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1"
   },
   {
    "company": "Preference Model",
@@ -435,23 +519,6 @@
    "apply": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---2027-Internship--Enterprise-Optimization_R5044005-1"
   },
   {
-   "company": "IMC",
-   "title": "2027 IMC PhD Fellowship",
-   "locations": [
-    "Amsterdam, Netherlands",
-    "Chicago",
-    "Hong Kong",
-    "London, UK",
-    "New York",
-    "Sydney, Australia"
-   ],
-   "phd": "required",
-   "posted": "2026-12-01",
-   "section": "quant",
-   "directions": [],
-   "apply": "https://job-boards.eu.greenhouse.io/imc/jobs/5036172101"
-  },
-  {
    "company": "Microsoft",
    "title": "AI for Science Internship - AI for biomolecular modelling and simulation",
    "locations": [
@@ -625,6 +692,23 @@
    "section": "data",
    "directions": [],
    "apply": "https://capitalone.wd12.myworkdayjobs.com/capital_one/job/McLean-VA/Current-PhD---Data-Science-Internship---Summer-2027_R244287-1"
+  },
+  {
+   "company": "IMC",
+   "title": "2027 IMC PhD Fellowship",
+   "locations": [
+    "Amsterdam, Netherlands",
+    "Chicago",
+    "Hong Kong",
+    "London, UK",
+    "New York",
+    "Sydney, Australia"
+   ],
+   "phd": "required",
+   "posted": "2026-11-30",
+   "section": "quant",
+   "directions": [],
+   "apply": "https://job-boards.eu.greenhouse.io/imc/jobs/5036172101"
   },
   {
    "company": "Netflix",
@@ -803,33 +887,6 @@
    "apply": "https://apply.careers.microsoft.com/careers/job/1970393557079428"
   },
   {
-   "company": "Mistral AI",
-   "title": "AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD)",
-   "locations": [
-    "Paris, France"
-   ],
-   "phd": "preferred",
-   "posted": "2026-11-25",
-   "section": "llm",
-   "directions": [
-    "llm",
-    "rl"
-   ],
-   "apply": "https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b/application"
-  },
-  {
-   "company": "Mistral AI",
-   "title": "AI Scientist - Physics Models (Internship, Masters or Phd)",
-   "locations": [
-    "Paris, France"
-   ],
-   "phd": "preferred",
-   "posted": "2026-11-25",
-   "section": "science",
-   "directions": [],
-   "apply": "https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2/application"
-  },
-  {
    "company": "Samsung Semiconductor",
    "title": "Intern, LLM Inference Acceleration Architecture (MoE & Attention–FFN Disaggregation)",
    "locations": [
@@ -854,6 +911,33 @@
    "section": "data",
    "directions": [],
    "apply": "https://www.amazon.jobs/en/jobs/10443572/data-scientist-i-6m-intern"
+  },
+  {
+   "company": "Mistral AI",
+   "title": "AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD)",
+   "locations": [
+    "Paris, France"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-24",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "rl"
+   ],
+   "apply": "https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b/application"
+  },
+  {
+   "company": "Mistral AI",
+   "title": "AI Scientist - Physics Models (Internship, Masters or Phd)",
+   "locations": [
+    "Paris, France"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-24",
+   "section": "science",
+   "directions": [],
+   "apply": "https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2/application"
   },
   {
    "company": "Prior Labs",
@@ -900,7 +984,8 @@
    "company": "Genentech",
    "title": "2027 Summer Intern - AI for Drug Discovery",
    "locations": [
-    "South San Francisco"
+    "South San Francisco",
+    "New York City"
    ],
    "phd": "required",
    "posted": "2026-11-23",
@@ -2775,21 +2860,6 @@
    "apply": "https://hr.163.com/position/detail?id=79144"
   },
   {
-   "company": "Ai2",
-   "title": "Research Internship, AI for Neuroscience",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "phd": "required",
-   "posted": "2026-11-14",
-   "section": "science",
-   "directions": [
-    "llm",
-    "science"
-   ],
-   "apply": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8293636"
-  },
-  {
    "company": "Horizon3",
    "title": "Research Intern, Adversarial Intelligence",
    "locations": [
@@ -3171,7 +3241,7 @@
     "杭州市, China"
    ],
    "phd": "preferred",
-   "posted": "2026-11-09",
+   "posted": "2026-11-08",
    "section": "llm",
    "directions": [
     "llm",
@@ -3376,6 +3446,18 @@
     "rl"
    ],
    "apply": "https://jobs.ashbyhq.com/trajectory/a3fd075c-2480-4567-9bec-e587f2208ac8/application"
+  },
+  {
+   "company": "Amazon",
+   "title": "2027 Applied Scientist Intern, PhD Student Science Recruiting",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-11-05",
+   "section": "other",
+   "directions": [],
+   "apply": "https://www.amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting"
   },
   {
    "company": "Microsoft",
@@ -3652,20 +3734,6 @@
   },
   {
    "company": "Microsoft",
-   "title": "Applied Science: PhD Internship Opportunities, Turing",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-30",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557050154"
-  },
-  {
-   "company": "Microsoft",
    "title": "Cambridge Internship Program Azure Research, Security and Privacy",
    "locations": [
     "Cambridge, UK"
@@ -3780,6 +3848,20 @@
    "section": "vision",
    "directions": [],
    "apply": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Image-Processing-Intern_2642159"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Applied Science: PhD Internship Opportunities, Turing",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-10-29",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557050154"
   },
   {
    "company": "Microsoft",
@@ -4327,21 +4409,6 @@
    "apply": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8293641"
   },
   {
-   "company": "Google",
-   "title": "Part-Time Research Scientist PhD Intern, 2027",
-   "locations": [
-    "Tel Aviv, Israel",
-    "Haifa, Israel"
-   ],
-   "phd": "required",
-   "posted": "2026-10-20",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://careers.google.com/jobs/results/88486192428786374-parttime-research-scientist-phd-intern/"
-  },
-  {
    "company": "Graphcore",
    "title": "AI Technology PhD Research Internship",
    "locations": [
@@ -4550,6 +4617,21 @@
     "driving"
    ],
    "apply": "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI_JR-202622143"
+  },
+  {
+   "company": "Google",
+   "title": "Part-Time Research Scientist PhD Intern, 2027",
+   "locations": [
+    "Tel Aviv, Israel",
+    "Haifa, Israel"
+   ],
+   "phd": "required",
+   "posted": "2026-10-19",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://careers.google.com/jobs/results/88486192428786374-parttime-research-scientist-phd-intern/"
   },
   {
    "company": "Google",
@@ -5459,7 +5541,7 @@
    "posted": "2026-10-03",
    "section": "other",
    "directions": [],
-   "apply": "https://careers.lamresearch.com/careers/job/1099556323254"
+   "apply": "https://careers.lamresearch.com/careers/job/1099556323257"
   },
   {
    "company": "Susquehanna International Group",
@@ -5770,21 +5852,6 @@
    "section": "vision",
    "directions": [],
    "apply": "https://intel.wd1.myworkdayjobs.com/external/job/Virtual-US/Research-Scientist-Intern---Graphics--ML_JR0287525"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Planner Machine Learning",
-   "locations": [
-    "San Francisco, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-09-30",
-   "section": "robotics",
-   "directions": [
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8234876"
   },
   {
    "company": "Lyft",
@@ -6312,6 +6379,22 @@
    "apply": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
   },
   {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-09-15",
+   "section": "robotics",
+   "directions": [
+    "robotics",
+    "driving",
+    "safety"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8197899"
+  },
+  {
    "company": "Google",
    "title": "Data Scientist, Research Intern, PhD, Summer 2027",
    "locations": [
@@ -6348,7 +6431,7 @@
     "Washington D.C, DC"
    ],
    "phd": "required",
-   "posted": "2026-09-15",
+   "posted": "2026-09-14",
    "section": "data",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/89965613241246406-data-scientist/"
@@ -6386,7 +6469,7 @@
     "Toronto, Canada"
    ],
    "phd": "preferred",
-   "posted": "2026-09-15",
+   "posted": "2026-09-14",
    "section": "other",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/131518356678156998-student-researcher/"
@@ -6422,26 +6505,10 @@
     "Washington D.C, DC"
    ],
    "phd": "required",
-   "posted": "2026-09-15",
+   "posted": "2026-09-14",
    "section": "other",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/134313315235963590-student-researcher/"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-09-15",
-   "section": "robotics",
-   "directions": [
-    "robotics",
-    "driving",
-    "safety"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8197899"
   },
   {
    "company": "DiDi Labs",
@@ -6676,21 +6743,6 @@
    "apply": "https://jobs.ashbyhq.com/pluralis-research/c8f78978-a693-4863-bcc0-66af5c3fd0be/application"
   },
   {
-   "company": "Build AI",
-   "title": "Research Intern",
-   "locations": [
-    "San Francisco"
-   ],
-   "phd": "preferred",
-   "posted": "2026-08-31",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "robotics"
-   ],
-   "apply": "https://jobs.ashbyhq.com/build-ai/14e404c4-e189-4e49-9ef7-238da9655caf/application"
-  },
-  {
    "company": "GE HealthCare",
    "title": "Research Intern - AI",
    "locations": [
@@ -6708,6 +6760,21 @@
     "science"
    ],
    "apply": "https://gehc.wd5.myworkdayjobs.com/gehc_externalsite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Research-Intern---AI_R4043882-1"
+  },
+  {
+   "company": "Build AI",
+   "title": "Research Intern",
+   "locations": [
+    "San Francisco"
+   ],
+   "phd": "preferred",
+   "posted": "2026-08-30",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics"
+   ],
+   "apply": "https://jobs.ashbyhq.com/build-ai/14e404c4-e189-4e49-9ef7-238da9655caf/application"
   },
   {
    "company": "Xaira Therapeutics",
@@ -7809,7 +7876,7 @@
     "San Francisco"
    ],
    "phd": "preferred",
-   "posted": "2025-08-23",
+   "posted": "2025-08-22",
    "section": "llm",
    "directions": [
     "llm"
@@ -7950,7 +8017,7 @@
     "Edinburgh, UK"
    ],
    "phd": "preferred",
-   "posted": "2023-03-10",
+   "posted": "2023-03-09",
    "section": "systems",
    "directions": [],
    "apply": "https://huaweiuk.teamtailor.com/jobs/2543822-systems-infrastructure-research-internship"

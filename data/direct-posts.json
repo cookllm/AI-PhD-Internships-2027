@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-10T02:17:00+00:00",
- "snapshot": "2026-12-10T00:21:58.536Z",
+ "updated": "2026-12-11T02:17:00+00:00",
+ "snapshot": "2026-12-11T01:18:40.499Z",
  "days": 30,
- "count": 120,
- "companies": 32,
+ "count": 113,
+ "companies": 30,
  "latest": [
+  {
+   "company": "Microsoft",
+   "title": "Research Intern",
+   "locations": [
+    "Cambridge, UK"
+   ],
+   "posted": "2026-12-10",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 3
+  },
   {
    "company": "Amazon",
    "title": "PhD intern",
@@ -97,20 +109,6 @@
    "title": "PhD intern",
    "locations": [],
    "posted": "2026-12-07",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Microsoft",
-   "title": "PhD research intern / Applied Scientist",
-   "locations": [
-    "United States",
-    "Cambridge",
-    "London, UK"
-   ],
-   "posted": "2026-12-06",
    "platforms": [
     "LinkedIn"
    ],
