@@ -1,7 +1,143 @@
 {
- "updated": "2026-12-11T02:17:00+00:00",
- "snapshot": "2026-12-11T01:18:40.499Z",
+ "updated": "2026-12-12T02:17:00+00:00",
+ "snapshot": "2026-12-12T01:18:06.042Z",
  "roles": [
+  {
+   "company": "Cssmerge",
+   "title": "AI Research Intern (PhD)",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-12",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "rl",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://job-boards.greenhouse.io/cssmerge/jobs/8982022002"
+  },
+  {
+   "company": "Toyota Research Institute",
+   "title": "Human-Centered AI Research Intern, Human Computer Interaction",
+   "locations": [
+    "Los Altos, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-12",
+   "section": "other",
+   "directions": [],
+   "apply": "https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e/apply"
+  },
+  {
+   "company": "Truveta",
+   "title": "ML PhD Intern - LLMs & Generative AI",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-12",
+   "section": "science",
+   "directions": [
+    "llm",
+    "science"
+   ],
+   "apply": "https://job-boards.greenhouse.io/truveta/jobs/6290567004"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - AIBT",
+   "locations": [
+    "South San Francisco"
+   ],
+   "phd": "required",
+   "posted": "2026-12-11",
+   "section": "science",
+   "directions": [
+    "llm",
+    "science"
+   ],
+   "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT_202612-131320"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - CS-CoE CBM-Ophthamology",
+   "locations": [
+    "South San Francisco"
+   ],
+   "phd": "required",
+   "posted": "2026-12-11",
+   "section": "science",
+   "directions": [
+    "vision",
+    "science"
+   ],
+   "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---CS-CoE-CBM-Ophthamology_202612-131033-1"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - Generative AI & Scientific Reasoning | AI for Biology Translation (AIBT)",
+   "locations": [
+    "South San Francisco"
+   ],
+   "phd": "required",
+   "posted": "2026-12-11",
+   "section": "science",
+   "directions": [
+    "llm",
+    "rl",
+    "science"
+   ],
+   "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Generative-AI---Scientific-Reasoning---AI-for-Biology-Translation--AIBT-_202612-131185"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer and Fall Intern - Scientific Reasoning & Agents, Prescient Design",
+   "locations": [
+    "South San Francisco"
+   ],
+   "phd": "required",
+   "posted": "2026-12-11",
+   "section": "science",
+   "directions": [
+    "llm",
+    "rl",
+    "science"
+   ],
+   "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-and-Fall-Intern---Scientific-Reasoning---Agents--Prescient-Design_202612-131027"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
+   "locations": [
+    "Mountain View, CA",
+    "Redmond, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-11",
+   "section": "systems",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557132582"
+  },
+  {
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern (TikTok Eng - Privacy and Security) - 2027 Start (PhD)",
+   "locations": [
+    "San Jose"
+   ],
+   "phd": "required",
+   "posted": "2026-12-11",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "safety"
+   ],
+   "apply": "https://careers.tiktok.com/position/7717553051272661253/detail"
+  },
   {
    "company": "Waymo",
    "title": "2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation",
@@ -21,7 +157,8 @@
    "company": "AstraZeneca",
    "title": "Process Development AI & Data Science Engineering Intern",
    "locations": [
-    "US – Santa Monica Colorado Avenue – CA"
+    "US – Santa Monica Colorado Avenue – CA",
+    "Santa Monica, CA"
    ],
    "phd": "required",
    "posted": "2026-12-10",
@@ -74,6 +211,22 @@
   },
   {
    "company": "Genentech",
+   "title": "2027 Summer Intern - Agentic AI | AI for Drug Discovery",
+   "locations": [
+    "New York"
+   ],
+   "phd": "required",
+   "posted": "2026-12-10",
+   "section": "science",
+   "directions": [
+    "llm",
+    "rl",
+    "science"
+   ],
+   "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/New-York/XMLNAME-2027-Summer-Intern---Agentic-AI---AI-for-Drug-Discovery_202612-131324"
+  },
+  {
+   "company": "Genentech",
    "title": "2027 Summer Intern - Clinical AI | AI for Biology & Translation (AIBT)",
    "locations": [
     "South San Francisco"
@@ -100,6 +253,20 @@
     "science"
    ],
    "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology-and-Medicine---AI-for-Drug-Response-Modeling_202612-131035"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern – Perturb-seq & Statistical Modeling (AIBT)",
+   "locations": [
+    "South San Francisco"
+   ],
+   "phd": "required",
+   "posted": "2026-12-10",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Perturb-seq---Statistical-Modeling--AIBT-_202612-131159"
   },
   {
    "company": "Goaly",
@@ -4160,23 +4327,6 @@
    "apply": "https://careers-cotiviti.icims.com/jobs/19531/intern-ai-engineer%2c-early-career-%e2%80%93-llm-context-%26-data-layer-%28healthcare%29/job"
   },
   {
-   "company": "Cssmerge",
-   "title": "AI Research Intern (PhD)",
-   "locations": [
-    "San Francisco, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-23",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "rl",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://job-boards.greenhouse.io/cssmerge/jobs/8909115002"
-  },
-  {
    "company": "Intel",
    "title": "AI Hardware Engineering Intern",
    "locations": [
@@ -6225,22 +6375,6 @@
    "apply": "https://careers.withwaymo.com/jobs?gh_jid=8210138"
   },
   {
-   "company": "XPeng",
-   "title": "AI Research Intern – Predictive World Model",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-09-18",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://job-boards.greenhouse.io/xpengmotors/jobs/8819001002"
-  },
-  {
    "company": "Amazon",
    "title": "2027 Applied Science Internship - Automated Reasoning - United States, PhD Student Science Recruiting, Automated Reasoning",
    "locations": [
@@ -6379,22 +6513,6 @@
    "apply": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
   },
   {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-09-15",
-   "section": "robotics",
-   "directions": [
-    "robotics",
-    "driving",
-    "safety"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8197899"
-  },
-  {
    "company": "Google",
    "title": "Data Scientist, Research Intern, PhD, Summer 2027",
    "locations": [
@@ -6431,7 +6549,7 @@
     "Washington D.C, DC"
    ],
    "phd": "required",
-   "posted": "2026-09-14",
+   "posted": "2026-09-15",
    "section": "data",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/89965613241246406-data-scientist/"
@@ -6469,7 +6587,7 @@
     "Toronto, Canada"
    ],
    "phd": "preferred",
-   "posted": "2026-09-14",
+   "posted": "2026-09-15",
    "section": "other",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/131518356678156998-student-researcher/"
@@ -6505,10 +6623,26 @@
     "Washington D.C, DC"
    ],
    "phd": "required",
-   "posted": "2026-09-14",
+   "posted": "2026-09-15",
    "section": "other",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/134313315235963590-student-researcher/"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-09-15",
+   "section": "robotics",
+   "directions": [
+    "robotics",
+    "driving",
+    "safety"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8197899"
   },
   {
    "company": "DiDi Labs",

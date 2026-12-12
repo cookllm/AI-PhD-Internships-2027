@@ -1,10 +1,34 @@
 {
- "updated": "2026-12-11T02:17:00+00:00",
- "snapshot": "2026-12-11T01:18:40.499Z",
+ "updated": "2026-12-12T02:17:00+00:00",
+ "snapshot": "2026-12-12T01:18:06.042Z",
  "days": 30,
- "count": 113,
- "companies": 30,
+ "count": 104,
+ "companies": 29,
  "latest": [
+  {
+   "company": "Siemens Healthineers",
+   "title": "AI/ML Research Intern in Reinforcement Learning",
+   "locations": [
+    "Princeton, NJ"
+   ],
+   "posted": "2026-12-12",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
+  {
+   "company": "NVIDIA",
+   "title": "PhD research intern",
+   "locations": [
+    "Seattle"
+   ],
+   "posted": "2026-12-12",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
   {
    "company": "Microsoft",
    "title": "Research Intern",
@@ -87,28 +111,6 @@
    "title": "PhD research intern",
    "locations": [],
    "posted": "2026-12-08",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Google",
-   "title": "Research Intern, PhD / Student Researcher, PhD / Student Researcher - BS/MS",
-   "locations": [
-    "North America"
-   ],
-   "posted": "2026-12-08",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Meta",
-   "title": "PhD intern",
-   "locations": [],
-   "posted": "2026-12-07",
    "platforms": [
     "LinkedIn"
    ],
