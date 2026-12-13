@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-12T02:17:00+00:00",
- "snapshot": "2026-12-12T01:18:06.042Z",
+ "updated": "2026-12-13T02:17:00+00:00",
+ "snapshot": "2026-12-13T01:18:22.625Z",
  "days": 30,
- "count": 104,
+ "count": 101,
  "companies": 29,
  "latest": [
+  {
+   "company": "RBC Borealis",
+   "title": "ML Research Intern",
+   "locations": [],
+   "posted": "2026-12-12",
+   "platforms": [
+    "X"
+   ],
+   "posts": 1
+  },
   {
    "company": "Siemens Healthineers",
    "title": "AI/ML Research Intern in Reinforcement Learning",
@@ -100,16 +110,6 @@
    "locations": [
     "Helsinki, Finland"
    ],
-   "posted": "2026-12-08",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Siemens",
-   "title": "PhD research intern",
-   "locations": [],
    "posted": "2026-12-08",
    "platforms": [
     "LinkedIn"

@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-12T02:17:00+00:00",
- "snapshot": "2026-12-12T01:18:06.042Z",
+ "updated": "2026-12-13T02:17:00+00:00",
+ "snapshot": "2026-12-13T01:18:22.625Z",
  "roles": [
+  {
+   "company": "Atoms",
+   "title": "AI Research Intern (PhD)",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-12",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "rl",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://job-boards.greenhouse.io/atoms/jobs/8980507002"
+  },
   {
    "company": "Cssmerge",
    "title": "AI Research Intern (PhD)",
@@ -18,6 +35,34 @@
     "driving"
    ],
    "apply": "https://job-boards.greenhouse.io/cssmerge/jobs/8982022002"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - OneDrive and SharePoint",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-12",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557136624"
+  },
+  {
+   "company": "TikTok",
+   "title": "Research Engineer Intern(TikTok Generalized Arch-AI for Data) - 2027 Start (PhD)",
+   "locations": [
+    "San Jose"
+   ],
+   "phd": "required",
+   "posted": "2026-12-12",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://careers.tiktok.com/position/7704986879082907909/detail"
   },
   {
    "company": "Toyota Research Institute",
@@ -322,6 +367,24 @@
    "apply": "https://ericsson.eightfold.ai/careers/job/563121777643549"
   },
   {
+   "company": "Huawei Technologies Canada Co., Ltd.",
+   "title": "Intern Researcher - Embodied AI",
+   "locations": [
+    "Montréal, Canada",
+    "Edmonton, Canada",
+    "Markham, Canada"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-08",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "rl",
+    "robotics"
+   ],
+   "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-4"
+  },
+  {
    "company": "Waymo",
    "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
    "locations": [
@@ -348,6 +411,20 @@
    "section": "other",
    "directions": [],
    "apply": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1"
+  },
+  {
+   "company": "Huawei Technologies Canada Co., Ltd.",
+   "title": "Intern Engineer - Research",
+   "locations": [
+    "Markham, Canada"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-05",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://huaweicanada.recruitee.com/o/intern-engineer-research"
   },
   {
    "company": "Preference Model",
@@ -2462,6 +2539,18 @@
    "apply": "https://campus-americas.icims.com/jobs/26269/ai-research-intern-%28phd%29%2c-2027-summer-u.s./job"
   },
   {
+   "company": "Huawei Technologies Canada Co., Ltd.",
+   "title": "Intern Researcher - Mathematical Foundations of Differentiable World Models",
+   "locations": [
+    "Montreal, Canada"
+   ],
+   "phd": "required",
+   "posted": "2026-11-21",
+   "section": "other",
+   "directions": [],
+   "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-mathematical-foundations-of-differentiable-world-models"
+  },
+  {
    "company": "Microsoft",
    "title": "Research Intern - AI System Architecture Modeling and Performance",
    "locations": [
@@ -2660,6 +2749,20 @@
     "science"
    ],
    "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology---Medicine--CBM--Immunology_202611-129665"
+  },
+  {
+   "company": "Huawei Technologies Canada Co., Ltd.",
+   "title": "Intern Researcher - Recursive Self-Improvement (RSI)",
+   "locations": [
+    "Montreal, Canada"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-19",
+   "section": "other",
+   "directions": [
+    "rl"
+   ],
+   "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-recursive-self-improvement-rsi"
   },
   {
    "company": "Lightmatter",
@@ -3681,6 +3784,23 @@
    "apply": "https://jobs.lever.co/tri/d4184c04-b963-489a-9a0b-91bc57d6267e/apply"
   },
   {
+   "company": "Huawei Technologies Canada Co., Ltd.",
+   "title": "Intern Researcher- Computer Vision",
+   "locations": [
+    "Markham, Canada"
+   ],
+   "phd": "preferred",
+   "posted": "2026-11-04",
+   "section": "robotics",
+   "directions": [
+    "llm",
+    "vision",
+    "rl",
+    "robotics"
+   ],
+   "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-computer-vision-3"
+  },
+  {
    "company": "Intel",
    "title": "Robotics PhD Intern",
    "locations": [
@@ -4003,6 +4123,22 @@
    "section": "other",
    "directions": [],
    "apply": "https://db.wd3.myworkdayjobs.com/dbwebsite/job/Japan-Tokyo-Azabudai-Hills-Mori-JP-Tower/PhD----Short-Term-Fixed-Term-Opportunity-for-PhD_R0453965"
+  },
+  {
+   "company": "Huawei Technologies Canada Co., Ltd.",
+   "title": "Intern Researcher- AI Agents",
+   "locations": [
+    "Montréal, Canada"
+   ],
+   "phd": "preferred",
+   "posted": "2026-10-29",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "vision",
+    "rl"
+   ],
+   "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-ai-agents-1"
   },
   {
    "company": "KLA",
@@ -4632,6 +4768,18 @@
    "apply": "https://apply.careers.microsoft.com/careers/job/1970393557043754"
   },
   {
+   "company": "Nubank",
+   "title": "Nu AI Core Summer PhD Research Internship",
+   "locations": [
+    "Palo Alto"
+   ],
+   "phd": "required",
+   "posted": "2026-10-20",
+   "section": "other",
+   "directions": [],
+   "apply": "https://jobs.ashbyhq.com/nubank/3835ec58-5e5a-4bd4-a076-4a8f89490011/application"
+  },
+  {
    "company": "Optiver",
    "title": "Expressions of Interest - Quantitative Research Internship, PhD (Summer 2028 -Shanghai)",
    "locations": [
@@ -4945,6 +5093,21 @@
    "apply": "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI_JR-202622146"
   },
   {
+   "company": "Huawei Technologies Canada Co., Ltd.",
+   "title": "Intern Researcher",
+   "locations": [
+    "Montreal, Canada"
+   ],
+   "phd": "preferred",
+   "posted": "2026-10-15",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "rl"
+   ],
+   "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-7"
+  },
+  {
    "company": "Microsoft",
    "title": "Research Intern - Interactive Multimodal Futures Group (Situated, Social & Ubiquitous Computing)",
    "locations": [
@@ -5051,6 +5214,34 @@
     "robotics"
    ],
    "apply": "https://jobs.lever.co/field-ai/b37569c3-d07f-4968-82dc-44020f34e54e/apply"
+  },
+  {
+   "company": "Huawei Technologies Canada Co., Ltd.",
+   "title": "Intern Researcher- Applied 3D AIGC",
+   "locations": [
+    "Markham, Canada"
+   ],
+   "phd": "required",
+   "posted": "2026-10-14",
+   "section": "vision",
+   "directions": [
+    "vision"
+   ],
+   "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-applied-3d-aigc"
+  },
+  {
+   "company": "Huawei Technologies Canada Co., Ltd.",
+   "title": "Intern Researcher- Audio, Speech & Acoustic AI",
+   "locations": [
+    "Markham, Canada"
+   ],
+   "phd": "preferred",
+   "posted": "2026-10-14",
+   "section": "llm",
+   "directions": [
+    "speech"
+   ],
+   "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-audio-speech-acoustic-ai"
   },
   {
    "company": "Microsoft",
@@ -7175,6 +7366,20 @@
    "apply": "https://job-boards.greenhouse.io/gofundme/jobs/8080372"
   },
   {
+   "company": "Huawei Technologies Canada Co., Ltd.",
+   "title": "Intern Researcher— AI Data Security",
+   "locations": [
+    "Waterloo, Canada"
+   ],
+   "phd": "preferred",
+   "posted": "2026-07-22",
+   "section": "llm",
+   "directions": [
+    "safety"
+   ],
+   "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-ai-data-security"
+  },
+  {
    "company": "Gritt",
    "title": "Robot Learning Engineer Intern",
    "locations": [
@@ -7468,6 +7673,18 @@
    "apply": "https://www.amazon.jobs/en/jobs/10456239/2027-applied-science-intern-machine-learning-recommender-systems-amazon-international-machine-learning"
   },
   {
+   "company": "Huawei Technologies Canada Co., Ltd.",
+   "title": "Intern Researcher - AI/ML Technology Insight and Planning",
+   "locations": [
+    "Vancouver, Canada"
+   ],
+   "phd": "preferred",
+   "posted": "2026-06-16",
+   "section": "other",
+   "directions": [],
+   "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-aiml-technology-insight-and-planning"
+  },
+  {
    "company": "Maincode",
    "title": "AI Research Resident",
    "locations": [
@@ -7498,6 +7715,22 @@
    "apply": "http://block.xyz/careers/jobs/5108009008?gh_jid=5108009008"
   },
   {
+   "company": "Huawei Technologies Canada Co., Ltd.",
+   "title": "Intern Engineer – RL Post-Training for LLMs",
+   "locations": [
+    "Vancouver, Canada"
+   ],
+   "phd": "preferred",
+   "posted": "2026-06-09",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "rl",
+    "safety"
+   ],
+   "apply": "https://huaweicanada.recruitee.com/o/intern-engineer-rl-post-training-for-llms"
+  },
+  {
    "company": "Vmax",
    "title": "Research Fellowship - Mechanistic Interpretability",
    "locations": [
@@ -7514,6 +7747,36 @@
    "apply": "https://jobs.ashbyhq.com/vmax/7344d5fd-6fa3-4bce-b7bd-e73aa4dd568b/application"
   },
   {
+   "company": "Huawei Technologies Canada Co., Ltd.",
+   "title": "Intern Researcher - LLMs Agentic AI and RL",
+   "locations": [
+    "Markham, Canada"
+   ],
+   "phd": "preferred",
+   "posted": "2026-05-09",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "rl"
+   ],
+   "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-llms-agentic-ai-and-rl"
+  },
+  {
+   "company": "Huawei Technologies Canada Co., Ltd.",
+   "title": "Intern Researcher - Physical AI",
+   "locations": [
+    "Markham, Canada"
+   ],
+   "phd": "preferred",
+   "posted": "2026-05-09",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics"
+   ],
+   "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai"
+  },
+  {
    "company": "Huawei R&D UK",
    "title": "Robotics Intern",
    "locations": [
@@ -7527,6 +7790,21 @@
     "robotics"
    ],
    "apply": "https://huaweiuk.teamtailor.com/jobs/7669536-robotics-intern"
+  },
+  {
+   "company": "Huawei Technologies Canada Co., Ltd.",
+   "title": "Intern Researcher – AI Foundation Model Training",
+   "locations": [
+    "Markham, Canada"
+   ],
+   "phd": "preferred",
+   "posted": "2026-04-29",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "vision"
+   ],
+   "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-ai-foundation-model-training"
   },
   {
    "company": "Susquehanna International Group",
@@ -7883,6 +8161,20 @@
    "apply": "https://huaweiuk.teamtailor.com/jobs/7163545-research-intern-computer-vision-visuals"
   },
   {
+   "company": "Huawei Technologies Canada Co., Ltd.",
+   "title": "Intern Researcher - Efficient Architecture for LLMs",
+   "locations": [
+    "Montréal, Canada"
+   ],
+   "phd": "preferred",
+   "posted": "2026-01-17",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-efficient-architecture-for-llms"
+  },
+  {
    "company": "Susquehanna International Group",
    "title": "Quantitative Research Internship - PhD",
    "locations": [
@@ -7974,18 +8266,20 @@
    "apply": "https://jobs.ashbyhq.com/vmax/c4e1e51b-65c5-41f0-9bed-c90bc452859b/application"
   },
   {
-   "company": "Qualcomm",
-   "title": "FY26 Intern - Deep Learning Researcher Internship - 4 months, Amsterdam",
+   "company": "Huawei Technologies Canada Co., Ltd.",
+   "title": "Intern Researcher - AI Computing System",
    "locations": [
-    "Amsterdam Drenthe, Netherlands"
+    "Vancouver, Canada"
    ],
-   "phd": "required",
-   "posted": "2025-10-21",
-   "section": "vision",
+   "phd": "preferred",
+   "posted": "2025-11-04",
+   "section": "systems",
    "directions": [
-    "vision"
+    "llm",
+    "vision",
+    "rl"
    ],
-   "apply": "https://careers.qualcomm.com/careers/job/446715095913"
+   "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-ai-computing-system"
   },
   {
    "company": "Simular",
@@ -8155,6 +8449,20 @@
    "section": "systems",
    "directions": [],
    "apply": "https://huaweiuk.teamtailor.com/jobs/2543822-systems-infrastructure-research-internship"
+  },
+  {
+   "company": "Enveda",
+   "title": "Data Science Intern",
+   "locations": [
+    "Remote (US)"
+   ],
+   "phd": "preferred",
+   "posted": "2022-12-15",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://jobs.lever.co/enveda/f1c510ba-349c-45fc-97a2-bd379954243b/apply"
   }
  ]
 }
