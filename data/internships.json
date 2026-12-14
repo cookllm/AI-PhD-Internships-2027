@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T02:17:00+00:00",
- "snapshot": "2026-12-13T01:18:22.625Z",
+ "updated": "2026-12-14T02:17:00+00:00",
+ "snapshot": "2026-12-14T01:18:16.394Z",
  "roles": [
   {
    "company": "Atoms",
@@ -152,6 +152,32 @@
     "science"
    ],
    "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-and-Fall-Intern---Scientific-Reasoning---Agents--Prescient-Design_202612-131027"
+  },
+  {
+   "company": "Intel",
+   "title": "Research PhD Intern - AI Systems",
+   "locations": [
+    "Hillsboro, OR"
+   ],
+   "phd": "required",
+   "posted": "2026-12-11",
+   "section": "systems",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Research-PhD-Intern---AI-Systems_JR0289305"
+  },
+  {
+   "company": "Intel",
+   "title": "Research Scientist Intern - Graphics, ML (m/f/d)",
+   "locations": [
+    "Munich, Germany"
+   ],
+   "phd": "required",
+   "posted": "2026-12-11",
+   "section": "vision",
+   "directions": [],
+   "apply": "https://intel.wd1.myworkdayjobs.com/external/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481"
   },
   {
    "company": "Microsoft",
@@ -411,6 +437,32 @@
    "section": "other",
    "directions": [],
    "apply": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1"
+  },
+  {
+   "company": "Micron",
+   "title": "Intern - Advanced NAND Technology (ANT) Process Integration",
+   "locations": [
+    "Fab 10N/X, Singapore"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-07",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://micron.wd1.myworkdayjobs.com/external/job/Fab-10NX-Singapore/Intern---Advanced-NAND-Technology--ANT--Process-Integration_JR119283"
+  },
+  {
+   "company": "Micron",
+   "title": "Intern - NTI NAND PI",
+   "locations": [
+    "Fab 10N/X, Singapore"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-07",
+   "section": "other",
+   "directions": [],
+   "apply": "https://micron.wd1.myworkdayjobs.com/external/job/Fab-10NX-Singapore/Intern---NTI-NAND-PI_JR119325"
   },
   {
    "company": "Huawei Technologies Canada Co., Ltd.",
@@ -4252,20 +4304,6 @@
    "apply": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8319350"
   },
   {
-   "company": "Intel",
-   "title": "AI Software Engineering PhD Intern",
-   "locations": [
-    "Phoenix, AZ"
-   ],
-   "phd": "required",
-   "posted": "2026-10-27",
-   "section": "vision",
-   "directions": [
-    "vision"
-   ],
-   "apply": "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/AI-Software-Engineering-PhD-Intern_JR0286730"
-  },
-  {
    "company": "Lila Sciences",
    "title": "Co-Op, Agentic Simulations for Materials Science",
    "locations": [
@@ -5720,18 +5758,6 @@
    "apply": "https://apply.careers.microsoft.com/careers/job/1970393556986140"
   },
   {
-   "company": "Autodesk",
-   "title": "PhD Researcher, AI Research",
-   "locations": [
-    "Toronto, Canada"
-   ],
-   "phd": "required",
-   "posted": "2026-10-07",
-   "section": "other",
-   "directions": [],
-   "apply": "https://autodesk.wd1.myworkdayjobs.com/ext/job/Toronto-ON-CAN/PhD-Researcher--AI-Research_26WD101373-1"
-  },
-  {
    "company": "Intel",
    "title": "Data Science and Analytics - PhD Intern",
    "locations": [
@@ -6169,18 +6195,6 @@
     "robotics"
    ],
    "apply": "https://jobs.lever.co/field-ai/4d6e794b-1fcb-472f-babb-9b482eb02edf/apply"
-  },
-  {
-   "company": "Intel",
-   "title": "AI SOC Power Delivery Pathfinding PhD Intern",
-   "locations": [
-    "Hillsboro, OR"
-   ],
-   "phd": "required",
-   "posted": "2026-09-30",
-   "section": "systems",
-   "directions": [],
-   "apply": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/AI-SOC-Power-Delivery-Pathfinding-PhD-Intern_JR0287538"
   },
   {
    "company": "Intel",

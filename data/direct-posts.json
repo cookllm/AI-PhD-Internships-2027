@@ -1,10 +1,23 @@
 {
- "updated": "2026-12-13T02:17:00+00:00",
- "snapshot": "2026-12-13T01:18:22.625Z",
+ "updated": "2026-12-14T02:17:00+00:00",
+ "snapshot": "2026-12-14T01:18:16.394Z",
  "days": 30,
- "count": 101,
- "companies": 29,
+ "count": 94,
+ "companies": 28,
  "latest": [
+  {
+   "company": "Amazon",
+   "title": "Applied Scientist Internship",
+   "locations": [
+    "Barcelona, Spain",
+    "Cambridge, UK"
+   ],
+   "posted": "2026-12-13",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
   {
    "company": "RBC Borealis",
    "title": "ML Research Intern",
@@ -103,18 +116,6 @@
     "X"
    ],
    "posts": 2
-  },
-  {
-   "company": "AMD",
-   "title": "Intern, AI Engineer (Life Sciences) / Research Engineer",
-   "locations": [
-    "Helsinki, Finland"
-   ],
-   "posted": "2026-12-08",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
   }
  ]
 }
