@@ -1,10 +1,67 @@
 {
- "updated": "2026-12-14T02:17:00+00:00",
- "snapshot": "2026-12-14T01:18:16.394Z",
+ "updated": "2026-12-15T02:17:00+00:00",
+ "snapshot": "2026-12-15T01:18:38.258Z",
  "days": 30,
- "count": 94,
- "companies": 28,
+ "count": 99,
+ "companies": 30,
  "latest": [
+  {
+   "company": "Amazon",
+   "title": "Applied Scientist Intern",
+   "locations": [
+    "Seattle, WA",
+    "San Diego, CA"
+   ],
+   "posted": "2026-12-15",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 2
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, PhD, Machine Learning - World Models and RL Post-Training",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "posted": "2026-12-15",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
+  {
+   "company": "Analog Devices",
+   "title": "AI/ML Research Intern",
+   "locations": [],
+   "posted": "2026-12-15",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
+  {
+   "company": "Apple",
+   "title": "Machine Learning Research Intern (PhD) - Science of Training",
+   "locations": [
+    "Cambridge, UK"
+   ],
+   "posted": "2026-12-15",
+   "platforms": [
+    "X"
+   ],
+   "posts": 1
+  },
+  {
+   "company": "Zoox",
+   "title": "MS/PhD Research Intern",
+   "locations": [],
+   "posted": "2026-12-14",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
   {
    "company": "Amazon",
    "title": "Applied Scientist Internship",
@@ -63,59 +120,6 @@
     "LinkedIn"
    ],
    "posts": 3
-  },
-  {
-   "company": "Amazon",
-   "title": "PhD intern",
-   "locations": [],
-   "posted": "2026-12-10",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Meta Superintelligence Labs",
-   "title": "PhD Research Scientist Intern",
-   "locations": [],
-   "posted": "2026-12-09",
-   "platforms": [
-    "X"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Meta",
-   "title": "PhD Research Scientist Intern",
-   "locations": [],
-   "posted": "2026-12-09",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 2
-  },
-  {
-   "company": "Amazon",
-   "title": "PhD Applied Scientist Intern",
-   "locations": [
-    "Bellevue, WA"
-   ],
-   "posted": "2026-12-09",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Apple",
-   "title": "Machine Learning and Artificial Intelligence PhD Internships",
-   "locations": [],
-   "posted": "2026-12-08",
-   "platforms": [
-    "LinkedIn",
-    "X"
-   ],
-   "posts": 2
   }
  ]
 }
