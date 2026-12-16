@@ -1,7 +1,74 @@
 {
- "updated": "2026-12-15T02:17:00+00:00",
- "snapshot": "2026-12-15T01:18:38.258Z",
+ "updated": "2026-12-16T02:17:00+00:00",
+ "snapshot": "2026-12-16T01:18:44.764Z",
  "roles": [
+  {
+   "company": "Cartesian",
+   "title": "Applied ML/CS PhD Internship (3-6 months)",
+   "locations": [
+    "Cambridge, MA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-16",
+   "section": "vision",
+   "directions": [
+    "vision"
+   ],
+   "apply": "https://job-boards.greenhouse.io/cartesiansystems/jobs/4525981009"
+  },
+  {
+   "company": "Instacart",
+   "title": "Machine Learning Engineer, PhD Intern",
+   "locations": [
+    "Remote (US)"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-16",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "recsys"
+   ],
+   "apply": "https://instacart.careers/job/?gh_jid=8487902"
+  },
+  {
+   "company": "Instacart",
+   "title": "Machine Learning PhD Intern, Economics",
+   "locations": [
+    "Remote (US)"
+   ],
+   "phd": "required",
+   "posted": "2026-12-16",
+   "section": "other",
+   "directions": [],
+   "apply": "https://instacart.careers/job/?gh_jid=8487972"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - AI Biology & Translation, Data Science & Statistics",
+   "locations": [
+    "South San Francisco"
+   ],
+   "phd": "required",
+   "posted": "2026-12-15",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME--2027-Summer-Intern---AI-Biology---Translation--Data-Science---Statistics_202612-131986"
+  },
+  {
+   "company": "PayPal",
+   "title": "Data Science Intern",
+   "locations": [
+    "Chennai, India"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-15",
+   "section": "data",
+   "directions": [],
+   "apply": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639"
+  },
   {
    "company": "Analog Devices",
    "title": "AI/ML Research Intern, Physical Intelligence (PhD)",
@@ -2761,20 +2828,6 @@
    "apply": "https://job-boards.eu.greenhouse.io/aisi/jobs/5043106101"
   },
   {
-   "company": "Cartesian",
-   "title": "Applied ML/CS PhD Internship (6+ months)",
-   "locations": [
-    "Cambridge, MA"
-   ],
-   "phd": "required",
-   "posted": "2026-11-20",
-   "section": "vision",
-   "directions": [
-    "vision"
-   ],
-   "apply": "https://job-boards.greenhouse.io/cartesiansystems/jobs/4515322009"
-  },
-  {
    "company": "Georgian",
    "title": "Physical AI & Robotics Intern (2027)",
    "locations": [
@@ -5073,37 +5126,6 @@
    "apply": "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI_JR-202622143"
   },
   {
-   "company": "Google",
-   "title": "Part-Time Research Scientist PhD Intern, 2027",
-   "locations": [
-    "Tel Aviv, Israel",
-    "Haifa, Israel"
-   ],
-   "phd": "required",
-   "posted": "2026-10-19",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://careers.google.com/jobs/results/88486192428786374-parttime-research-scientist-phd-intern/"
-  },
-  {
-   "company": "Google",
-   "title": "Research Scientist PhD Intern, 2027",
-   "locations": [
-    "Zürich, Switzerland",
-    "Munich, Germany",
-    "Paris, France"
-   ],
-   "phd": "required",
-   "posted": "2026-10-19",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://careers.google.com/jobs/results/111285665542349510-research-scientist-phd-intern/"
-  },
-  {
    "company": "Gravitonresearchcapital",
    "title": "Quantitative Researcher PhD - 2027 Internship",
    "locations": [
@@ -6388,22 +6410,6 @@
   },
   {
    "company": "Waymo",
-   "title": "2027 Summer Intern, MS/PhD, Perception, Machine Learning",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-09-26",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8227411"
-  },
-  {
-   "company": "Waymo",
    "title": "2027 Summer Intern, MS/PhD, Software Engineer, Sys Intel & Machine Learning",
    "locations": [
     "Mountain View, CA"
@@ -6634,23 +6640,6 @@
    "section": "other",
    "directions": [],
    "apply": "https://careers.upstart.com/jobs?gh_jid=8213476"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Learning-Based Behavior for Special Vehicles",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-09-19",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "rl",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8203191"
   },
   {
    "company": "Waymo",
@@ -8526,18 +8515,6 @@
     "llm"
    ],
    "apply": "https://databricks.com/company/careers/open-positions/job?gh_jid=7011263002"
-  },
-  {
-   "company": "Huawei R&D UK",
-   "title": "Systems Infrastructure Research Internship",
-   "locations": [
-    "Edinburgh, UK"
-   ],
-   "phd": "preferred",
-   "posted": "2023-03-09",
-   "section": "systems",
-   "directions": [],
-   "apply": "https://huaweiuk.teamtailor.com/jobs/2543822-systems-infrastructure-research-internship"
   },
   {
    "company": "Enveda",

@@ -1,10 +1,42 @@
 {
- "updated": "2026-12-15T02:17:00+00:00",
- "snapshot": "2026-12-15T01:18:38.258Z",
+ "updated": "2026-12-16T02:17:00+00:00",
+ "snapshot": "2026-12-16T01:18:44.764Z",
  "days": 30,
- "count": 99,
- "companies": 30,
+ "count": 102,
+ "companies": 32,
  "latest": [
+  {
+   "company": "NEC Laboratories America",
+   "title": "Research Intern",
+   "locations": [],
+   "posted": "2026-12-16",
+   "platforms": [
+    "X"
+   ],
+   "posts": 1
+  },
+  {
+   "company": "Red Hat",
+   "title": "Apprentice - Associate Software Engineer / Apprentice - Associate Data Scientist (AI & Data)",
+   "locations": [],
+   "posted": "2026-12-16",
+   "platforms": [
+    "X"
+   ],
+   "posts": 1
+  },
+  {
+   "company": "Apple",
+   "title": "PhD research intern",
+   "locations": [
+    "Sunnyvale, CA"
+   ],
+   "posted": "2026-12-15",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
   {
    "company": "Amazon",
    "title": "Applied Scientist Intern",
@@ -84,42 +116,6 @@
     "X"
    ],
    "posts": 1
-  },
-  {
-   "company": "Siemens Healthineers",
-   "title": "AI/ML Research Intern in Reinforcement Learning",
-   "locations": [
-    "Princeton, NJ"
-   ],
-   "posted": "2026-12-12",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "NVIDIA",
-   "title": "PhD research intern",
-   "locations": [
-    "Seattle"
-   ],
-   "posted": "2026-12-12",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern",
-   "locations": [
-    "Cambridge, UK"
-   ],
-   "posted": "2026-12-10",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 3
   }
  ]
 }
