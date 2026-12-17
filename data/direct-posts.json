@@ -1,10 +1,44 @@
 {
- "updated": "2026-12-16T02:17:00+00:00",
- "snapshot": "2026-12-16T01:18:44.764Z",
+ "updated": "2026-12-17T02:17:00+00:00",
+ "snapshot": "2026-12-17T01:18:42.540Z",
  "days": 30,
- "count": 102,
- "companies": 32,
+ "count": 105,
+ "companies": 33,
  "latest": [
+  {
+   "company": "Meta",
+   "title": "PhD Research Scientist Intern in Spatial Reasoning & Localization",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "posted": "2026-12-17",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
+  {
+   "company": "AheadForm",
+   "title": "Research Intern",
+   "locations": [],
+   "posted": "2026-12-16",
+   "platforms": [
+    "X"
+   ],
+   "posts": 1
+  },
+  {
+   "company": "Apple",
+   "title": "Machine Learning Research Intern",
+   "locations": [
+    "Beijing, China"
+   ],
+   "posted": "2026-12-16",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
   {
    "company": "NEC Laboratories America",
    "title": "Research Intern",
@@ -79,39 +113,6 @@
     "Cambridge, UK"
    ],
    "posted": "2026-12-15",
-   "platforms": [
-    "X"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Zoox",
-   "title": "MS/PhD Research Intern",
-   "locations": [],
-   "posted": "2026-12-14",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Amazon",
-   "title": "Applied Scientist Internship",
-   "locations": [
-    "Barcelona, Spain",
-    "Cambridge, UK"
-   ],
-   "posted": "2026-12-13",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "RBC Borealis",
-   "title": "ML Research Intern",
-   "locations": [],
-   "posted": "2026-12-12",
    "platforms": [
     "X"
    ],
