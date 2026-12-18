@@ -1,10 +1,86 @@
 {
- "updated": "2026-12-17T02:17:00+00:00",
- "snapshot": "2026-12-17T01:18:42.540Z",
+ "updated": "2026-12-18T02:17:00+00:00",
+ "snapshot": "2026-12-18T01:18:38.699Z",
  "days": 30,
- "count": 105,
- "companies": 33,
+ "count": 106,
+ "companies": 35,
  "latest": [
+  {
+   "company": "Siemens Healthineers",
+   "title": "Research Intern",
+   "locations": [
+    "Princeton, NJ"
+   ],
+   "posted": "2026-12-18",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
+  {
+   "company": "Netflix",
+   "title": "Research Intern",
+   "locations": [],
+   "posted": "2026-12-18",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
+  {
+   "company": "Netflix",
+   "title": "Summer 2027 research intern",
+   "locations": [],
+   "posted": "2026-12-18",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
+  {
+   "company": "Netflix",
+   "title": "ML Research Intern",
+   "locations": [
+    "Los Gatos, CA"
+   ],
+   "posted": "2026-12-18",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
+  {
+   "company": "NVIDIA",
+   "title": "PhD & MS interns",
+   "locations": [],
+   "posted": "2026-12-18",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
+  {
+   "company": "Booking.com",
+   "title": "Research Intern (PhD level)",
+   "locations": [
+    "Amsterdam, Netherlands"
+   ],
+   "posted": "2026-12-18",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
+  {
+   "company": "Instacart",
+   "title": "Machine Learning PhD Intern",
+   "locations": [],
+   "posted": "2026-12-18",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
   {
    "company": "Meta",
    "title": "PhD Research Scientist Intern in Spatial Reasoning & Localization",
@@ -36,85 +112,6 @@
    "posted": "2026-12-16",
    "platforms": [
     "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "NEC Laboratories America",
-   "title": "Research Intern",
-   "locations": [],
-   "posted": "2026-12-16",
-   "platforms": [
-    "X"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Red Hat",
-   "title": "Apprentice - Associate Software Engineer / Apprentice - Associate Data Scientist (AI & Data)",
-   "locations": [],
-   "posted": "2026-12-16",
-   "platforms": [
-    "X"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Apple",
-   "title": "PhD research intern",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "posted": "2026-12-15",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Amazon",
-   "title": "Applied Scientist Intern",
-   "locations": [
-    "Seattle, WA",
-    "San Diego, CA"
-   ],
-   "posted": "2026-12-15",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 2
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Machine Learning - World Models and RL Post-Training",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "posted": "2026-12-15",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Analog Devices",
-   "title": "AI/ML Research Intern",
-   "locations": [],
-   "posted": "2026-12-15",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Apple",
-   "title": "Machine Learning Research Intern (PhD) - Science of Training",
-   "locations": [
-    "Cambridge, UK"
-   ],
-   "posted": "2026-12-15",
-   "platforms": [
-    "X"
    ],
    "posts": 1
   }

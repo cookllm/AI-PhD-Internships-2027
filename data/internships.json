@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T02:17:00+00:00",
- "snapshot": "2026-12-17T01:18:42.540Z",
+ "updated": "2026-12-18T02:17:00+00:00",
+ "snapshot": "2026-12-18T01:18:38.699Z",
  "roles": [
   {
    "company": "Grammarly (Superhuman)",
@@ -16,6 +16,77 @@
     "safety"
    ],
    "apply": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/application"
+  },
+  {
+   "company": "Instacart",
+   "title": "Data Science PhD Intern",
+   "locations": [
+    "Remote (US)"
+   ],
+   "phd": "required",
+   "posted": "2026-12-17",
+   "section": "data",
+   "directions": [],
+   "apply": "https://instacart.careers/job/?gh_jid=8488275"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Applied Scientist Intern - AI Agent Safety",
+   "locations": [
+    "Cambridge, UK"
+   ],
+   "phd": "required",
+   "posted": "2026-12-17",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "rl",
+    "safety"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557138802"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI Agents, LLM Efficiency & GPU Optimization",
+   "locations": [
+    "Cambridge, UK"
+   ],
+   "phd": "required",
+   "posted": "2026-12-17",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "rl"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557138809"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Efficient AI",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-17",
+   "section": "systems",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557139312"
+  },
+  {
+   "company": "Planet",
+   "title": "Intern, Machine Learning & AI",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-17",
+   "section": "vision",
+   "directions": [
+    "vision"
+   ],
+   "apply": "https://job-boards.greenhouse.io/planetlabs/jobs/8458657"
   },
   {
    "company": "Toyota Research Institute",
@@ -117,6 +188,21 @@
     "rl"
    ],
    "apply": "https://apply.careers.microsoft.com/careers/job/1970393557138179"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Intern - Artificial Intelligence Internship: PhD Student Level, Barcelona",
+   "locations": [
+    "Remote (Spain - , Spain)"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-16",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "vision"
+   ],
+   "apply": "https://careers.qualcomm.com/careers/job/446722367577"
   },
   {
    "company": "Roche",
@@ -4208,21 +4294,6 @@
    "apply": "https://sanofi.wd3.myworkdayjobs.com/sanoficareers/job/Morristown-NJ/XMLNAME-2027-Summer-Intern-EGDS-Morristown-NJ_R2870002"
   },
   {
-   "company": "Lila Sciences",
-   "title": "Co-Op, AI-Driven Equation Discovery",
-   "locations": [
-    "Cambridge, MA",
-    "San Francisco, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-31",
-   "section": "science",
-   "directions": [
-    "science"
-   ],
-   "apply": "https://job-boards.greenhouse.io/lilasciences/jobs/4469152009"
-  },
-  {
    "company": "Microsoft",
    "title": "Research Intern - Office of Applied Research",
    "locations": [
@@ -4543,21 +4614,6 @@
     "vision"
    ],
    "apply": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8319350"
-  },
-  {
-   "company": "Lila Sciences",
-   "title": "Co-Op, Agentic Simulations for Materials Science",
-   "locations": [
-    "Cambridge, MA",
-    "San Francisco, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-27",
-   "section": "science",
-   "directions": [
-    "science"
-   ],
-   "apply": "https://job-boards.greenhouse.io/lilasciences/jobs/4465059009"
   },
   {
    "company": "Lila Sciences",
@@ -5003,21 +5059,6 @@
     "vision"
    ],
    "apply": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288139"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Applied Science PhD Internship",
-   "locations": [
-    "Reading, UK"
-   ],
-   "phd": "required",
-   "posted": "2026-10-20",
-   "section": "llm",
-   "directions": [
-    "llm",
-    "vision"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557042487"
   },
   {
    "company": "Microsoft",
@@ -7214,21 +7255,6 @@
    "apply": "https://jobs.ashbyhq.com/build-ai/14e404c4-e189-4e49-9ef7-238da9655caf/application"
   },
   {
-   "company": "Xaira Therapeutics",
-   "title": "AI Scientist Intern, Computational Protein Design",
-   "locations": [
-    "Seattle, WA",
-    "South San Francisco, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-08-29",
-   "section": "science",
-   "directions": [
-    "science"
-   ],
-   "apply": "https://job-boards.greenhouse.io/xairatherapeutics/jobs/5225658007"
-  },
-  {
    "company": "Elire",
    "title": "Summer 2027 AI Infrastructure & Networking Consulting Internship",
    "locations": [
@@ -7270,6 +7296,21 @@
    "apply": "https://job-boards.eu.greenhouse.io/imc/jobs/4956547101"
   },
   {
+   "company": "Microsoft",
+   "title": "Research Sciences INTERN",
+   "locations": [
+    "Tokyo, Japan"
+   ],
+   "phd": "required",
+   "posted": "2026-08-21",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393556972877"
+  },
+  {
    "company": "Odyssey",
    "title": "Research Internship",
    "locations": [
@@ -7282,18 +7323,6 @@
     "vision"
    ],
    "apply": "https://jobs.ashbyhq.com/odysseyml/85dc0f84-8a0a-45b2-ba70-30364750b5be/application"
-  },
-  {
-   "company": "Netflix",
-   "title": "Machine Learning/AI Infrastructure Engineering Intern (AI Platform) PhD, Winter 2027",
-   "locations": [
-    "Los Gatos, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-08-19",
-   "section": "systems",
-   "directions": [],
-   "apply": "https://explore.jobs.netflix.net/careers/job/790317917022"
   },
   {
    "company": "Normal Computing",
@@ -8152,21 +8181,6 @@
    "apply": "https://jobs.lever.co/oddin/f6683592-7ff8-4c0a-86dd-8b0d36d3207d/apply"
   },
   {
-   "company": "Microsoft",
-   "title": "Research Sciences INTERN",
-   "locations": [
-    "India",
-    "Tokyo, Japan"
-   ],
-   "phd": "preferred",
-   "posted": "2026-02-27",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393556641091"
-  },
-  {
    "company": "Meituan",
    "title": "【北斗实习】大模型算法研究员",
    "locations": [
@@ -8549,20 +8563,6 @@
     "llm"
    ],
    "apply": "https://databricks.com/company/careers/open-positions/job?gh_jid=7011263002"
-  },
-  {
-   "company": "Enveda",
-   "title": "Data Science Intern",
-   "locations": [
-    "Remote (US)"
-   ],
-   "phd": "preferred",
-   "posted": "2022-12-15",
-   "section": "science",
-   "directions": [
-    "science"
-   ],
-   "apply": "https://jobs.lever.co/enveda/f1c510ba-349c-45fc-97a2-bd379954243b/apply"
   }
  ]
 }
