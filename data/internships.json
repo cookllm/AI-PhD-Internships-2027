@@ -1,7 +1,106 @@
 {
- "updated": "2026-12-18T02:17:00+00:00",
- "snapshot": "2026-12-18T01:18:38.699Z",
+ "updated": "2026-12-19T02:17:00+00:00",
+ "snapshot": "2026-12-19T01:18:34.200Z",
  "roles": [
+  {
+   "company": "Tanium",
+   "title": "AI Data Scientist Intern - Summer 2027",
+   "locations": [
+    "Durham, NC (hybrid)",
+    "Emeryville, CA (hybrid)"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-19",
+   "section": "data",
+   "directions": [],
+   "apply": "https://job-boards.greenhouse.io/tanium/jobs/8176472"
+  },
+  {
+   "company": "Amazon",
+   "title": "2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition",
+   "locations": [
+    "Zurich, Switzerland"
+   ],
+   "phd": "required",
+   "posted": "2026-12-18",
+   "section": "robotics",
+   "directions": [
+    "llm",
+    "vision",
+    "robotics"
+   ],
+   "apply": "https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition"
+  },
+  {
+   "company": "Google",
+   "title": "Research Scientist PhD Intern, Summer 2027",
+   "locations": [
+    "Hyderabad, India"
+   ],
+   "phd": "required",
+   "posted": "2026-12-18",
+   "section": "llm",
+   "directions": [
+    "safety"
+   ],
+   "apply": "https://careers.google.com/jobs/results/116926126638408390-research-scientist-phd-intern/"
+  },
+  {
+   "company": "Niantic Spatial",
+   "title": "PhD Localization Research Intern",
+   "locations": [
+    "London, UK"
+   ],
+   "phd": "required",
+   "posted": "2026-12-18",
+   "section": "vision",
+   "directions": [
+    "vision"
+   ],
+   "apply": "https://jobs.ashbyhq.com/niantic-spatial/cb1e91f1-71a3-40a6-ae1e-72421847e81a/application"
+  },
+  {
+   "company": "Niantic Spatial",
+   "title": "PhD R&D Semantics Intern",
+   "locations": [
+    "London, UK"
+   ],
+   "phd": "required",
+   "posted": "2026-12-18",
+   "section": "vision",
+   "directions": [
+    "vision"
+   ],
+   "apply": "https://jobs.ashbyhq.com/niantic-spatial/77e89f80-3818-4329-a0a1-6eb2b421f70c/application"
+  },
+  {
+   "company": "Niantic Spatial",
+   "title": "PhD Reconstruction Research Intern",
+   "locations": [
+    "London, UK"
+   ],
+   "phd": "required",
+   "posted": "2026-12-18",
+   "section": "vision",
+   "directions": [
+    "vision"
+   ],
+   "apply": "https://jobs.ashbyhq.com/niantic-spatial/cda87be0-0484-4b78-ac5e-679a429df98d/application"
+  },
+  {
+   "company": "Niantic Spatial",
+   "title": "PhD Research Intern",
+   "locations": [
+    "London, UK"
+   ],
+   "phd": "required",
+   "posted": "2026-12-18",
+   "section": "vision",
+   "directions": [
+    "vision"
+   ],
+   "apply": "https://jobs.ashbyhq.com/niantic-spatial/ac1a9c83-9794-4247-9502-a4b04c394b0f/application"
+  },
   {
    "company": "Grammarly (Superhuman)",
    "title": "Machine Learning Research Intern",
@@ -44,6 +143,18 @@
     "safety"
    ],
    "apply": "https://apply.careers.microsoft.com/careers/job/1970393557138802"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Cambridge Research Intern - Systems for efficient LLM inference",
+   "locations": [
+    "Cambridge, UK"
+   ],
+   "phd": "required",
+   "posted": "2026-12-17",
+   "section": "systems",
+   "directions": [],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557139610"
   },
   {
    "company": "Microsoft",
@@ -118,6 +229,38 @@
    "apply": "https://job-boards.greenhouse.io/cartesiansystems/jobs/4525981009"
   },
   {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - Immunology & CVRM - Computational Biology and Medicine - Mechanistic Interpretability",
+   "locations": [
+    "South San Francisco"
+   ],
+   "phd": "required",
+   "posted": "2026-12-16",
+   "section": "science",
+   "directions": [
+    "llm",
+    "science",
+    "safety"
+   ],
+   "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Immunology---CVRM---Computational-Biology-and-Medicine---Mechanistic-Interpretability_202612-131531"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern – Agentic AI & Digital Pathology",
+   "locations": [
+    "South San Francisco"
+   ],
+   "phd": "required",
+   "posted": "2026-12-16",
+   "section": "science",
+   "directions": [
+    "llm",
+    "vision",
+    "science"
+   ],
+   "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Agentic-AI---Digital-Pathology_202612-132323"
+  },
+  {
    "company": "Instacart",
    "title": "Machine Learning Engineer, PhD Intern",
    "locations": [
@@ -188,6 +331,20 @@
     "rl"
    ],
    "apply": "https://apply.careers.microsoft.com/careers/job/1970393557138179"
+  },
+  {
+   "company": "Netflix",
+   "title": "Video Algorithms & Media Systems Intern, Spring/Summer 2027",
+   "locations": [
+    "Los Gatos, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-16",
+   "section": "vision",
+   "directions": [
+    "vision"
+   ],
+   "apply": "https://explore.jobs.netflix.net/careers/job/790320138886"
   },
   {
    "company": "Qualcomm",
@@ -650,18 +807,6 @@
     "science"
    ],
    "apply": "https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application"
-  },
-  {
-   "company": "Cerebras",
-   "title": "SI/PI Intern",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-12-10",
-   "section": "systems",
-   "directions": [],
-   "apply": "https://jobs.ashbyhq.com/cerebras/fa3909e6-fae5-4c10-a7c1-2d0a02f7db75/application"
   },
   {
    "company": "Genentech",
@@ -3983,20 +4128,6 @@
    "apply": "https://jobs.keysight.com/jobs/54742"
   },
   {
-   "company": "Lila Sciences",
-   "title": "Co-op, AI for Protein Design",
-   "locations": [
-    "San Francisco, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-11-07",
-   "section": "science",
-   "directions": [
-    "science"
-   ],
-   "apply": "https://job-boards.greenhouse.io/lilasciences/jobs/4480337009"
-  },
-  {
    "company": "Rivian",
    "title": "UIUC Research Park Intern - ML AI Motor Controls Algorithm",
    "locations": [
@@ -6542,21 +6673,6 @@
    "section": "other",
    "directions": [],
    "apply": "https://careers.aqr.com/jobs?gh_jid=8224708&gh_jid=8224708"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
-   "locations": [
-    "San Francisco, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-09-23",
-   "section": "robotics",
-   "directions": [
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8223735"
   },
   {
    "company": "Waymo",
