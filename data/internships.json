@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-19T02:17:00+00:00",
- "snapshot": "2026-12-19T01:18:34.200Z",
+ "updated": "2026-12-20T02:17:00+00:00",
+ "snapshot": "2026-12-20T01:28:42.924Z",
  "roles": [
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI Systems Architecture & Codesign",
+   "locations": [
+    "Mountain View, CA",
+    "Redmond, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-19",
+   "section": "systems",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557140508"
+  },
   {
    "company": "Tanium",
    "title": "AI Data Scientist Intern - Summer 2027",
@@ -30,6 +45,20 @@
     "robotics"
    ],
    "apply": "https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - Early Clinical Development (Ophthalmology & Biostatistics)",
+   "locations": [
+    "South San Francisco"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-18",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Early-Clinical-Development--Ophthalmology---Biostatistics-_202612-132330"
   },
   {
    "company": "Google",
@@ -100,6 +129,20 @@
     "vision"
    ],
    "apply": "https://jobs.ashbyhq.com/niantic-spatial/ac1a9c83-9794-4247-9502-a4b04c394b0f/application"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Research Intern: Deep Learning & Computer Vision - 6 months, Amsterdam",
+   "locations": [
+    "Amsterdam, Netherlands"
+   ],
+   "phd": "required",
+   "posted": "2026-12-18",
+   "section": "vision",
+   "directions": [
+    "vision"
+   ],
+   "apply": "https://careers.qualcomm.com/careers/job/446722813260"
   },
   {
    "company": "Grammarly (Superhuman)",
@@ -4677,18 +4720,6 @@
   },
   {
    "company": "Microsoft",
-   "title": "Microsoft Research Cambridge Internship Program - Machine Intelligence",
-   "locations": [
-    "Cambridge, UK"
-   ],
-   "phd": "required",
-   "posted": "2026-10-29",
-   "section": "other",
-   "directions": [],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557050083"
-  },
-  {
-   "company": "Microsoft",
    "title": "Research Intern - Machine Learning and Optimization - Redmond",
    "locations": [
     "Redmond, WA"
@@ -4760,20 +4791,6 @@
     "science"
    ],
    "apply": "https://job-boards.greenhouse.io/lilasciences/jobs/4465064009"
-  },
-  {
-   "company": "Saviynt",
-   "title": "Research Scientist Intern - PhD",
-   "locations": [
-    "Milpitas, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-27",
-   "section": "llm",
-   "directions": [
-    "safety"
-   ],
-   "apply": "https://jobs.lever.co/saviynt/183188c3-c043-4f91-b3f0-30ec4961f4c7/apply"
   },
   {
    "company": "Skydio",
@@ -5990,20 +6007,6 @@
     "driving"
    ],
    "apply": "https://careers.withwaymo.com/jobs?gh_jid=8257006"
-  },
-  {
-   "company": "Genbio",
-   "title": "Research Scientist Intern, AI Molecular Design (Winter/Spring)",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-09",
-   "section": "science",
-   "directions": [
-    "science"
-   ],
-   "apply": "https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604/apply"
   },
   {
    "company": "Intel",
@@ -8289,7 +8292,7 @@
     "Remote"
    ],
    "phd": "required",
-   "posted": "2026-03-05",
+   "posted": "2026-03-04",
    "section": "vision",
    "directions": [
     "vision"

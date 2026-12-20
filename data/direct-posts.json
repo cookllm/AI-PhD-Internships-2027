@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-19T02:17:00+00:00",
- "snapshot": "2026-12-19T01:18:34.200Z",
+ "updated": "2026-12-20T02:17:00+00:00",
+ "snapshot": "2026-12-20T01:28:42.924Z",
  "days": 30,
- "count": 108,
+ "count": 101,
  "companies": 35,
  "latest": [
+  {
+   "company": "AI Policy Lab",
+   "title": "Research Intern",
+   "locations": [
+    "India"
+   ],
+   "posted": "2026-12-19",
+   "platforms": [
+    "X"
+   ],
+   "posts": 1
+  },
   {
    "company": "General Motors",
    "title": "PhD internship / Master’s internship",
@@ -103,16 +115,6 @@
    "locations": [
     "Los Gatos, CA"
    ],
-   "posted": "2026-12-18",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "NVIDIA",
-   "title": "PhD & MS interns",
-   "locations": [],
    "posted": "2026-12-18",
    "platforms": [
     "LinkedIn"
