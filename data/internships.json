@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-21T02:17:00+00:00",
- "snapshot": "2026-12-21T01:19:40.492Z",
+ "updated": "2026-12-22T02:17:00+00:00",
+ "snapshot": "2026-12-22T01:19:45.397Z",
  "roles": [
+  {
+   "company": "Airbnb",
+   "title": "Data Science Intern, Guest & Host (PhD)",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-22",
+   "section": "data",
+   "directions": [],
+   "apply": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861"
+  },
+  {
+   "company": "IBM",
+   "title": "LLM Adapters for Agentic Workflows- MSC/PHD Student Position- Research Lab",
+   "locations": [
+    "Be'Er Sheva, IL"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-22",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://careers.ibm.com/careers/JobDetail?jobId=141838"
+  },
+  {
+   "company": "Motional",
+   "title": "2027 Research Engineering Intern – PhD – Actions (Motion Planning)",
+   "locations": [
+    "Boston, MA",
+    "Pittsburgh, PA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-22",
+   "section": "robotics",
+   "directions": [
+    "robotics",
+    "driving",
+    "safety"
+   ],
+   "apply": "https://motional.com/open-positions/?gh_jid=8240164003#/8240164003"
+  },
+  {
+   "company": "Motional",
+   "title": "2027 Research Engineering Intern – PhD – Behaviors",
+   "locations": [
+    "Boston, MA",
+    "Pittsburgh, PA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-22",
+   "section": "robotics",
+   "directions": [
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://motional.com/open-positions/?gh_jid=8238532003#/8238532003"
+  },
+  {
+   "company": "Motional",
+   "title": "2027 Research Engineering Intern – PhD – Infrastructure (Data Mining)",
+   "locations": [
+    "Boston, MA",
+    "Pittsburgh, PA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-22",
+   "section": "systems",
+   "directions": [
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://motional.com/open-positions/?gh_jid=8240747003#/8240747003"
+  },
+  {
+   "company": "Nuro",
+   "title": "2027 Summer Intern, MS/PhD, Scenario Reconstruction",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-22",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://nuro.ai/careersitem?gh_jid=8470431"
+  },
   {
    "company": "Microsoft",
    "title": "Research Intern - AI Systems Architecture & Codesign",
@@ -3201,21 +3292,6 @@
    "apply": "https://apply.careers.microsoft.com/careers/job/1970393557077583"
   },
   {
-   "company": "Aisi",
-   "title": "Research Residency – Red Team",
-   "locations": [
-    "London, UK"
-   ],
-   "phd": "required",
-   "posted": "2026-11-20",
-   "section": "llm",
-   "directions": [
-    "llm",
-    "safety"
-   ],
-   "apply": "https://job-boards.eu.greenhouse.io/aisi/jobs/5043106101"
-  },
-  {
    "company": "Georgian",
    "title": "Physical AI & Robotics Intern (2027)",
    "locations": [
@@ -3374,18 +3450,6 @@
     "rl"
    ],
    "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-recursive-self-improvement-rsi"
-  },
-  {
-   "company": "Lightmatter",
-   "title": "Photonics Circuit Simulation Intern – Summer 2027",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-11-19",
-   "section": "systems",
-   "directions": [],
-   "apply": "https://boards.greenhouse.io/lightmatter/jobs/5479849008?gh_jid=5479849008"
   },
   {
    "company": "Microsoft",
@@ -6319,21 +6383,6 @@
     "recsys"
    ],
    "apply": "https://www.pinterestcareers.com/jobs/?gh_jid=8140140"
-  },
-  {
-   "company": "Stripe",
-   "title": "PhD Data Scientist, Intern",
-   "locations": [
-    "New York",
-    "Seattle",
-    "South San Francisco HQ",
-    "Toronto, Canada"
-   ],
-   "phd": "required",
-   "posted": "2026-10-02",
-   "section": "data",
-   "directions": [],
-   "apply": "https://stripe.com/jobs/search?gh_jid=8194283"
   },
   {
    "company": "Waymo",

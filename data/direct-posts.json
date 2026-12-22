@@ -1,10 +1,34 @@
 {
- "updated": "2026-12-21T02:17:00+00:00",
- "snapshot": "2026-12-21T01:19:40.492Z",
+ "updated": "2026-12-22T02:17:00+00:00",
+ "snapshot": "2026-12-22T01:19:45.397Z",
  "days": 30,
- "count": 99,
- "companies": 35,
+ "count": 97,
+ "companies": 36,
  "latest": [
+  {
+   "company": "HPE",
+   "title": "Quantum Computing Research Associate Intern",
+   "locations": [
+    "Milpitas, CA"
+   ],
+   "posted": "2026-12-22",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
+  {
+   "company": "Microsoft",
+   "title": "Applied Scientist Intern",
+   "locations": [
+    "Cambridge, UK"
+   ],
+   "posted": "2026-12-22",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
   {
    "company": "AI Policy Lab",
    "title": "Research Intern",
@@ -93,28 +117,6 @@
    "company": "Netflix",
    "title": "Research Intern",
    "locations": [],
-   "posted": "2026-12-18",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Netflix",
-   "title": "Summer 2027 research intern",
-   "locations": [],
-   "posted": "2026-12-18",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Netflix",
-   "title": "ML Research Intern",
-   "locations": [
-    "Los Gatos, CA"
-   ],
    "posted": "2026-12-18",
    "platforms": [
     "LinkedIn"
