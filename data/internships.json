@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-22T02:17:00+00:00",
- "snapshot": "2026-12-22T01:19:45.397Z",
+ "updated": "2026-12-23T02:17:00+00:00",
+ "snapshot": "2026-12-23T01:19:30.804Z",
  "roles": [
+  {
+   "company": "Astera",
+   "title": "Research Intern",
+   "locations": [
+    "Alameda"
+   ],
+   "phd": "required",
+   "posted": "2026-12-23",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://jobs.ashbyhq.com/astera/c032a5c7-56f7-4fa7-a172-9375172fe2ae/application"
+  },
+  {
+   "company": "Huawei Technologies Canada Co., Ltd.",
+   "title": "Intern Researcher- Digital Agents",
+   "locations": [
+    "Markham, Canada"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-23",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "rl"
+   ],
+   "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-digital-agents-1"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning Intern",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-23",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8508232"
+  },
   {
    "company": "Airbnb",
    "title": "Data Science Intern, Guest & Host (PhD)",
@@ -27,6 +72,34 @@
     "llm"
    ],
    "apply": "https://careers.ibm.com/careers/JobDetail?jobId=141838"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Applied Scientist Intern - Multi-Person Tracking",
+   "locations": [
+    "Cambridge, UK"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-22",
+   "section": "vision",
+   "directions": [
+    "vision"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557140133"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Algorithms for Inference Acceleration",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-22",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557141678"
   },
   {
    "company": "Motional",
@@ -78,6 +151,22 @@
    "apply": "https://motional.com/open-positions/?gh_jid=8240747003#/8240747003"
   },
   {
+   "company": "Motional",
+   "title": "2027 Research Engineering Intern – PhD – Infrastructure (ML Evaluation)",
+   "locations": [
+    "Boston, MA",
+    "Pittsburgh, PA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-22",
+   "section": "robotics",
+   "directions": [
+    "robotics",
+    "driving"
+   ],
+   "apply": "https://motional.com/open-positions/?gh_jid=8241034003#/8241034003"
+  },
+  {
    "company": "Nuro",
    "title": "2027 Summer Intern, MS/PhD, Scenario Reconstruction",
    "locations": [
@@ -92,6 +181,49 @@
     "driving"
    ],
    "apply": "https://nuro.ai/careersitem?gh_jid=8470431"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - AI Foundational Research (AIBT, DELTA)",
+   "locations": [
+    "South San Francisco"
+   ],
+   "phd": "required",
+   "posted": "2026-12-21",
+   "section": "science",
+   "directions": [
+    "llm",
+    "science"
+   ],
+   "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Foundational-Research--AIBT--DELTA-_202612-132642-1"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - Roche/Genentech AI for Drug Discovery, Small Molecule Team",
+   "locations": [
+    "South San Francisco"
+   ],
+   "phd": "required",
+   "posted": "2026-12-21",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-Genentech-AI-for-Drug-Discovery--Small-Molecule-Team_202612-132649-1"
+  },
+  {
+   "company": "Synopsys",
+   "title": "Summer 2027: AI for Power and Ground Design Intern",
+   "locations": [
+    "Sunnyvale, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-21",
+   "section": "llm",
+   "directions": [
+    "llm"
+   ],
+   "apply": "https://careers.synopsys.com/job/sunnyvale/summer-2027-ai-for-power-and-ground-design-intern/44408/104915812704"
   },
   {
    "company": "Microsoft",
@@ -347,6 +479,20 @@
     "robotics"
    ],
    "apply": "https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab/apply"
+  },
+  {
+   "company": "Applied Materials",
+   "title": "Summer 2027 AI/Machine Learning Engineering Intern- Master's/PhD (Santa Clara, CA)",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-16",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://amat.wd1.myworkdayjobs.com/external/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961"
   },
   {
    "company": "Cartesian",
@@ -4651,21 +4797,6 @@
   },
   {
    "company": "Toyota Research Institute",
-   "title": "Human Interactive Driving Research Intern, Decision-Making for Driving at the Limits",
-   "locations": [
-    "Los Altos, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-30",
-   "section": "robotics",
-   "directions": [
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://jobs.lever.co/tri/3e69a8d4-6286-4d00-8677-7597e98fdb56/apply"
-  },
-  {
-   "company": "Toyota Research Institute",
    "title": "Human Interactive Driving Research Intern, Learning-Based Control for Safe Autonomous Driving",
    "locations": [
     "Los Altos, CA"
@@ -5481,7 +5612,8 @@
    "title": "Research Intern - MSR AI Interaction and Learning",
    "locations": [
     "Redmond, WA",
-    "New York, NY"
+    "New York, NY",
+    "Mountain View, CA"
    ],
    "phd": "required",
    "posted": "2026-10-17",

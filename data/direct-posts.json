@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-22T02:17:00+00:00",
- "snapshot": "2026-12-22T01:19:45.397Z",
+ "updated": "2026-12-23T02:17:00+00:00",
+ "snapshot": "2026-12-23T01:19:30.804Z",
  "days": 30,
- "count": 97,
+ "count": 98,
  "companies": 36,
  "latest": [
+  {
+   "company": "Netflix",
+   "title": "Research Scientist Intern (PhD)",
+   "locations": [],
+   "posted": "2026-12-23",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
   {
    "company": "HPE",
    "title": "Quantum Computing Research Associate Intern",
@@ -107,16 +117,6 @@
    "locations": [
     "Princeton, NJ"
    ],
-   "posted": "2026-12-18",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Netflix",
-   "title": "Research Intern",
-   "locations": [],
    "posted": "2026-12-18",
    "platforms": [
     "LinkedIn"
