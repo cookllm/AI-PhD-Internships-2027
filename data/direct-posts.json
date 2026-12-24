@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-23T02:17:00+00:00",
- "snapshot": "2026-12-23T01:19:30.804Z",
+ "updated": "2026-12-24T02:17:00+00:00",
+ "snapshot": "2026-12-24T01:18:17.104Z",
  "days": 30,
- "count": 98,
- "companies": 36,
+ "count": 95,
+ "companies": 34,
  "latest": [
+  {
+   "company": "NVIDIA",
+   "title": "PhD Research Intern",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "posted": "2026-12-23",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
   {
    "company": "Netflix",
    "title": "Research Scientist Intern (PhD)",
@@ -104,18 +116,6 @@
    "title": "PhD Research Scientist Intern",
    "locations": [
     "Burlingame, CA"
-   ],
-   "posted": "2026-12-18",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Siemens Healthineers",
-   "title": "Research Intern",
-   "locations": [
-    "Princeton, NJ"
    ],
    "posted": "2026-12-18",
    "platforms": [

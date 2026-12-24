@@ -1,7 +1,84 @@
 {
- "updated": "2026-12-23T02:17:00+00:00",
- "snapshot": "2026-12-23T01:19:30.804Z",
+ "updated": "2026-12-24T02:17:00+00:00",
+ "snapshot": "2026-12-24T01:18:17.104Z",
  "roles": [
+  {
+   "company": "H Company",
+   "title": "Graduation Internship, Research Team (MSc, PhD)",
+   "locations": [
+    "Hybrid Paris, France"
+   ],
+   "phd": "required",
+   "posted": "2026-12-24",
+   "section": "robotics",
+   "directions": [
+    "llm",
+    "robotics"
+   ],
+   "apply": "https://jobs.ashbyhq.com/hcompany/b9eedcf9-d5cd-4ded-8fb3-86234c78f0b1/application"
+  },
+  {
+   "company": "H Company",
+   "title": "Research Intern (PhD)",
+   "locations": [
+    "Hybrid London, UK"
+   ],
+   "phd": "required",
+   "posted": "2026-12-24",
+   "section": "robotics",
+   "directions": [
+    "llm",
+    "robotics"
+   ],
+   "apply": "https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1/application"
+  },
+  {
+   "company": "H Company",
+   "title": "Research Intern (PhD), Reinforcement Learning Team",
+   "locations": [
+    "Hybrid London, UK"
+   ],
+   "phd": "required",
+   "posted": "2026-12-24",
+   "section": "robotics",
+   "directions": [
+    "llm",
+    "rl",
+    "robotics"
+   ],
+   "apply": "https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f/application"
+  },
+  {
+   "company": "Mistral AI",
+   "title": "Applied Scientist (Internship), EMEA",
+   "locations": [
+    "Paris, France"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-24",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "vision"
+   ],
+   "apply": "https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c/application"
+  },
+  {
+   "company": "Alterra Labs",
+   "title": "Research Fellow (PhD)",
+   "locations": [
+    "New York City"
+   ],
+   "phd": "required",
+   "posted": "2026-12-23",
+   "section": "science",
+   "directions": [
+    "llm",
+    "science",
+    "safety"
+   ],
+   "apply": "https://jobs.ashbyhq.com/Alterra-Labs/2e1bc073-1526-4ed5-813d-7c961240c18c/application"
+  },
   {
    "company": "Astera",
    "title": "Research Intern",
@@ -58,6 +135,20 @@
    "section": "data",
    "directions": [],
    "apply": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - Computational Biology and Medicine (gRED)",
+   "locations": [
+    "South San Francisco"
+   ],
+   "phd": "required",
+   "posted": "2026-12-22",
+   "section": "science",
+   "directions": [
+    "science"
+   ],
+   "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology-and-Medicine--gRED-_202612-132617"
   },
   {
    "company": "IBM",
@@ -695,6 +786,21 @@
    "apply": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME--2027-Summer-Intern---AI-Biology---Translation--Data-Science---Statistics_202612-131986"
   },
   {
+   "company": "Mistral AI",
+   "title": "Applied Scientist (Internship)",
+   "locations": [
+    "San Francisco"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-15",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "vision"
+   ],
+   "apply": "https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e/application"
+  },
+  {
    "company": "PayPal",
    "title": "Data Science Intern",
    "locations": [
@@ -1231,22 +1337,6 @@
     "robotics"
    ],
    "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-4"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-12-08",
-   "section": "robotics",
-   "directions": [
-    "rl",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8458009"
   },
   {
    "company": "KLA",
@@ -5726,21 +5816,6 @@
    "apply": "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI_JR-202622146"
   },
   {
-   "company": "Huawei Technologies Canada Co., Ltd.",
-   "title": "Intern Researcher",
-   "locations": [
-    "Montreal, Canada"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-15",
-   "section": "llm",
-   "directions": [
-    "llm",
-    "rl"
-   ],
-   "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-7"
-  },
-  {
    "company": "Microsoft",
    "title": "Research Intern - Interactive Multimodal Futures Group (Situated, Social & Ubiquitous Computing)",
    "locations": [
@@ -6187,22 +6262,6 @@
     "vision"
    ],
    "apply": "https://apply.careers.microsoft.com/careers/job/1970393557037649"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Research, Post Training",
-   "locations": [
-    "Mountain View, CA",
-    "San Francisco, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-10",
-   "section": "robotics",
-   "directions": [
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8257006"
   },
   {
    "company": "Intel",
@@ -7157,22 +7216,6 @@
    "apply": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
   },
   {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-09-15",
-   "section": "robotics",
-   "directions": [
-    "robotics",
-    "driving",
-    "safety"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8197899"
-  },
-  {
    "company": "Google",
    "title": "Data Scientist, Research Intern, PhD, Summer 2027",
    "locations": [
@@ -7209,7 +7252,7 @@
     "Washington D.C, DC"
    ],
    "phd": "required",
-   "posted": "2026-09-14",
+   "posted": "2026-09-15",
    "section": "data",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/89965613241246406-data-scientist/"
@@ -7247,7 +7290,7 @@
     "Toronto, Canada"
    ],
    "phd": "preferred",
-   "posted": "2026-09-14",
+   "posted": "2026-09-15",
    "section": "other",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/131518356678156998-student-researcher/"
@@ -7283,10 +7326,26 @@
     "Washington D.C, DC"
    ],
    "phd": "required",
-   "posted": "2026-09-14",
+   "posted": "2026-09-15",
    "section": "other",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/134313315235963590-student-researcher/"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-09-15",
+   "section": "robotics",
+   "directions": [
+    "robotics",
+    "driving",
+    "safety"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8197899"
   },
   {
    "company": "DiDi Labs",
@@ -7959,22 +8018,6 @@
    "section": "quant",
    "directions": [],
    "apply": "https://www.janestreet.com/join-jane-street/apply/8611307002?gh_jid=8611307002"
-  },
-  {
-   "company": "Mistral AI",
-   "title": "Applied Scientist (Internship)",
-   "locations": [
-    "Paris, France",
-    "San Francisco"
-   ],
-   "phd": "preferred",
-   "posted": "2026-07-04",
-   "section": "llm",
-   "directions": [
-    "llm",
-    "vision"
-   ],
-   "apply": "https://jobs.ashbyhq.com/mistral.ai/de46ba8b-00cb-4618-83df-66e15a78434e/application"
   },
   {
    "company": "Meituan",
