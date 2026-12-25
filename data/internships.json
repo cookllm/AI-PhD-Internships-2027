@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T02:17:00+00:00",
- "snapshot": "2026-12-24T01:18:17.104Z",
+ "updated": "2026-12-25T02:17:00+00:00",
+ "snapshot": "2026-12-25T01:20:00.288Z",
  "roles": [
   {
    "company": "H Company",
@@ -1293,6 +1293,21 @@
    "section": "systems",
    "directions": [],
    "apply": "https://boards.greenhouse.io/lightmatter/jobs/5506048008?gh_jid=5506048008"
+  },
+  {
+   "company": "Abridge",
+   "title": "Research Scientist Intern",
+   "locations": [
+    "New York City"
+   ],
+   "phd": "required",
+   "posted": "2026-12-08",
+   "section": "science",
+   "directions": [
+    "llm",
+    "science"
+   ],
+   "apply": "https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6/application"
   },
   {
    "company": "American Express",
@@ -7216,6 +7231,22 @@
    "apply": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
   },
   {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-09-15",
+   "section": "robotics",
+   "directions": [
+    "robotics",
+    "driving",
+    "safety"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8197899"
+  },
+  {
    "company": "Google",
    "title": "Data Scientist, Research Intern, PhD, Summer 2027",
    "locations": [
@@ -7252,7 +7283,7 @@
     "Washington D.C, DC"
    ],
    "phd": "required",
-   "posted": "2026-09-15",
+   "posted": "2026-09-14",
    "section": "data",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/89965613241246406-data-scientist/"
@@ -7290,7 +7321,7 @@
     "Toronto, Canada"
    ],
    "phd": "preferred",
-   "posted": "2026-09-15",
+   "posted": "2026-09-14",
    "section": "other",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/131518356678156998-student-researcher/"
@@ -7326,26 +7357,10 @@
     "Washington D.C, DC"
    ],
    "phd": "required",
-   "posted": "2026-09-15",
+   "posted": "2026-09-14",
    "section": "other",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/134313315235963590-student-researcher/"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-09-15",
-   "section": "robotics",
-   "directions": [
-    "robotics",
-    "driving",
-    "safety"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8197899"
   },
   {
    "company": "DiDi Labs",
@@ -8885,7 +8900,9 @@
    "company": "Point72",
    "title": "Quantitative Researcher Intern",
    "locations": [
-    "New York"
+    "New York",
+    "London, Hong Kong",
+    "Singapore"
    ],
    "phd": "preferred",
    "posted": "2024-08-16",

@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-24T02:17:00+00:00",
- "snapshot": "2026-12-24T01:18:17.104Z",
+ "updated": "2026-12-25T02:17:00+00:00",
+ "snapshot": "2026-12-25T01:20:00.288Z",
  "days": 30,
- "count": 95,
- "companies": 34,
+ "count": 89,
+ "companies": 33,
  "latest": [
+  {
+   "company": "Adobe",
+   "title": "2027 Intern - Applied and Research Scientist Engineer",
+   "locations": [
+    "San Jose"
+   ],
+   "posted": "2026-12-25",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
   {
    "company": "NVIDIA",
    "title": "PhD Research Intern",
@@ -104,18 +116,6 @@
    "title": "PhD Applied Scientist Intern",
    "locations": [
     "Barcelona, Spain"
-   ],
-   "posted": "2026-12-18",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Meta",
-   "title": "PhD Research Scientist Intern",
-   "locations": [
-    "Burlingame, CA"
    ],
    "posted": "2026-12-18",
    "platforms": [
