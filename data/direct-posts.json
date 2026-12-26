@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-25T02:17:00+00:00",
- "snapshot": "2026-12-25T01:20:00.288Z",
+ "updated": "2026-12-26T02:17:00+00:00",
+ "snapshot": "2026-12-26T01:18:08.004Z",
  "days": 30,
- "count": 89,
- "companies": 33,
+ "count": 90,
+ "companies": 34,
  "latest": [
+  {
+   "company": "Pocket FM",
+   "title": "HCI/AI Research Intern",
+   "locations": [],
+   "posted": "2026-12-25",
+   "platforms": [
+    "X"
+   ],
+   "posts": 1
+  },
   {
    "company": "Adobe",
    "title": "2027 Intern - Applied and Research Scientist Engineer",
@@ -104,18 +114,6 @@
    "title": "Research Intern (Robust Multi-Person Detection) / Research Intern (Spoken-Language Text Generation)",
    "locations": [
     "Cambridge, UK"
-   ],
-   "posted": "2026-12-18",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Amazon",
-   "title": "PhD Applied Scientist Intern",
-   "locations": [
-    "Barcelona, Spain"
    ],
    "posted": "2026-12-18",
    "platforms": [

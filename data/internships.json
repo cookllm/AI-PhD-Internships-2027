@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T02:17:00+00:00",
- "snapshot": "2026-12-25T01:20:00.288Z",
+ "updated": "2026-12-26T02:17:00+00:00",
+ "snapshot": "2026-12-26T01:18:08.004Z",
  "roles": [
   {
    "company": "H Company",
@@ -4514,22 +4514,6 @@
   },
   {
    "company": "Waymo",
-   "title": "2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model)",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "preferred",
-   "posted": "2026-11-07",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8358262"
-  },
-  {
-   "company": "Waymo",
    "title": "2027 Summer Intern, PhD, Machine Learning - Generative World Models & Controllable Simulation",
    "locations": [
     "Mountain View, CA"
@@ -4887,6 +4871,22 @@
    "apply": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bengaluru-Karntaka-India/Research-PhD_1191423"
   },
   {
+   "company": "Huawei Technologies Canada Co., Ltd.",
+   "title": "Intern Researcher- AI Agents",
+   "locations": [
+    "Montréal, Canada"
+   ],
+   "phd": "preferred",
+   "posted": "2026-10-30",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "vision",
+    "rl"
+   ],
+   "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-ai-agents-1"
+  },
+  {
    "company": "Microsoft",
    "title": "Cambridge Internship Program Azure Research, Security and Privacy",
    "locations": [
@@ -4975,22 +4975,6 @@
    "section": "other",
    "directions": [],
    "apply": "https://db.wd3.myworkdayjobs.com/dbwebsite/job/Japan-Tokyo-Azabudai-Hills-Mori-JP-Tower/PhD----Short-Term-Fixed-Term-Opportunity-for-PhD_R0453965"
-  },
-  {
-   "company": "Huawei Technologies Canada Co., Ltd.",
-   "title": "Intern Researcher- AI Agents",
-   "locations": [
-    "Montréal, Canada"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-29",
-   "section": "llm",
-   "directions": [
-    "llm",
-    "vision",
-    "rl"
-   ],
-   "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-ai-agents-1"
   },
   {
    "company": "KLA",
@@ -7231,22 +7215,6 @@
    "apply": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
   },
   {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-09-15",
-   "section": "robotics",
-   "directions": [
-    "robotics",
-    "driving",
-    "safety"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8197899"
-  },
-  {
    "company": "Google",
    "title": "Data Scientist, Research Intern, PhD, Summer 2027",
    "locations": [
@@ -7283,7 +7251,7 @@
     "Washington D.C, DC"
    ],
    "phd": "required",
-   "posted": "2026-09-14",
+   "posted": "2026-09-15",
    "section": "data",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/89965613241246406-data-scientist/"
@@ -7321,7 +7289,7 @@
     "Toronto, Canada"
    ],
    "phd": "preferred",
-   "posted": "2026-09-14",
+   "posted": "2026-09-15",
    "section": "other",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/131518356678156998-student-researcher/"
@@ -7357,10 +7325,26 @@
     "Washington D.C, DC"
    ],
    "phd": "required",
-   "posted": "2026-09-14",
+   "posted": "2026-09-15",
    "section": "other",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/134313315235963590-student-researcher/"
+  },
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-09-15",
+   "section": "robotics",
+   "directions": [
+    "robotics",
+    "driving",
+    "safety"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8197899"
   },
   {
    "company": "DiDi Labs",
