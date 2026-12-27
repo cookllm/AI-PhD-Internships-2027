@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T02:17:00+00:00",
- "snapshot": "2026-12-26T01:18:08.004Z",
+ "updated": "2026-12-27T02:17:00+00:00",
+ "snapshot": "2026-12-27T01:18:24.079Z",
  "roles": [
   {
    "company": "H Company",
@@ -4871,22 +4871,6 @@
    "apply": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bengaluru-Karntaka-India/Research-PhD_1191423"
   },
   {
-   "company": "Huawei Technologies Canada Co., Ltd.",
-   "title": "Intern Researcher- AI Agents",
-   "locations": [
-    "Montréal, Canada"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-30",
-   "section": "llm",
-   "directions": [
-    "llm",
-    "vision",
-    "rl"
-   ],
-   "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-ai-agents-1"
-  },
-  {
    "company": "Microsoft",
    "title": "Cambridge Internship Program Azure Research, Security and Privacy",
    "locations": [
@@ -4975,6 +4959,22 @@
    "section": "other",
    "directions": [],
    "apply": "https://db.wd3.myworkdayjobs.com/dbwebsite/job/Japan-Tokyo-Azabudai-Hills-Mori-JP-Tower/PhD----Short-Term-Fixed-Term-Opportunity-for-PhD_R0453965"
+  },
+  {
+   "company": "Huawei Technologies Canada Co., Ltd.",
+   "title": "Intern Researcher- AI Agents",
+   "locations": [
+    "Montréal, Canada"
+   ],
+   "phd": "preferred",
+   "posted": "2026-10-29",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "vision",
+    "rl"
+   ],
+   "apply": "https://huaweicanada.recruitee.com/o/intern-researcher-ai-agents-1"
   },
   {
    "company": "KLA",
@@ -7258,44 +7258,6 @@
   },
   {
    "company": "Google",
-   "title": "Student Researcher, BS/MS, Winter-Summer 2027",
-   "locations": [
-    "Mountain View, CA",
-    "Ann Arbor, MI",
-    "Atlanta, GA",
-    "Austin, TX",
-    "Boulder, CO",
-    "Cambridge, MA",
-    "Chicago, IL",
-    "Houston, TX",
-    "Irvine, CA",
-    "Kirkland, WA",
-    "Los Angeles, CA",
-    "Madison, WI",
-    "New York, NY",
-    "Palo Alto, CA",
-    "Princeton, NJ",
-    "Pittsburgh, PA",
-    "Raleigh, NC",
-    "Durham, NC",
-    "Goleta, CA",
-    "San Bruno, CA",
-    "Seattle, WA",
-    "San Francisco, CA",
-    "San Jose, CA",
-    "Sunnyvale, CA",
-    "Washington D.C, DC",
-    "Waterloo, Canada",
-    "Toronto, Canada"
-   ],
-   "phd": "preferred",
-   "posted": "2026-09-15",
-   "section": "other",
-   "directions": [],
-   "apply": "https://careers.google.com/jobs/results/131518356678156998-student-researcher/"
-  },
-  {
-   "company": "Google",
    "title": "Student Researcher, PhD, Winter-Summer 2027",
    "locations": [
     "Mountain View, CA",
@@ -7345,6 +7307,44 @@
     "safety"
    ],
    "apply": "https://careers.withwaymo.com/jobs?gh_jid=8197899"
+  },
+  {
+   "company": "Google",
+   "title": "Student Researcher, BS/MS, Winter-Summer 2027",
+   "locations": [
+    "Mountain View, CA",
+    "Ann Arbor, MI",
+    "Atlanta, GA",
+    "Austin, TX",
+    "Boulder, CO",
+    "Cambridge, MA",
+    "Chicago, IL",
+    "Houston, TX",
+    "Irvine, CA",
+    "Kirkland, WA",
+    "Los Angeles, CA",
+    "Madison, WI",
+    "New York, NY",
+    "Palo Alto, CA",
+    "Princeton, NJ",
+    "Pittsburgh, PA",
+    "Raleigh, NC",
+    "Durham, NC",
+    "Goleta, CA",
+    "San Bruno, CA",
+    "Seattle, WA",
+    "San Francisco, CA",
+    "San Jose, CA",
+    "Sunnyvale, CA",
+    "Washington D.C, DC",
+    "Waterloo, Canada",
+    "Toronto, Canada"
+   ],
+   "phd": "preferred",
+   "posted": "2026-09-14",
+   "section": "other",
+   "directions": [],
+   "apply": "https://careers.google.com/jobs/results/131518356678156998-student-researcher/"
   },
   {
    "company": "DiDi Labs",
@@ -7596,21 +7596,6 @@
     "science"
    ],
    "apply": "https://gehc.wd5.myworkdayjobs.com/gehc_externalsite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Research-Intern---AI_R4043882-1"
-  },
-  {
-   "company": "Build AI",
-   "title": "Research Intern",
-   "locations": [
-    "San Francisco"
-   ],
-   "phd": "preferred",
-   "posted": "2026-08-30",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "robotics"
-   ],
-   "apply": "https://jobs.ashbyhq.com/build-ai/14e404c4-e189-4e49-9ef7-238da9655caf/application"
   },
   {
    "company": "Elire",

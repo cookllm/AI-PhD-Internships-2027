@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-26T02:17:00+00:00",
- "snapshot": "2026-12-26T01:18:08.004Z",
+ "updated": "2026-12-27T02:17:00+00:00",
+ "snapshot": "2026-12-27T01:18:24.079Z",
  "days": 30,
- "count": 90,
+ "count": 88,
  "companies": 34,
  "latest": [
+  {
+   "company": "Instacart",
+   "title": "ML PhD Intern",
+   "locations": [],
+   "posted": "2026-12-26",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
   {
    "company": "Pocket FM",
    "title": "HCI/AI Research Intern",
@@ -104,18 +114,6 @@
     "Malvern, PA"
    ],
    "posted": "2026-12-19",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern (Robust Multi-Person Detection) / Research Intern (Spoken-Language Text Generation)",
-   "locations": [
-    "Cambridge, UK"
-   ],
-   "posted": "2026-12-18",
    "platforms": [
     "LinkedIn"
    ],
