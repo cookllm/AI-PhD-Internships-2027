@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T02:17:00+00:00",
- "snapshot": "2026-12-27T01:18:24.079Z",
+ "updated": "2026-12-28T02:17:00+00:00",
+ "snapshot": "2026-12-28T01:18:32.075Z",
  "roles": [
   {
    "company": "H Company",
@@ -6784,20 +6784,6 @@
    "apply": "https://intel.wd1.myworkdayjobs.com/external/job/Virtual-US/Research-Scientist-Intern---Graphics--ML_JR0287525"
   },
   {
-   "company": "Lyft",
-   "title": "Applied Scientist Intern, PhD (Summer 2027)",
-   "locations": [
-    "San Francisco, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-09-29",
-   "section": "llm",
-   "directions": [
-    "llm"
-   ],
-   "apply": "https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002"
-  },
-  {
    "company": "Waymo",
    "title": "2027 Summer Intern, PhD, Machine Learning Research, Planning/Prediction",
    "locations": [
@@ -7215,6 +7201,22 @@
    "apply": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
   },
   {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "phd": "required",
+   "posted": "2026-09-15",
+   "section": "robotics",
+   "directions": [
+    "robotics",
+    "driving",
+    "safety"
+   ],
+   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8197899"
+  },
+  {
    "company": "Google",
    "title": "Data Scientist, Research Intern, PhD, Summer 2027",
    "locations": [
@@ -7251,62 +7253,10 @@
     "Washington D.C, DC"
    ],
    "phd": "required",
-   "posted": "2026-09-15",
+   "posted": "2026-09-14",
    "section": "data",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/89965613241246406-data-scientist/"
-  },
-  {
-   "company": "Google",
-   "title": "Student Researcher, PhD, Winter-Summer 2027",
-   "locations": [
-    "Mountain View, CA",
-    "Ann Arbor, MI",
-    "Atlanta, GA",
-    "Austin, TX",
-    "Boulder, CO",
-    "Cambridge, MA",
-    "Chicago, IL",
-    "Houston, TX",
-    "Irvine, CA",
-    "Kirkland, WA",
-    "Los Angeles, CA",
-    "Madison, WI",
-    "New York, NY",
-    "Palo Alto, CA",
-    "Princeton, NJ",
-    "Pittsburgh, PA",
-    "Raleigh, NC",
-    "Durham, NC",
-    "Goleta, CA",
-    "San Bruno, CA",
-    "Seattle, WA",
-    "San Francisco, CA",
-    "San Jose, CA",
-    "Sunnyvale, CA",
-    "Washington D.C, DC"
-   ],
-   "phd": "required",
-   "posted": "2026-09-15",
-   "section": "other",
-   "directions": [],
-   "apply": "https://careers.google.com/jobs/results/134313315235963590-student-researcher/"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-09-15",
-   "section": "robotics",
-   "directions": [
-    "robotics",
-    "driving",
-    "safety"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8197899"
   },
   {
    "company": "Google",
@@ -7345,6 +7295,42 @@
    "section": "other",
    "directions": [],
    "apply": "https://careers.google.com/jobs/results/131518356678156998-student-researcher/"
+  },
+  {
+   "company": "Google",
+   "title": "Student Researcher, PhD, Winter-Summer 2027",
+   "locations": [
+    "Mountain View, CA",
+    "Ann Arbor, MI",
+    "Atlanta, GA",
+    "Austin, TX",
+    "Boulder, CO",
+    "Cambridge, MA",
+    "Chicago, IL",
+    "Houston, TX",
+    "Irvine, CA",
+    "Kirkland, WA",
+    "Los Angeles, CA",
+    "Madison, WI",
+    "New York, NY",
+    "Palo Alto, CA",
+    "Princeton, NJ",
+    "Pittsburgh, PA",
+    "Raleigh, NC",
+    "Durham, NC",
+    "Goleta, CA",
+    "San Bruno, CA",
+    "Seattle, WA",
+    "San Francisco, CA",
+    "San Jose, CA",
+    "Sunnyvale, CA",
+    "Washington D.C, DC"
+   ],
+   "phd": "required",
+   "posted": "2026-09-14",
+   "section": "other",
+   "directions": [],
+   "apply": "https://careers.google.com/jobs/results/134313315235963590-student-researcher/"
   },
   {
    "company": "DiDi Labs",
