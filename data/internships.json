@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-28T02:17:00+00:00",
- "snapshot": "2026-12-28T01:18:32.075Z",
+ "updated": "2026-12-29T02:17:00+00:00",
+ "snapshot": "2026-12-29T01:19:17.837Z",
  "roles": [
+  {
+   "company": "Woven by Toyota",
+   "title": "Research Scientist, Foundation Model, Vision AI (FY27 Internship)",
+   "locations": [
+    "Tokyo, Japan"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-28",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "vision"
+   ],
+   "apply": "https://jobs.lever.co/woven-by-toyota/d0544c82-e643-4d25-8b94-5d09c22d94d6/apply"
+  },
+  {
+   "company": "Woven by Toyota",
+   "title": "リサーチサイエンティスト・Foundation Model, Vision AI（FY27 インターンシップ）",
+   "locations": [
+    "東京都中央区"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-28",
+   "section": "llm",
+   "directions": [
+    "llm",
+    "vision"
+   ],
+   "apply": "https://jobs.lever.co/woven-by-toyota/82af1097-4707-4b3a-85e3-3ab059101fbf/apply"
+  },
   {
    "company": "H Company",
    "title": "Graduation Internship, Research Team (MSc, PhD)",
@@ -5357,20 +5387,6 @@
     "recsys"
    ],
    "apply": "https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Applied-Science-Intern---PhD---2027---London_R-110737"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern: Audio and Speech Processing",
-   "locations": [
-    "Munich, Germany"
-   ],
-   "phd": "required",
-   "posted": "2026-10-21",
-   "section": "llm",
-   "directions": [
-    "speech"
-   ],
-   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557043468"
   },
   {
    "company": "NVIDIA",
