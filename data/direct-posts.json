@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-29T02:17:00+00:00",
- "snapshot": "2026-12-29T01:19:17.837Z",
+ "updated": "2026-12-30T02:17:00+00:00",
+ "snapshot": "2026-12-30T01:18:53.004Z",
  "days": 30,
- "count": 88,
- "companies": 34,
+ "count": 87,
+ "companies": 33,
  "latest": [
+  {
+   "company": "Waymo",
+   "title": "Summer 2027 Graduate Research Intern",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "posted": "2026-12-29",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 1
+  },
   {
    "company": "Instacart",
    "title": "ML PhD Intern",
@@ -100,18 +112,6 @@
    "title": "PhD internship / Master’s internship",
    "locations": [
     "Sunnyvale, CA"
-   ],
-   "posted": "2026-12-19",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "Siemens Healthineers",
-   "title": "Ph.D. research intern",
-   "locations": [
-    "Malvern, PA"
    ],
    "posted": "2026-12-19",
    "platforms": [

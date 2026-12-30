@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-29T02:17:00+00:00",
- "snapshot": "2026-12-29T01:19:17.837Z",
+ "updated": "2026-12-30T02:17:00+00:00",
+ "snapshot": "2026-12-30T01:18:53.004Z",
  "roles": [
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI Frameworks",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "phd": "required",
+   "posted": "2026-12-29",
+   "section": "systems",
+   "directions": [],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557167996"
+  },
   {
    "company": "Woven by Toyota",
    "title": "Research Scientist, Foundation Model, Vision AI (FY27 Internship)",
@@ -389,6 +401,36 @@
     "robotics"
    ],
    "apply": "https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition"
+  },
+  {
+   "company": "Boston Dynamics",
+   "title": "Software Intern, AI/ML — Logistics Robotics, Atlas Team",
+   "locations": [
+    "Waltham"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-18",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics"
+   ],
+   "apply": "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1"
+  },
+  {
+   "company": "Boston Dynamics",
+   "title": "Software Intern, AI/ML — Logistics Robotics, Stretch Team",
+   "locations": [
+    "Waltham"
+   ],
+   "phd": "preferred",
+   "posted": "2026-12-18",
+   "section": "robotics",
+   "directions": [
+    "vision",
+    "robotics"
+   ],
+   "apply": "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547"
   },
   {
    "company": "Genentech",
