@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T02:17:00+00:00",
- "snapshot": "2026-12-30T01:18:53.004Z",
+ "updated": "2026-12-31T02:17:00+00:00",
+ "snapshot": "2026-12-31T01:21:58.954Z",
  "days": 30,
- "count": 87,
- "companies": 33,
+ "count": 86,
+ "companies": 32,
  "latest": [
   {
    "company": "Waymo",
