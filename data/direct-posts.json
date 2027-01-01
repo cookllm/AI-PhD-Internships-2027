@@ -1,10 +1,32 @@
 {
- "updated": "2026-12-31T02:17:00+00:00",
- "snapshot": "2026-12-31T01:21:58.954Z",
+ "updated": "2027-01-01T02:17:00+00:00",
+ "snapshot": "2027-01-01T01:18:35.761Z",
  "days": 30,
- "count": 86,
- "companies": 32,
+ "count": 78,
+ "companies": 30,
  "latest": [
+  {
+   "company": "Amazon",
+   "title": "PhD Applied Science Intern",
+   "locations": [],
+   "posted": "2027-01-01",
+   "platforms": [
+    "LinkedIn"
+   ],
+   "posts": 2
+  },
+  {
+   "company": "Cedars-Sinai",
+   "title": "Summer Researcher",
+   "locations": [
+    "Los Angeles, CA"
+   ],
+   "posted": "2026-12-31",
+   "platforms": [
+    "X"
+   ],
+   "posts": 1
+  },
   {
    "company": "Waymo",
    "title": "Summer 2027 Graduate Research Intern",
@@ -90,30 +112,6 @@
     "Cambridge, UK"
    ],
    "posted": "2026-12-22",
-   "platforms": [
-    "LinkedIn"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "AI Policy Lab",
-   "title": "Research Intern",
-   "locations": [
-    "India"
-   ],
-   "posted": "2026-12-19",
-   "platforms": [
-    "X"
-   ],
-   "posts": 1
-  },
-  {
-   "company": "General Motors",
-   "title": "PhD internship / Master’s internship",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "posted": "2026-12-19",
    "platforms": [
     "LinkedIn"
    ],
