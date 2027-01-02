@@ -1,7 +1,19 @@
 {
- "updated": "2027-01-01T02:17:00+00:00",
- "snapshot": "2027-01-01T01:18:35.761Z",
+ "updated": "2027-01-02T02:17:00+00:00",
+ "snapshot": "2027-01-02T01:18:22.067Z",
  "roles": [
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Azure Research - Systems",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "phd": "preferred",
+   "posted": "2027-01-01",
+   "section": "systems",
+   "directions": [],
+   "apply": "https://apply.careers.microsoft.com/careers/job/1970393557168499"
+  },
   {
    "company": "Microsoft",
    "title": "Research Intern - AI Frameworks",
@@ -6300,18 +6312,6 @@
    "apply": "https://marvell.wd1.myworkdayjobs.com/marvellcareers/job/Hyderabad/Research-Intern--PhD---AI-Scale-Protocols---Simulation_2604255"
   },
   {
-   "company": "Lam Research",
-   "title": "2027 Engineering Intern - AI/ML & Tool Innovation (SABRE Electroplating) - Masters/PhD (6 months)",
-   "locations": [
-    "Tualatin, OR"
-   ],
-   "phd": "preferred",
-   "posted": "2026-10-03",
-   "section": "other",
-   "directions": [],
-   "apply": "https://careers.lamresearch.com/careers/job/1099556323257"
-  },
-  {
    "company": "Susquehanna International Group",
    "title": "PhD Discovery Summit (On-Site)",
    "locations": [
@@ -6322,37 +6322,6 @@
    "section": "quant",
    "directions": [],
    "apply": "https://careers.sig.com/jobs/11587"
-  },
-  {
-   "company": "Waymo",
-   "title": "2027 Summer Intern, PhD, Research, World Action Model",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "phd": "required",
-   "posted": "2026-10-03",
-   "section": "robotics",
-   "directions": [
-    "vision",
-    "robotics",
-    "driving"
-   ],
-   "apply": "https://careers.withwaymo.com/jobs?gh_jid=8243732"
-  },
-  {
-   "company": "Marvell",
-   "title": "Research Intern, Physical AI and GPU (PhD)",
-   "locations": [
-    "Hyderabad, India"
-   ],
-   "phd": "required",
-   "posted": "2026-10-01",
-   "section": "systems",
-   "directions": [
-    "vision",
-    "robotics"
-   ],
-   "apply": "https://marvell.wd1.myworkdayjobs.com/marvellcareers/job/Hyderabad/Research-Intern--Physical-AI-and-GPU--PhD-_2604253"
   },
   {
    "company": "Intel",
